@@ -314,6 +314,29 @@ h2 .fq.snap{color:#8a6b25;border-color:rgba(156,120,47,.3);background:rgba(156,1
 .live .stamp>span{flex:1 1 100%}
 .live .stamp i.now{font-style:normal}
 .live .stamp b{color:#14161b;font-weight:500}
+/* 「⇅ 排序」按钮挂在第一段说明的末尾：float 让它贴右，不额外占一行高度 */
+.live .stamp .lvbtn{float:right;font:inherit;font-size:9.5px;line-height:1.6;padding:0 7px;
+  margin:-1px 0 0 10px;border-radius:4px;border:1px solid rgba(20,22,27,.16);
+  background:rgba(255,255,255,.72);color:#4a4d56;cursor:pointer;letter-spacing:.04em}
+.live .stamp .lvbtn:hover{border-color:rgba(47,111,176,.55);color:#2f6fb0}
+.live .stamp .lvbtn.on{background:#2f6fb0;border-color:transparent;color:#fff}
+.live .stamp .lvbtn.on:hover{background:#28619c;color:#fff}
+/* 编辑态：说明文字和两个按钮排一行，按钮靠右、互不粘连
+   （float 版在读屏/复制文本时会粘成「完成恢复默认」，这行不再用 float） */
+.live .stamp .lvtip{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.live .stamp .lvtip .txt{flex:1 1 auto;min-width:0}
+.live .stamp .lvtip .lvbtn{float:none;margin:0}
+/* 排序模式：整条换个底色 + 每格可拖可移，提示「这是编辑态，不是正常浏览」 */
+.live.lvedit{background:rgba(47,111,176,.08);border-color:rgba(47,111,176,.5)}
+.live.lvedit .cell{cursor:grab;outline:1px dashed rgba(47,111,176,.38);outline-offset:-3px}
+.live.lvedit .cell.drag{opacity:.4;cursor:grabbing}
+.live.lvedit .cell.over{outline:2px solid #2f6fb0;outline-offset:-3px;background:rgba(47,111,176,.1)}
+.live .mv{display:flex;gap:5px;margin-top:7px}
+.live .mv button{flex:1 1 0;font:inherit;font-size:12.5px;line-height:1.7;padding:0;
+  border-radius:4px;border:1px solid rgba(20,22,27,.22);background:rgba(255,255,255,.85);
+  color:#2f333c;cursor:pointer;letter-spacing:.06em}
+.live .mv button:hover{border-color:rgba(47,111,176,.5);color:#2f6fb0}
+.live .mv button:active{background:rgba(47,111,176,.16)}
 
 /* ---------- 图表 ---------- */
 .charthint{display:flex;gap:18px;flex-wrap:wrap;margin:0 2px 10px;font-size:11px;
@@ -547,6 +570,9 @@ h2 .fq.snap{color:#8a6b25;border-color:rgba(156,120,47,.3);background:rgba(156,1
   .live .cell{flex:1 1 46%;padding:9px 12px 10px}
   .live .px{font-size:16px}
   .live .nm{font-size:10px;color:#4a4d56}
+  /* 排序模式下 ← → 是手指点的，得够大；桌面上这两个键只是辅助 */
+  .live .mv button{font-size:14px;line-height:1.9}
+  .live .stamp .lvbtn{font-size:10.5px;padding:1px 9px}
   .dirbar{font-size:12px;padding:10px 13px;gap:8px}
   .dirbar .sep{display:none}
   .tscroll table{min-width:540px}
@@ -1795,37 +1821,61 @@ const LIVE = [
   {c:'sz399673',nm:'创业板50'}
 ];
 function qcls(v){ return v>0.0001?'up':(v<-0.0001?'dn':'mid'); }
-function renderLive(){
+function renderLive(force){
   const box=document.getElementById('live'); if(!box) return;
-  let cells=[], stamp='';
-  LIVE.forEach(function(it){
-    const raw=window['v_'+it.c]; if(!raw) return;
+  let cells=[], codes=[], pxmap={}, stamp='';
+  liveOrdered().forEach(function(it){
+    const raw=window['v_'+it.c];
     let px=null, pct=null, t='';
-    if(it.c.indexOf('hf_')===0){
-      const q=String(raw).split(',');
-      px=parseFloat(q[0]); pct=parseFloat(q[1]); t=(q[12]||'')+' '+(q[6]||'');
-    }else{
-      const p=String(raw).split('~');
-      px=parseFloat(p[3]);
-      // 从后往前找时间戳：A 股是 14 位紧凑时间(20261105161449)，美股带横线(2026-11-05 10:30:40)。
-      // ★ 14 位数字必须限定 20 开头(年份 20xx)：
-      //   美股行情的成交额字段(如 77819090203785 / 16555717122633)也是 14 位数字、
-      //   但以 7/1 开头，排在真时间戳后面 —— 之前用 [0-9]{14} 从后往前扫会先命中成交额，
-      //   把 p[ti+2] 取成空串 → 涨跌幅 parseFloat('')=NaN → 美股格子永远不显示涨跌幅
-      //   (2026-11-05 报障「写着实时却不更新」的根因)。
-      let ti=-1;
-      for(let i=p.length-1;i>=3;i--){
-        if(/^20[0-9]{12}$/.test(p[i])||/^[0-9]{4}-[0-9]{2}-[0-9]{2}/.test(p[i])){ ti=i; break; }
+    if(raw){
+      if(it.c.indexOf('hf_')===0){
+        const q=String(raw).split(',');
+        px=parseFloat(q[0]); pct=parseFloat(q[1]); t=(q[12]||'')+' '+(q[6]||'');
+      }else{
+        const p=String(raw).split('~');
+        px=parseFloat(p[3]);
+        // 从后往前找时间戳：A 股是 14 位紧凑时间(20261105161449)，美股带横线(2026-11-05 10:30:40)。
+        // ★ 14 位数字必须限定 20 开头(年份 20xx)：
+        //   美股行情的成交额字段(如 77819090203785 / 16555717122633)也是 14 位数字、
+        //   但以 7/1 开头，排在真时间戳后面 —— 之前用 [0-9]{14} 从后往前扫会先命中成交额，
+        //   把 p[ti+2] 取成空串 → 涨跌幅 parseFloat('')=NaN → 美股格子永远不显示涨跌幅
+        //   (2026-11-05 报障「写着实时却不更新」的根因)。
+        let ti=-1;
+        for(let i=p.length-1;i>=3;i--){
+          if(/^20[0-9]{12}$/.test(p[i])||/^[0-9]{4}-[0-9]{2}-[0-9]{2}/.test(p[i])){ ti=i; break; }
+        }
+        if(ti>0){ pct=parseFloat(p[ti+2]); t=p[ti]; }
       }
-      if(ti>0){ pct=parseFloat(p[ti+2]); t=p[ti]; }
     }
-    if(px==null||isNaN(px)) return;
-    if(t&&!stamp) stamp=t;
-    cells.push('<div class="cell"><div class="nm">'+esc(it.nm)+'<i>实时</i></div>'+
-      '<div class="px">'+fmtPx(px)+
-      (pct==null||isNaN(pct)?'':'<span class="ch '+qcls(pct)+'">'+
-        (pct>0?'+':'')+pct.toFixed(2)+'%</span>')+'</div></div>');
+    // 排序模式下即使某路行情没取到也保留格子：否则格子忽有忽无，用户会以为排序坏了，
+    // 还会因为数量变化触发整条重建、把正在拖的那格冲掉。
+    if(px==null||isNaN(px)){
+      if(!_lvEdit) return;
+      px=null; pct=null;
+    } else if(t&&!stamp){ stamp=t; }
+    const pxhtml = (px==null ? '—'
+      : fmtPx(px)+(pct==null||isNaN(pct)?'':'<span class="ch '+qcls(pct)+'">'+
+        (pct>0?'+':'')+pct.toFixed(2)+'%</span>'));
+    pxmap[it.c]=pxhtml;
+    codes.push(it.c);
+    cells.push('<div class="cell" data-c="'+it.c+'"'+(_lvEdit?' draggable="true"':'')+'>'+
+      '<div class="nm">'+esc(it.nm)+'<i>实时</i></div>'+
+      '<div class="px">'+pxhtml+'</div>'+
+      (_lvEdit?'<div class="mv"><button type="button" data-mv="-1" title="前移">←</button>'+
+        '<button type="button" data-mv="1" title="后移">→</button></div>':'')+
+      '</div>');
   });
+
+  // 排序模式下照常刷新价格（否则格子会挂着旧价当成实时），但只改 .px 的文本：
+  // 整格重建会把正在拖的节点和「← →」按钮一起冲掉，鼠标一松就落到别处。
+  if(_lvEdit && !force){
+    Object.keys(pxmap).forEach(function(c){
+      const el = box.querySelector(':scope > .cell[data-c="'+c+'"] > .px');
+      if(el) el.innerHTML = pxmap[c];
+    });
+    return;
+  }
+
   if(!cells.length){ box.style.display='none'; return; }
   box.style.display='';   // 之前失败被隐藏的，恢复显示（否则成功一次后永远看不见）
   // 「本次 HH:MM:SS」是刻意加的：页面挂在后台或接口静默失败时，这一行会停住不动，
@@ -1835,11 +1885,14 @@ function renderLive(){
              ':'+('0'+nw.getSeconds()).slice(-2);
   const perDay = (P.schedule && P.schedule.tods) ? P.schedule.tods.length : 6;
   const body = cells.join('');
+  // 格子顺序/集合的签名：只要有标的进出（行情掉了又回来）或用户改了顺序，
+  // 逐格 diff 的下标就对不上了 —— 必须整条重建，否则会把 A 的价写进 B 的格子。
+  const csig = codes.join(',') + (_lvEdit ? '#e' : '');
   // 价格没变就别重建 DOM。原来每 60 秒把 6 个格子整个 innerHTML 重写一遍，
   // 手机上会引起整条重排，页面正在滚动时会被"拽"一下 —— 用户感受就是「一直在刷新、很卡」。
   // 数据没变时只换掉「本次 HH:MM:SS」，证明确实拉过。
   const atEl = box.querySelector('.stamp i.now');
-  if(body === _liveSig && atEl){
+  if(body === _liveSig && atEl && csig === _liveCsig){
     atEl.textContent = at;
     return;
   }
@@ -1847,7 +1900,7 @@ function renderLive(){
   //   整条 innerHTML 重写会让正在滚动的手机页面被"拽"一下（2026-11-04 报障）。
   //   格子数量没变（还是同一批标的）时走逐格更新，只替换价格变了的那一两格。
   const cur = box.querySelectorAll(':scope > .cell');
-  if(_liveSig && atEl && cells.length && cur.length === cells.length){
+  if(_liveSig && atEl && csig === _liveCsig && cells.length && cur.length === cells.length){
     for(let i = 0; i < cells.length; i++){
       if(_liveCellHTML[i] !== cells[i]){
         cur[i].outerHTML = cells[i];
@@ -1860,10 +1913,21 @@ function renderLive(){
   }
   _liveCellHTML = cells.slice();
   _liveSig = body;
+  _liveCsig = csig;
+  box.classList.toggle('lvedit', _lvEdit);
+  if(_lvEdit){
+    box.innerHTML = body+
+      '<div class="stamp"><span class="lvtip">'+
+      '<span class="txt">拖动格子调顺序，或点格子里的 <b>←</b> <b>→</b> 逐个挪，改完点「完成」</span>'+
+      '<button type="button" class="lvbtn on" data-lv="done">完成</button>'+
+      '<button type="button" class="lvbtn" data-lv="reset">恢复默认</button></span></div>';
+    return;
+  }
   box.innerHTML = body+
     '<div class="stamp">'+
     '<span>行情时间 <b>'+(stamp?esc(stamp):'—')+
-    '</b> · 腾讯行情每 60 秒刷新（本次 <i class="now">'+at+'</i>）</span>'+
+    '</b> · 腾讯行情每 60 秒刷新（本次 <i class="now">'+at+'</i>）'+
+    '<button type="button" class="lvbtn" data-lv="sort">⇅ 排序</button></span>'+
     '<span><b>实时价不参与打分</b>；分数、各类曲线每交易日 '+
     perDay+' 次整体重算，创红比与实时行情条每分钟同步</span></div>';
 }
@@ -1949,7 +2013,120 @@ function renderCyRatio(){
 
 let _liveSig = '';
 let _liveCellHTML = [];   // 上一轮每格的 HTML，用于逐格 diff，避免整条 innerHTML 重建
+let _liveCsig = '';       // 上一轮的格子代码序列，顺序一变就得整条重建
 let _liveKill = null, _liveFail = 0, _liveNext = 0;
+
+/* ---------- 行情条自定义顺序 ----------
+   12 个格子的先后由自己定：进「排序」模式后拖动格子，或点格内的 ← → 挪。
+   顺序只存本机 localStorage（dca_live_order_v1），不进仓库 —— 这是显示偏好，
+   没必要为了它让每天 14 次跑批去改 config。换设备/清缓存就回默认。 */
+const LVO_KEY = 'dca_live_order_v1';
+let _lvOrder = (function(){
+  try{
+    const v = JSON.parse(localStorage.getItem(LVO_KEY) || '[]');
+    return Object.prototype.toString.call(v) === '[object Array]'
+      ? v.filter(function(x){ return typeof x === 'string'; }) : [];
+  }catch(e){ return []; }
+})();
+let _lvEdit = false, _lvDrag = null, _lvOver = null;
+
+// 按保存的顺序排；保存里没有的（新加的标的）接在末尾，仍用默认先后
+function liveOrdered(){
+  const by = {}; LIVE.forEach(function(it){ by[it.c] = it; });
+  const out = [], seen = {};
+  _lvOrder.forEach(function(c){ if(by[c] && !seen[c]){ out.push(by[c]); seen[c] = 1; } });
+  LIVE.forEach(function(it){ if(!seen[it.c]) out.push(it); });
+  return out;
+}
+function liveSaveOrder(codes){
+  _lvOrder = codes.slice();
+  try{
+    if(_lvOrder.length) localStorage.setItem(LVO_KEY, JSON.stringify(_lvOrder));
+    else localStorage.removeItem(LVO_KEY);
+  }catch(e){}     // 隐私模式/配额满：不存也行，只是下次打开回默认
+}
+function liveCodes(){ return liveOrdered().map(function(it){ return it.c; }); }
+function liveRepaint(){
+  _liveSig = ''; _liveCsig = ''; _liveCellHTML = [];   // 顺序变了，逐格 diff 的下标全错，强制整条重建
+  renderLive(true);
+}
+function liveSetEdit(on){
+  _lvEdit = !!on;
+  const box = document.getElementById('live');
+  if(box) box.classList.toggle('lvedit', _lvEdit);
+  liveRepaint();
+}
+function liveStep(code, delta){
+  const codes = liveCodes();
+  const i = codes.indexOf(code), j = i + delta;
+  if(i < 0 || j < 0 || j >= codes.length) return;
+  codes.splice(j, 0, codes.splice(i, 1)[0]);
+  liveSaveOrder(codes); liveRepaint();
+}
+// 拖到目标格上：往右拖落在目标后面，往左拖落在目标前面（跟常见排序组件一致）
+function liveDrop(code, target){
+  const codes = liveCodes();
+  const i = codes.indexOf(code), j = codes.indexOf(target);
+  if(i < 0 || j < 0 || i === j) return;
+  const from = codes.splice(i, 1)[0];
+  const k = codes.indexOf(target);          // 删掉后再定位，不自己算偏移
+  codes.splice(j > i ? k + 1 : k, 0, from);
+  liveSaveOrder(codes); liveRepaint();
+}
+
+document.addEventListener('click', function(e){
+  const t = e.target;
+  if(!t || !t.closest) return;
+  const btn = t.closest('[data-lv]');
+  if(btn){
+    const act = btn.getAttribute('data-lv');
+    if(act === 'sort') liveSetEdit(true);
+    else if(act === 'done') liveSetEdit(false);
+    else if(act === 'reset'){ liveSaveOrder([]); liveRepaint(); }
+    return;
+  }
+  const mv = t.closest('#live .mv button');
+  if(mv && _lvEdit){
+    const cell = mv.closest('.cell'); if(!cell) return;
+    liveStep(cell.getAttribute('data-c'), parseInt(mv.getAttribute('data-mv'), 10));
+  }
+});
+
+/* 拖动排序（桌面用原生 HTML5 DnD，手机靠上面的 ← → 按钮兜底）。
+   监听挂在 document 上而不是每个格子：格子每分钟会被重建，绑在格子上的监听会一起没。 */
+document.addEventListener('dragstart', function(e){
+  if(!_lvEdit) return;
+  const c = e.target.closest && e.target.closest('#live .cell');
+  if(!c) return;
+  _lvDrag = c.getAttribute('data-c');
+  c.classList.add('drag');
+  try{ e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', _lvDrag); }catch(_e){}
+});
+document.addEventListener('dragover', function(e){
+  if(!_lvEdit || !_lvDrag) return;
+  const c = e.target.closest && e.target.closest('#live .cell');
+  if(!c || c.getAttribute('data-c') === _lvDrag) return;
+  e.preventDefault();                       // 不拦的话浏览器不认这是放置区，drop 不触发
+  try{ e.dataTransfer.dropEffect = 'move'; }catch(_e){}
+  if(_lvOver && _lvOver !== c) _lvOver.classList.remove('over');
+  _lvOver = c; c.classList.add('over');
+});
+document.addEventListener('drop', function(e){
+  if(!_lvEdit || !_lvDrag) return;
+  const c = e.target.closest && e.target.closest('#live .cell');
+  if(!c) return;
+  e.preventDefault();
+  const from = _lvDrag;
+  _lvDrag = null;
+  if(_lvOver){ _lvOver.classList.remove('over'); _lvOver = null; }
+  liveDrop(from, c.getAttribute('data-c'));
+});
+document.addEventListener('dragend', function(e){
+  const c = e.target.closest && e.target.closest('#live .cell');
+  if(c) c.classList.remove('drag');
+  if(_lvOver){ _lvOver.classList.remove('over'); _lvOver = null; }
+  _lvDrag = null;
+});
 function loadLive(){
   if(document.hidden) return;
   if(Date.now() < _liveNext) return;          // 失败退避窗口内不再试

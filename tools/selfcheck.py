@@ -101,6 +101,12 @@ for tag in ('id="budin"', 'id="budflag"', 'id="plantot"', 'id="planbasis"', 'id=
 if pw and h.count("data-pw=") < len(pw):
     bad("摘要表的建议金额没带 data-pw，改预算时那一列不会同步")
 
+# ---------- 4c. 行情条自定义顺序（拖动 + ← →，顺序存本机）----------
+for tag in ('data-lv="sort"', 'data-lv="done"', 'data-lv="reset"', 'data-mv=',
+            "dca_live_order_v1", "liveOrdered", "liveStep", "liveDrop"):
+    if tag not in h:
+        bad(f"行情条自定义顺序缺标记 {tag}")
+
 # ---------- 4. 单标的数据完整性 ----------
 need = ("id", "name", "score", "multiplier", "label", "band_pos", "dimensions",
         "price", "price_date", "advisory_only", "gates")
