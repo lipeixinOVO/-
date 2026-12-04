@@ -2782,6 +2782,8 @@ SZ_DN = "#2f7d54"       # 阴线（收盘 < 开盘，跌）
 SZ_FIB = "#c9a227"      # 斐波那契回调线（黄）
 SZ_FIB_BND = "#d8c06a"  # 0%/100% 边界（浅黄，弱化）
 SZ_CUR = "#14161b"      # 当前价参考线
+SZ_MA = "#174f8c"       # 年线（250 日均线）：深蓝实线，全图最重的一条，别用金色系
+                        # —— 斐波那契已经是黄的，两个都黄就分不清哪条是趋势了
 
 
 def _sz_fib_pct(p):
@@ -2819,6 +2821,19 @@ def _sz_kline_svg(sz, w, h, fs=9.5, klines=None):
         if _p is not None:
             lo = min(lo, _p)
             hi = max(hi, _p)
+    # 年线也纳入纵轴，否则切到「近 1 月」时它常落在视口外、图上看不到这一条。
+    # ★ 但不能无条件纳入：2026-12-04 实测「近 1 月」窗口下，深成指/创业板指/创业板50
+    #   的年线在价格上方 25%~35%，硬塞进坐标会把 1 个月的蜡烛压成 2.5~3 倍细的一根根刺，
+    #   图就废了。所以设上限：放大超过 1.6 倍时退回「只看蜡烛」，年线改成角标文字
+    #   （「年线 13,788（在上方图外）」）—— 信息不丢，坐标不被拖烂。
+    mas = [k["ma"] for k in klines if k.get("ma") is not None]
+    ma_out = None
+    if mas:
+        lo2, hi2 = min(lo, min(mas)), max(hi, max(mas))
+        if (hi2 - lo2) <= (hi - lo) * 1.6 or not mas:
+            lo, hi = lo2, hi2
+        else:
+            ma_out = "up" if min(mas) > hi else ("down" if max(mas) < lo else "span")
     pad = (hi - lo) * 0.06
     ymin, ymax = lo - pad, hi + pad
 
@@ -2897,6 +2912,40 @@ def _sz_kline_svg(sz, w, h, fs=9.5, klines=None):
                  f'<tspan fill="{pct_col}" font-weight="{600 if (is_res or is_sup) else 400}">'
                  f'{_sz_fib_pct(f["pct"])}</tspan>'
                  f'<tspan dx="3" fill="#6b6e78">{f["price"]:,.0f}</tspan></text>')
+
+    # 年线（250 日均线）：全图最重的实线。它回答的是「现在在长期趋势上面还是下面」，
+    # 所以不能跟 5 条斐波那契黄金分割线混在一起 —— 深蓝、3px、实线、压在最上层附近。
+    ma_pts = [(X(i), Y(k["ma"])) for i, k in enumerate(klines) if k.get("ma") is not None]
+    m_fs = fs if w >= 600 else fs - 0.5
+    if ma_out:
+        # 年线不在这个窗口的纵轴范围内（短窗口 + 深跌时常见）：不画线，也不硬拉坐标，
+        # 在角落写清「它在哪、值多少」，比画一条假平线或干脆消失都强。
+        ma_val = mas[-1]
+        side = {"up": "在上方图外", "down": "在下方图外"}.get(ma_out, "在图外")
+        tag_y = PT + m_fs + 1 if ma_out != "down" else PT + ph - 4
+        o.append(f'<text x="{w-PR-3}" y="{tag_y:.1f}" text-anchor="end" fill="{SZ_MA}" '
+                 f'font-size="{m_fs}" font-weight="600" paint-order="stroke fill" '
+                 f'stroke="#fff" stroke-width="2.8" stroke-linejoin="round">'
+                 f'年线 {ma_val:,.0f}（{side}）</text>')
+    elif len(ma_pts) >= 2:
+        ma_d = "M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in ma_pts)
+        o.append(f'<path d="{ma_d}" fill="none" stroke="{SZ_MA}" '
+                 f'stroke-width="{3.2 if w >= 600 else 2.9}" '
+                 'stroke-linejoin="round" stroke-linecap="round"/>')
+        ma_val = mas[-1]
+        xe, ye = ma_pts[-1]
+        # 标签一律放在「远离现价那一侧」：年线贴着现价时两个标签都贴右端，
+        # 放同侧就是一坨黑；往背离方向放，天然拉开一截。
+        y_cur_pre = Y(cur)
+        ly = (ye - 6) if ye <= y_cur_pre else (ye + m_fs + 5)
+        if ly < PT + m_fs:            # 顶到画布上沿就翻到下方
+            ly = ye + m_fs + 5
+        elif ly > PT + ph:            # 顶到下沿就翻回上方
+            ly = ye - 6
+        o.append(f'<text x="{w-PR-3}" y="{ly:.1f}" text-anchor="end" fill="{SZ_MA}" '
+                 f'font-size="{m_fs}" font-weight="600" paint-order="stroke fill" '
+                 f'stroke="#fff" stroke-width="2.8" stroke-linejoin="round">'
+                 f'年线 {ma_val:,.0f}</text>')
 
     # 当前价参考线（最新收盘价；实时价在顶部提示条每分钟刷新）
     y_cur = Y(cur)
@@ -2997,7 +3046,7 @@ def _sz_kline_html(sz, hidden=False):
     <div class="delta"><span class="lb">日频数据</span>点击切换日期范围 · 「全部」看完整 0%~100% 斐波那契</div></div>
   {''.join(panes)}
   <div class="cap">{_esc(anchor_txt)}　·　当前价/压力/支撑距离为实时（腾讯行情每 60 秒），
-      K 线为日频、随跑批刷新</div>
+      K 线与年线为日频、随跑批刷新</div>
 </div>"""
 
 
@@ -3018,6 +3067,7 @@ def _sz_kline_sections(sz_list):
   <div class="mhead">
     <div class="t">指数技术位</div>
     <div class="sub">{_esc(names)}　·　斐波那契回调 · 黄色分界线 = 23.6% / 38.2% / 50% / 61.8% / 80.9%　·　
+      深蓝粗线 = 年线（250 日均线，站上=长期趋势在上方）　·　
       当前价夹在「支撑 / 压力」之间，涨跌幅与距离每分钟随实时价刷新</div>
   </div>
   <div class="szk-idx-tabs">{''.join(tabs)}</div>

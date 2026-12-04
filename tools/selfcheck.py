@@ -107,6 +107,25 @@ for tag in ('data-lv="sort"', 'data-lv="done"', 'data-lv="reset"', 'data-mv=',
     if tag not in h:
         bad(f"行情条自定义顺序缺标记 {tag}")
 
+# ---------- 4d. 指数技术位的年线（250 日均线）----------
+_i = h.find('id="szk-root"')
+if _i < 0:
+    bad('找不到指数技术位板块（id="szk-root"）')
+else:
+    _szk = h[_i:]
+    # 用「日期窗口 pane 数」当基准，不要数 <svg> —— szk 后面还有别的板块带 SVG，
+    # 从 szk-root 切到文末会把它们一起数进来（4 个多余的就是这么撞出来的）
+    _panes = _szk.count('class="sw" data-k=')
+    _ma = _szk.count(">年线 ")
+    if _panes == 0:
+        bad("指数技术位里没有一个日期窗口 pane")
+    elif _ma < _panes:
+        # 每个 pane 都该有一个年线标签：要么标在线端（年线 13,788），
+        # 要么标在角落（年线 13,788（在上方图外））。缺了说明某张图的年线没画。
+        bad(f"指数技术位有 {_panes} 个窗口图，但只有 {_ma} 个年线标签")
+    if 'stroke-width="3.2"' not in _szk:
+        bad("年线没加粗（找不到 stroke-width=3.2 的那条线）")
+
 # ---------- 4. 单标的数据完整性 ----------
 need = ("id", "name", "score", "multiplier", "label", "band_pos", "dimensions",
         "price", "price_date", "advisory_only", "gates")
