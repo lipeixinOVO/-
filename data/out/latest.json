@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04 17:29:10",
-  "generated_at_ts": 1796376550,
+  "generated_at": "2026-12-04 19:17:28",
+  "generated_at_ts": 1796383048,
   "generated_tz": "Asia/Shanghai",
   "trade_date": "2026-12-04",
   "base_amount": 1000,
@@ -185,7 +185,7 @@
               "score": 83.63,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva pe_history（2026-12-04 09:27 取）",
+              "source": "蛋卷基金 index_eva pe_history（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "PE 越低分位越低，价格越便宜、分数越高"
             },
@@ -197,7 +197,7 @@
               "score": 43.92,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva detail（2026-12-04 09:27 取）",
+              "source": "蛋卷基金 index_eva detail（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "蛋卷口径；交叉校验 PE 分位=0.184"
             }
@@ -218,7 +218,7 @@
               "score": 85.03,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .NDX（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService .NDX（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -230,7 +230,7 @@
               "score": 83.67,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .NDX（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService .NDX（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -251,7 +251,7 @@
               "score": 97.8,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪财经 US_MinKService .NDX（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService .NDX（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -263,7 +263,7 @@
               "score": 87.96,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .NDX（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService .NDX（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -284,7 +284,7 @@
               "score": 0.27,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-04 09:27 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -296,7 +296,7 @@
               "score": 1.43,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-04 09:27 取）",
+              "source": "美国财政部 yield_curve（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -325,10 +325,10 @@
             "fund_code": "040046",
             "fund_name": "华安纳斯达克100A",
             "tracking_error": 1.0,
-            "nav_date": "2026-12-02",
-            "nav": 7.5087,
-            "acc_nav": 7.5087,
-            "chg_pct": -0.55,
+            "nav_date": "2026-12-03",
+            "nav": 7.5732,
+            "acc_nav": 7.5732,
+            "chg_pct": 0.86,
             "subscribe_status": "暂停申购",
             "redeem_status": "开放赎回"
           },
@@ -336,10 +336,10 @@
             "fund_code": "000834",
             "fund_name": "大成纳斯达克100ETF联接A",
             "tracking_error": 1.03,
-            "nav_date": "2026-12-02",
-            "nav": 5.728,
-            "acc_nav": 5.728,
-            "chg_pct": -0.53,
+            "nav_date": "2026-12-03",
+            "nav": 5.7717,
+            "acc_nav": 5.7717,
+            "chg_pct": 0.76,
             "subscribe_status": "限制大额申购",
             "redeem_status": "开放赎回"
           },
@@ -347,10 +347,10 @@
             "fund_code": "016452",
             "fund_name": "南方纳斯达克100A",
             "tracking_error": 1.42,
-            "nav_date": "2026-12-02",
-            "nav": 2.11,
-            "acc_nav": 2.11,
-            "chg_pct": -0.51,
+            "nav_date": "2026-12-03",
+            "nav": 2.1271,
+            "acc_nav": 2.1271,
+            "chg_pct": 0.81,
             "subscribe_status": "限制大额申购",
             "redeem_status": "开放赎回"
           }
@@ -499,7 +499,7 @@
               "score": 84.79,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "新浪 .RSP ÷ .INX（2026-12-04 09:27 取）",
+              "source": "新浪 .RSP ÷ .INX（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "比值越低=资金越往大权重股挤、等权重相对越便宜，分数越高"
             },
@@ -511,7 +511,7 @@
               "score": 27.08,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService RSP（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "偏离对数趋势越多=越贵；CAPE 近似思路，趋势窗口 10 年"
             }
@@ -532,7 +532,7 @@
               "score": 47.78,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService RSP（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -544,7 +544,7 @@
               "score": 39.14,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService RSP（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -565,7 +565,7 @@
               "score": 86.03,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪财经 US_MinKService RSP（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -577,7 +577,7 @@
               "score": 53.9,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService RSP（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -598,7 +598,7 @@
               "score": 0.27,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-04 09:27 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -610,7 +610,7 @@
               "score": 1.43,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-04 09:27 取）",
+              "source": "美国财政部 yield_curve（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -628,10 +628,10 @@
         "fund_code": "096001",
         "fund_name": "大成标普500等权重指数(QDII)A人民币",
         "tracking_error": null,
-        "nav_date": "2026-12-02",
-        "nav": 2.8331,
-        "acc_nav": 3.5352,
-        "chg_pct": 0.42,
+        "nav_date": "2026-12-03",
+        "nav": 2.8373,
+        "acc_nav": 3.5394,
+        "chg_pct": 0.15,
         "subscribe_status": "限制大额申购",
         "redeem_status": "开放赎回",
         "fallbacks": [
@@ -639,10 +639,10 @@
             "fund_code": "008401",
             "fund_name": "大成标普500等权重指数(QDII)C人民币",
             "tracking_error": null,
-            "nav_date": "2026-12-02",
-            "nav": 2.8149,
-            "acc_nav": 3.0485,
-            "chg_pct": 0.42,
+            "nav_date": "2026-12-03",
+            "nav": 2.8189,
+            "acc_nav": 3.0525,
+            "chg_pct": 0.14,
             "subscribe_status": "限制大额申购",
             "redeem_status": "开放赎回"
           }
@@ -770,7 +770,7 @@
               "score": 69.19,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "usIXJ ÷ MSCI 990100（标普全球1200医疗 ÷ 全球大盘）（2026-12-04 09:27 取）",
+              "source": "usIXJ ÷ MSCI 990100（标普全球1200医疗 ÷ 全球大盘）（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "比价越高=医疗相对全球大盘越贵，分数越低；usIXJ 仅约 5 年历史，故为近 5 年分位"
             },
@@ -782,7 +782,7 @@
               "score": 22.97,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-04 09:27 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "偏离对数趋势越多=越贵；CAPE 近似思路。usIXJ 仅约 5 年历史，趋势窗口取 2 年（其余标的为 10 年）"
             }
@@ -803,7 +803,7 @@
               "score": 1.75,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-04 09:27 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -815,7 +815,7 @@
               "score": 32.03,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-04 09:27 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -836,7 +836,7 @@
               "score": 94.71,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-04 09:27 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -848,7 +848,7 @@
               "score": 25.13,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-04 09:27 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -869,7 +869,7 @@
               "score": 0.27,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-04 09:27 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -881,7 +881,7 @@
               "score": 1.43,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-04 09:27 取）",
+              "source": "美国财政部 yield_curve（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -1045,7 +1045,7 @@
               "score": 75.15,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva pe_history（2026-12-04 09:27 取）",
+              "source": "蛋卷基金 index_eva pe_history（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "PE 越低分位越低，价格越便宜、分数越高"
             },
@@ -1057,7 +1057,7 @@
               "score": 15.0,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva detail（2026-12-04 09:27 取）",
+              "source": "蛋卷基金 index_eva detail（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "蛋卷口径；交叉校验 PE 分位=0.252"
             }
@@ -1078,7 +1078,7 @@
               "score": 81.15,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .INX（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService .INX（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -1090,7 +1090,7 @@
               "score": 72.27,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .INX（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService .INX（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -1111,7 +1111,7 @@
               "score": 96.6,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪财经 US_MinKService .INX（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService .INX（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -1123,7 +1123,7 @@
               "score": 83.79,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .INX（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService .INX（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -1144,7 +1144,7 @@
               "score": 0.27,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-04 09:27 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -1156,7 +1156,7 @@
               "score": 1.43,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-04 09:27 取）",
+              "source": "美国财政部 yield_curve（2026-12-04 11:15 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -1174,10 +1174,10 @@
         "fund_code": "050025",
         "fund_name": "博时标普500ETF联接A",
         "tracking_error": null,
-        "nav_date": "2026-12-02",
-        "nav": 5.3571,
-        "acc_nav": 5.4161,
-        "chg_pct": -0.02,
+        "nav_date": "2026-12-03",
+        "nav": 5.358,
+        "acc_nav": 5.417,
+        "chg_pct": 0.02,
         "subscribe_status": "暂停申购",
         "redeem_status": "开放赎回",
         "fallbacks": [
@@ -1196,10 +1196,10 @@
             "fund_code": "006075",
             "fund_name": "博时标普500ETF联接C",
             "tracking_error": null,
-            "nav_date": "2026-12-02",
-            "nav": 5.1824,
-            "acc_nav": 5.1824,
-            "chg_pct": -0.03,
+            "nav_date": "2026-12-03",
+            "nav": 5.1832,
+            "acc_nav": 5.1832,
+            "chg_pct": 0.02,
             "subscribe_status": "暂停申购",
             "redeem_status": "开放赎回"
           }
@@ -1222,13 +1222,13 @@
       "advisory_only": false,
       "plan_weight": 0.0,
       "in_plan": false,
-      "price": 3659.5,
+      "price": 3671.4,
       "price_date": "2026-12-04",
       "month": {
         "base_date": "2026-11-04",
         "base": 4072.0,
         "end_date": "2026-12-04",
-        "end": 3659.5,
+        "end": 3671.4,
         "n": 23,
         "pts": [
           [
@@ -1321,38 +1321,38 @@
           ],
           [
             "2026-12-04",
-            -10.13
+            -9.84
           ]
         ],
-        "chg_month": -10.13,
-        "chg_week": -0.59,
+        "chg_month": -9.84,
+        "chg_week": -0.26,
         "week_from": "2026-11-27",
         "week_n": 5,
         "hi": 1.9,
         "lo": -13.1
       },
-      "score": 57.82,
+      "score": 57.76,
       "multiplier": 1.0,
       "label": "温和加码",
-      "band_pos": 15.2,
+      "band_pos": 14.7,
       "completeness": 1.0,
       "suggest_amount": null,
       "dimensions": [
         {
           "key": "valuation",
           "weight": 15,
-          "score": 21.42,
+          "score": 21.36,
           "anchor": "黄金无 PE，用 10 年价格分位 + 金/股比价",
           "metrics": [
             {
               "name": "金价 10 年名义分位",
-              "raw": 3659.5,
+              "raw": 3671.4,
               "unit": "",
-              "pct": 87.43,
-              "score": 12.57,
+              "pct": 87.52,
+              "score": 12.48,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "新浪外盘期货 GC 日线（2026-12-04 09:27 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "未做通胀调整，属近似口径"
             },
@@ -1364,7 +1364,7 @@
               "score": 34.69,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "东财 GC00Y ÷ 新浪 .INX（2026-12-04 09:27 取）",
+              "source": "东财 GC00Y ÷ 新浪 .INX（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "金/股比价越高说明黄金相对股票越贵"
             }
@@ -1374,30 +1374,30 @@
         {
           "key": "trend",
           "weight": 30,
-          "score": 99.65,
+          "score": 99.63,
           "anchor": null,
           "metrics": [
             {
               "name": "距 200 日均线偏离",
-              "raw": -0.1606,
+              "raw": -0.1579,
               "unit": "%",
               "pct": 0.42,
               "score": 99.58,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪外盘期货 GC 日线（2026-12-04 09:27 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
             {
               "name": "距 52 周高点回撤",
-              "raw": -0.3281,
+              "raw": -0.3259,
               "unit": "%",
-              "pct": 0.28,
-              "score": 99.72,
+              "pct": 0.32,
+              "score": 99.68,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪外盘期货 GC 日线（2026-12-04 09:27 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -1407,30 +1407,30 @@
         {
           "key": "sentiment",
           "weight": 25,
-          "score": 98.1,
+          "score": 97.94,
           "anchor": null,
           "metrics": [
             {
               "name": "20 日年化波动率",
-              "raw": 0.3194,
+              "raw": 0.3168,
               "unit": "%",
-              "pct": 97.24,
-              "score": 97.24,
+              "pct": 97.0,
+              "score": 97.0,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪外盘期货 GC 日线（2026-12-04 09:27 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
             {
               "name": "60 日动量",
-              "raw": -0.1664,
+              "raw": -0.1637,
               "unit": "%",
-              "pct": 0.6,
-              "score": 99.4,
+              "pct": 0.64,
+              "score": 99.36,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪外盘期货 GC 日线（2026-12-04 09:27 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -1451,7 +1451,7 @@
               "score": 0.27,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-04 09:27 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -1463,7 +1463,7 @@
               "score": 1.43,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-04 09:27 取）",
+              "source": "美国财政部 yield_curve（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -1474,17 +1474,17 @@
       "trend_flag": {
         "flag": "breakdown",
         "ma200_slope_60d": -0.0444,
-        "dev": -0.1606
+        "dev": -0.1579
       },
       "execution": {
         "why": "场外定投首选，跟踪上海金 AU9999，申购费 0.06%（天天基金 2026-10-22 查）；备选 002610 博时黄金ETF联接A。注意：本站评分口径是 COMEX 主力连续，落地标的是上海金，两者存在汇率与内外盘基差，长期方向一致但短期会有偏离",
         "fund_code": "000216",
         "fund_name": "华安黄金ETF联接A",
         "tracking_error": null,
-        "nav_date": "2026-12-03",
-        "nav": 2.7145,
-        "acc_nav": 2.7145,
-        "chg_pct": 1.58,
+        "nav_date": "2026-12-04",
+        "nav": 2.7058,
+        "acc_nav": 2.7058,
+        "chg_pct": -0.32,
         "subscribe_status": "开放申购",
         "redeem_status": "开放赎回",
         "fallbacks": [
@@ -1642,40 +1642,40 @@
         "hi": 0.0,
         "lo": -2.99
       },
-      "score": 38.51,
+      "score": 37.89,
       "multiplier": 0.8,
       "label": "偏贵，略减",
-      "band_pos": 87.6,
+      "band_pos": 82.4,
       "completeness": 1.0,
       "suggest_amount": null,
       "dimensions": [
         {
           "key": "valuation",
           "weight": 40,
-          "score": 23.68,
+          "score": 22.76,
           "anchor": "中证红利(000922) 指数估值，蛋卷口径",
           "metrics": [
             {
               "name": "股息率分位（PE 分位反向代理）",
-              "raw": 9.2093,
+              "raw": 9.2729,
               "unit": "",
-              "pct": 87.18,
-              "score": 12.82,
+              "pct": 87.77,
+              "score": 12.23,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva pe_history（2026-12-04 09:27 取）",
+              "source": "蛋卷基金 index_eva pe_history（2026-12-04 11:16 取）",
               "fetched_at": "",
-              "note": "真实股息率=0.0445，历史股息率序列不可得，用 PE 分位反向代理"
+              "note": "真实股息率=0.0442，历史股息率序列不可得，用 PE 分位反向代理"
             },
             {
               "name": "PB 分位",
-              "raw": 0.8954,
+              "raw": 0.9016,
               "unit": "",
-              "pct": 60.04,
-              "score": 39.96,
+              "pct": 61.44,
+              "score": 38.56,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva detail（2026-12-04 09:27 取）",
+              "source": "蛋卷基金 index_eva detail（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "蛋卷口径"
             }
@@ -1696,7 +1696,7 @@
               "score": 79.63,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "中证指数官网 indexCode=000922（2026-12-04 09:27 取）",
+              "source": "中证指数官网 indexCode=000922（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -1708,7 +1708,7 @@
               "score": 58.62,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "中证指数官网 indexCode=000922（2026-12-04 09:27 取）",
+              "source": "中证指数官网 indexCode=000922（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -1729,7 +1729,7 @@
               "score": 13.29,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "中证指数官网 indexCode=000922（2026-12-04 09:27 取）",
+              "source": "中证指数官网 indexCode=000922（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -1741,7 +1741,7 @@
               "score": 70.63,
               "weight": 40,
               "higher_is_cheaper": true,
-              "source": "中证指数官网 indexCode=000922（2026-12-04 09:27 取）",
+              "source": "中证指数官网 indexCode=000922（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "放量（恐慌或狂热）给分，需结合趋势看"
             }
@@ -1751,7 +1751,7 @@
         {
           "key": "macro",
           "weight": 25,
-          "score": 39.11,
+          "score": 38.1,
           "anchor": "A股10Y国债未接入，股债性价比暂用相对沪深300 强弱替代",
           "metrics": [
             {
@@ -1762,19 +1762,19 @@
               "score": 19.61,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "东财 000922 ÷ 000300（2026-12-04 09:27 取）",
+              "source": "东财 000922 ÷ 000300（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "红利相对大盘越强，性价比越低"
             },
             {
               "name": "沪深300 PE 分位（A股整体估值环境）",
-              "raw": 13.5778,
+              "raw": 13.501,
               "unit": "",
-              "pct": 68.35,
-              "score": 68.35,
+              "pct": 65.83,
+              "score": 65.83,
               "weight": 40,
               "higher_is_cheaper": true,
-              "source": "蛋卷基金 index_eva pe_history SH000300（2026-12-04 09:27 取）",
+              "source": "蛋卷基金 index_eva pe_history SH000300（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "大盘越贵，资金越倾向高股息防御，红利相对吸引力上升 → 方向为正"
             }
@@ -1801,13 +1801,13 @@
         "fallbacks": []
       },
       "fund_meta": {
-        "yeild": 0.0445,
-        "pe": 9.2093,
-        "pb": 0.8954
+        "yeild": 0.0442,
+        "pe": 9.2729,
+        "pb": 0.9016
       },
       "gates": [],
       "note": "本期不在计划内（只观察）。评分口径：中证红利指数 000922 本身",
-      "conclusion": "综合 38.5 分 → 0.8 倍（偏贵，略减）：估值偏贵，价格在均值下方。"
+      "conclusion": "综合 37.9 分 → 0.8 倍（偏贵，略减）：估值偏贵，价格在均值下方。"
     },
     {
       "id": "IXIC",
@@ -1942,7 +1942,7 @@
               "score": 83.63,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva pe_history（2026-12-04 09:27 取）",
+              "source": "蛋卷基金 index_eva pe_history（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "PE 越低分位越低，价格越便宜、分数越高"
             },
@@ -1954,7 +1954,7 @@
               "score": 43.92,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva detail（2026-12-04 09:27 取）",
+              "source": "蛋卷基金 index_eva detail（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "蛋卷口径；交叉校验 PE 分位=0.184"
             }
@@ -1975,7 +1975,7 @@
               "score": 83.59,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .IXIC（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService .IXIC（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -1987,7 +1987,7 @@
               "score": 80.67,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .IXIC（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService .IXIC（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -2008,7 +2008,7 @@
               "score": 97.08,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪财经 US_MinKService .IXIC（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService .IXIC（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -2020,7 +2020,7 @@
               "score": 86.03,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .IXIC（2026-12-04 09:27 取）",
+              "source": "新浪财经 US_MinKService .IXIC（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -2041,7 +2041,7 @@
               "score": 0.27,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-04 09:27 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -2053,7 +2053,7 @@
               "score": 1.43,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-04 09:27 取）",
+              "source": "美国财政部 yield_curve（2026-12-04 11:16 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -2082,12 +2082,13 @@
   "macro": {
     "ust_10y_real": 2.95,
     "ust_10y_nominal": 5.08,
-    "dxy": 105.23,
+    "dxy": null,
     "usdcnh": null,
-    "gold_spot": 3636.76
+    "gold_spot": 3648.7
   },
   "errors": [],
   "data_notes": [
+    "dxy 本期取不到（仅展示项，不影响分数）",
     "usdcny 本期取不到（仅展示项，不影响分数）"
   ],
   "labs": {
@@ -10267,17 +10268,17 @@
         18.46
       ],
       "live": {
-        "last": 21.08,
-        "chg": 2.62,
-        "chg_pct": 14.19,
+        "last": 20.16,
+        "chg": 1.7,
+        "chg_pct": 9.21,
         "prev_close": 18.46,
-        "at": "4:28 AM EST",
+        "at": "6:17 AM EST",
         "label": "警惕",
         "zone": [
           20,
           30
         ],
-        "pct": 72.3,
+        "pct": 67.8,
         "source": "CNBC 报价（quote.cnbc.com，CORS 开放，前端每分钟直连）"
       },
       "source": "CBOE 官方 VIX_History.csv（日频收盘，1990 起）"
