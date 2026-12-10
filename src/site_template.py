@@ -378,6 +378,9 @@ h2 .fq.snap{color:#8a6b25;border-color:rgba(156,120,47,.3);background:rgba(156,1
   border-radius:4px;border:1px solid rgba(156,120,47,.4);background:rgba(255,255,255,.7);
   color:#6b5423;cursor:pointer;white-space:nowrap}
 .ef-fail button:hover{background:rgba(198,168,96,.18)}
+/* 上次成功的快照（存 localStorage）：打开页面先铺上，再后台刷新。
+   否则首屏到第一次 efLoad 之间是一个 40px 空框，看起来像「这块没了」。 */
+.ef-stale{color:#8a6b25;background:rgba(156,120,47,.05)}
 @media (max-width:639px){
   .ef-card{padding:10px 11px 11px}
   .ef-card .k{font-size:9px;letter-spacing:.02em}
@@ -2321,8 +2324,8 @@ setTimeout(function(){ refreshVix(); }, 12000);
 setTimeout(function(){ refreshZhulong(); }, 8000);
 // 超短线擒龙：整段折叠开关（状态存 localStorage，刷新后保持）。
 zlFoldInit();
-// ETF 资金流：7 只并发拉腾讯分钟接口，首次延迟 15 秒错开首屏请求。
-setTimeout(function(){ efLoad(); }, 15000);
+// ETF 资金流：7 只并发拉腾讯分钟接口，首次延迟 5 秒（原 15 秒太慢，首屏会先看到一个空框）。
+setTimeout(function(){ efLoad(); }, 5000);
 
 const _narrow = (window.innerWidth || 1200) < 640;
 
@@ -2342,6 +2345,48 @@ const ETF_FLOW = [
   {c:'sh563800', nm:'中证A500',  color:'#5b8fa8'}
 ];
 let _efBusy = 0, _efNext = 0, _efFail = 0, _efCache = null, _efExpK = 3.0;
+/* 最近一次成功渲染的快照（含时间戳）存本机，只在浏览器里，不进仓库。
+   目的：刷新/重开页面时先把上一版图铺上去，不让卡片先空 5~20 秒。 */
+let _efBooted = false, _efAt = 0;
+const EF_KEY = 'dca_ef_last_v1';
+function efClock(ts){
+  const d = new Date(ts), p = function(x){ return ('0' + x).slice(-2); };
+  return (d.getMonth() + 1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+}
+function efTag(txt, withRetry){
+  const box = document.getElementById('etfflow');
+  if(!box) return;
+  let t = box.querySelector('.ef-stale');
+  if(!t){
+    t = document.createElement('div');
+    t.className = 'ef-fail ef-stale';
+    box.appendChild(t);
+  }
+  t.innerHTML = '<span>' + esc(txt) + '</span>' +
+    (withRetry ? '<button type="button" id="efretry">重试</button>' : '');
+  if(withRetry){
+    const rb = t.querySelector('#efretry');
+    if(rb) rb.addEventListener('click', efRetryClick);
+  }
+}
+function efRetryClick(){
+  const box = document.getElementById('etfflow');
+  _efFail = 0; _efNext = 0; _efBusy = 0;      // 绕过退避，也不累计失败次数
+  if(box && !_efBooted) box.innerHTML = '<div class="ef-note">正在加载腾讯行情分钟数据…</div>';
+  else efTag('正在重新取腾讯分钟数据…');
+  efLoad();
+}
+function efBoot(){
+  const box = document.getElementById('etfflow');
+  if(!box) return;
+  let c = null;
+  try{ c = JSON.parse(localStorage.getItem(EF_KEY) || 'null'); }catch(e){ return; }
+  if(!c || !c.html || !c.at) return;
+  if(Date.now() - c.at > 7 * 86400000) return;   // 超过 7 天的快照不如不显示（会把旧额当现价）
+  _efBooted = true; _efAt = c.at;
+  box.innerHTML = c.html;
+  efTag('显示 ' + efClock(c.at) + ' 的快照，正在取最新…');
+}
 function efFmtAmt(yuan){
   if(yuan == null || isNaN(yuan)) return '—';
   if(yuan >= 1e8) return (yuan/1e8).toFixed(2)+'亿';
@@ -2392,26 +2437,27 @@ function efLoad(){
     if(ok.length >= 3){
       _efCache = {rows:got, at:new Date()};
       _efFail = 0; _efNext = 0;
-      efRender();
+      efRender(true);                     // true = 成功取数，顺手更新本机快照
     }else{
       _efFail++;
       _efNext = Date.now() + (_efFail>=3?900000:(_efFail===2?300000:60000));
       // 失败不再静默隐藏：留一行可见说明 + 重试入口。
       // 隐藏的代价是读者分不清「这板块不存在」和「这会儿取不到」，
       // 而他刚要求加的就是这个板块 —— 消失比报错更让人困惑。
-      // 已有旧快照时不动它（数据虽然是上次的，仍比空白信息量大）。
+      // 已有旧快照时不动图，只把顶部那行说明改成「更新失败」，图仍是上次的。
       if(!_efCache){
-        box.style.display = '';
-        box.innerHTML = '<div class="ef-fail"><span>'+
-          '<b>分钟成交额暂时取不到</b>　腾讯接口无响应或当前网络受限；'+
-          '这块只做观察，不影响下方分数、倍数与本月金额。</span>'+
-          '<button type="button" id="efretry">重试</button></div>';
-        const rb = document.getElementById('efretry');
-        if(rb) rb.addEventListener('click', function(){
-          _efFail = 0; _efNext = 0; _efBusy = 0;      // 绕过退避，也不累计失败次数
-          box.innerHTML = '<div class="ef-note">正在加载腾讯行情分钟数据…</div>';
-          efLoad();
-        });
+        if(_efBooted && _efAt){
+          efTag('更新失败（腾讯接口无响应或当前网络受限）· 仍显示 ' + efClock(_efAt) +
+                ' 的快照，不影响下方分数与倍数', true);
+        }else{
+          box.style.display = '';
+          box.innerHTML = '<div class="ef-fail"><span>'+
+            '<b>分钟成交额暂时取不到</b>　腾讯接口无响应或当前网络受限；'+
+            '这块只做观察，不影响下方分数、倍数与本月金额。</span>'+
+            '<button type="button" id="efretry">重试</button></div>';
+          const rb = document.getElementById('efretry');
+          if(rb) rb.addEventListener('click', efRetryClick);
+        }
       }
     }
   };
@@ -2436,7 +2482,7 @@ function efLoad(){
       .then(settle, settle);
   });
 }
-function efRender(){
+function efRender(save){
   const box = document.getElementById('etfflow');
   if(!box || !_efCache) return;
   const rows = _efCache.rows;
@@ -2548,10 +2594,22 @@ function efRender(){
       '<b>边界</b>：<span class="warn">只标客观数字与异动位置，不推断「护盘 / 托底 / 国家队」'+
       '——那需要逐笔资金流与持仓数据，公开分钟接口拿不到，本站不搬别人的结论。</span>'+
       '异动阈值与放量口径写在上方卡片，可自行复核。<br>'+
-      '<b>频率</b>：浏览器每 60 秒直连，失败按 1→5→15 分钟退避；取不到整块隐藏，'+
-      '不影响分数与倍数。无后端、不落库、不参与打分。'+
+      '<b>频率</b>：浏览器每 60 秒直连，失败按 1→5→15 分钟退避；取不到会留一行说明 + 重试入口，'+
+      '并保留上次成功的快照，不静默消失，也不影响分数与倍数。无后端、不落库、不参与打分。'+
     '</div>';
+  // 成功后留一份本机快照：下次打开先铺图，再后台刷新（改窗口宽度重画的调用不带 save，
+  // 免得把「上次取数时间」刷成本地重绘的时间）。
+  if(save){
+    try{
+      localStorage.setItem(EF_KEY, JSON.stringify({at:Date.now(), html:box.innerHTML}));
+      _efAt = Date.now(); _efBooted = false;
+    }catch(e){}                                  // 隐私模式/配额满：忽略，纯显示优化
+  }
 }
+
+/* ETF 先铺上次的快照（本机有的话），再等首轮 efLoad / 心跳更新。
+   放在这里是因为它要读 EF_KEY / _efAt 这些 const/let，早于定义调用会踩 TDZ。 */
+efBoot();
 
 /* ---------- 统一心跳 ----------
    原来三个 setInterval 各跑各的：移动端回前台瞬间所有定时器一起补触发，
