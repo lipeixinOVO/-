@@ -338,6 +338,45 @@ h2 .fq.snap{color:#8a6b25;border-color:rgba(156,120,47,.3);background:rgba(156,1
 .live .mv button:hover{border-color:rgba(47,111,176,.5);color:#2f6fb0}
 .live .mv button:active{background:rgba(47,111,176,.16)}
 
+/* ---------- ETF 资金流观察（纯前端 · 不参与打分） ---------- */
+.etfflow{margin:12px 0 16px;border:1px solid var(--line);border-radius:var(--r);
+  background:linear-gradient(180deg,var(--card-a),var(--card-b));overflow:hidden;
+  content-visibility:auto;contain-intrinsic-size:auto 430px}
+.ef-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line)}
+.ef-card{background:var(--card-a);padding:12px 14px 13px;min-width:0}
+.ef-card .k{font-size:9.5px;color:var(--dim2);letter-spacing:.08em;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis}
+.ef-card .v{font-size:22px;font-weight:600;color:var(--txt);margin-top:3px;
+  font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.ef-card .v small{font-size:11px;font-weight:400;color:var(--dim2);margin-left:3px}
+.ef-card .s{font-size:10px;color:var(--dim2);margin-top:2px;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis}
+.ef-card .s b{font-weight:600}
+.ef-chart{padding:10px 12px 4px}
+.ef-chart svg{display:block;width:100%;height:auto}
+.ef-legend{display:flex;flex-wrap:wrap;gap:4px 14px;padding:4px 14px 9px;
+  font-size:10.5px;color:var(--dim2)}
+.ef-legend span{white-space:nowrap}
+.ef-legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;
+  vertical-align:-1px}
+.ef-legend b{color:var(--txt);font-weight:500;font-variant-numeric:tabular-nums}
+.ef-legend b .up{color:#b4452e}
+.ef-legend b .dn{color:#2f7d54}
+.ef-card .s b.up{color:#b4452e}
+.ef-card .s b.dn{color:#2f7d54}
+.ef-note{border-top:1px solid var(--line);padding:9px 14px 11px;font-size:10px;
+  color:var(--dim2);line-height:1.7}
+.ef-note b{color:var(--dim);font-weight:500}
+.ef-note .warn{color:#8a6b25}
+@media (max-width:639px){
+  .ef-card{padding:10px 11px 11px}
+  .ef-card .k{font-size:9px;letter-spacing:.02em}
+  .ef-card .v{font-size:17px}
+  /* 窄屏三列很挤，副标题允许折行显示完整（关键对比数字不能被省略号吃掉） */
+  .ef-card .s{white-space:normal;line-height:1.4;font-size:9px}
+  .ef-legend{gap:3px 10px;font-size:10px}
+}
+
 /* ---------- 图表 ---------- */
 .charthint{display:flex;gap:18px;flex-wrap:wrap;margin:0 2px 10px;font-size:11px;
   color:var(--dim2);letter-spacing:.02em}
@@ -2210,8 +2249,217 @@ loadLive();
 setTimeout(function(){ refreshVix(); }, 12000);
 // 超短线擒龙：盘中每分钟直连东财。首次延迟 8 秒（非交易时段会自己跳过）。
 setTimeout(function(){ refreshZhulong(); }, 8000);
+// ETF 资金流：7 只并发拉腾讯分钟接口，首次延迟 15 秒错开首屏请求。
+setTimeout(function(){ efLoad(); }, 15000);
 
 const _narrow = (window.innerWidth || 1200) < 640;
+
+/* ---------- ETF 资金流观察（纯前端 · 不参与打分 · 不做方向推断） ----------
+   数据来自腾讯行情分钟接口 day/query，一次一只、返回最近 5 个交易日、每日 267 个
+   分钟点「HHMM 价 累计成交量(手) 累计成交额(元)」。7 只并发 fetch，带 CORS，
+   前端差分出每分钟成交额，算合计/较昨同期/放量/异动打点，只标客观数字与位置，
+   不推断「护盘/托底/国家队」——那是别人算法的结论，本站不搬。
+   取不到就整块隐藏，绝不影响分数与倍数（跟实时行情条同待遇）。 */
+const ETF_FLOW = [
+  {c:'sh510050', nm:'上证50',    color:'#8a6b25'},
+  {c:'sh510300', nm:'沪深300',   color:'#2f6fb0'},
+  {c:'sh510500', nm:'中证500',   color:'#2f7d54'},
+  {c:'sh588000', nm:'科创50',    color:'#7a5aa8'},
+  {c:'sz159915', nm:'创业板',    color:'#b4452e'},
+  {c:'sh512100', nm:'中证1000',  color:'#b07a2e'},
+  {c:'sh563800', nm:'中证A500',  color:'#5b8fa8'}
+];
+let _efBusy = 0, _efNext = 0, _efFail = 0, _efCache = null, _efExpK = 3.0;
+function efFmtAmt(yuan){
+  if(yuan == null || isNaN(yuan)) return '—';
+  if(yuan >= 1e8) return (yuan/1e8).toFixed(2)+'亿';
+  if(yuan >= 1e4) return (yuan/1e4).toFixed(1)+'万';
+  return yuan.toFixed(0);
+}
+/* 单分钟成交额 > 近 20 分钟均值 × 阈值 即为一次「放量异动」。规则公开、只标位置。 */
+function efSpikes(per, k){
+  const out = [];
+  for(let i=20;i<per.length;i++){
+    let s=0; for(let j=i-20;j<i;j++) s+=per[j];
+    if(per[i] > (s/20)*k) out.push(i);
+  }
+  return out;
+}
+/* [0,hi] 切成整齐刻度（步长 1/2/2.5/5 ×10^k），跟 Python 侧 _nice_ticks 同口径 */
+function niceTicks(lo, hi, n){
+  n = n || 4;
+  if(!(hi>lo)) hi = lo+1;
+  const raw = (hi-lo)/n;
+  const e = Math.pow(10, Math.floor(Math.log10(raw)));
+  const f = raw/e;
+  const step = (f<=1?1:(f<=2?2:(f<=2.5?2.5:(f<=5?5:10)))) * e;
+  const out = [];
+  for(let v=Math.ceil(lo/step)*step; v<=hi+step*0.5; v+=step) out.push(v);
+  // 顶部刻度必须 >= hi，否则尖峰会画出画布上边界（截断目视等于数据丢失）
+  if(out.length && out[out.length-1] < hi) out.push(out[out.length-1] + step);
+  return out.length>=2 ? out : [lo, hi];
+}
+function efLoad(){
+  const box = document.getElementById('etfflow');
+  if(!box || document.hidden) return;
+  if(_efBusy || Date.now() < _efNext) return;
+  _efBusy = 1;
+  const ctl = ('AbortController' in window) ? new AbortController() : null;
+  const killer = ctl ? setTimeout(function(){ ctl.abort(); }, 12000) : null;
+  let doneN = 0; const got = [];
+  const settle = function(){
+    doneN++;
+    if(doneN < ETF_FLOW.length) return;
+    if(killer) clearTimeout(killer);
+    _efBusy = 0;
+    const ok = got.filter(function(x){ return x && x.length >= 2; });
+    if(ok.length >= 3){
+      _efCache = {rows:got, at:new Date()};
+      _efFail = 0; _efNext = 0;
+      efRender();
+    }else{
+      _efFail++;
+      _efNext = Date.now() + (_efFail>=3?900000:(_efFail===2?300000:60000));
+      if(!_efCache){ box.style.display='none'; }
+    }
+  };
+  ETF_FLOW.forEach(function(it, idx){
+    fetch('https://web.ifzq.gtimg.cn/appstock/app/day/query?code='+it.c+'&_='+Date.now(),
+      {mode:'cors', cache:'no-store', signal:ctl ? ctl.signal : undefined})
+      .then(function(r){ return r.ok ? r.json() : Promise.reject(r.status); })
+      .then(function(j){
+        const node = j && j.data && j.data[it.c];
+        const days = node && node.data;
+        if(!days || days.length < 2) throw new Error('no days');
+        const parse = function(d){
+          return (d.data || []).map(function(s){
+            const p = s.split(/[ \t]+/);
+            return {t:p[0], amt:parseFloat(p[3])};
+          }).filter(function(x){ return !isNaN(x.amt); });
+        };
+        got[idx] = {cur:parse(days[0]), prev:parse(days[1]),
+                    curDate:days[0].date, prevDate:days[1].date};
+      })
+      .catch(function(){ got[idx] = null; })
+      .then(settle, settle);
+  });
+}
+function efRender(){
+  const box = document.getElementById('etfflow');
+  if(!box || !_efCache) return;
+  const rows = _efCache.rows;
+  const n = rows.reduce(function(m,r){ return r && r.cur.length>m ? r.cur.length:m; },0);
+  if(n < 30) return;
+  const want = Math.min(n, 267);
+  // 每只：当日累计末值、上一交易日同期累计、分钟成交额序列、放量点
+  let curSum=0, prevSum=0, strong=0;
+  const lines=[];
+  rows.forEach(function(r, idx){
+    if(!r) return;
+    const cc = r.cur.slice(0, want), pp = r.prev.slice(0, want);
+    const curLast = cc[cc.length-1] ? cc[cc.length-1].amt : 0;
+    const prevAt  = pp[pp.length-1] ? pp[pp.length-1].amt : 0;
+    curSum += curLast; prevSum += prevAt;
+    const yoy = prevAt>0 ? (curLast/prevAt-1)*100 : null;
+    if(yoy != null && yoy > 5) strong++;
+    const per = [];
+    for(let i=0;i<cc.length;i++) per.push(Math.max(0, cc[i].amt - (i>0?cc[i-1].amt:0)));
+    lines.push({nm:ETF_FLOW[idx].nm, color:ETF_FLOW[idx].color, per:per, yoy:yoy,
+                amt:curLast});
+  });
+  box.style.display = '';
+  const yoyTot = prevSum>0 ? (curSum/prevSum-1)*100 : null;
+  const yoyCls = yoyTot==null ? '' : (yoyTot>0.0001?'up':(yoyTot< -0.0001?'dn':''));
+  const yoyTxt = yoyTot==null ? '—' : (yoyTot>0?'+':'')+yoyTot.toFixed(1)+'%';
+  const nw = new Date();
+  const at = ('0'+nw.getHours()).slice(-2)+':'+('0'+nw.getMinutes()).slice(-2)+':'+('0'+nw.getSeconds()).slice(-2);
+  const d0 = rows.find(function(x){return x;});
+  const dstr = d0 ? d0.curDate.slice(0,4)+'-'+d0.curDate.slice(4,6)+'-'+d0.curDate.slice(6,8) : '—';
+  const pstr = d0 ? d0.prevDate.slice(0,4)+'-'+d0.prevDate.slice(4,6)+'-'+d0.prevDate.slice(6,8) : '—';
+
+  // 画布：窄屏 430 / 宽屏 980，跟其它图同一套响应式画布
+  const W = _narrow ? 430 : 980, H = _narrow ? 250 : 260;
+  const PL = _narrow ? 40 : 52, PR = _narrow ? 12 : 18, PT = 14, PB = 30;
+  let mx = 0;
+  lines.forEach(function(L){ L.per.forEach(function(v){ if(v>mx) mx=v; }); });
+  if(mx<=0) mx=1;
+  const nice = niceTicks(0, mx, 4);
+  const top = nice[nice.length-1];
+  const X = function(i){ return PL + (W-PL-PR) * (want<=1?0:i/(want-1)); };
+  const Y = function(v){ return PT + (H-PT-PB) * (1-v/top); };
+  let grid = '';
+  nice.forEach(function(t){
+    const y = Y(t);
+    grid += '<line x1="'+PL+'" y1="'+y.toFixed(1)+'" x2="'+(W-PR)+'" y2="'+y.toFixed(1)+
+            '" stroke="rgba(20,22,27,.10)" stroke-width="1"/>';
+    grid += '<text x="'+(PL-6)+'" y="'+(y+3).toFixed(1)+'" text-anchor="end" font-size="9" '+
+            'fill="#878a93">'+(t>=1e8?(t/1e8).toFixed(0)+'亿':(t/1e4).toFixed(0)+'万')+'</text>';
+  });
+  // 横轴时间刻度：分钟序列首点=09:30，索引按 267 点线性推算到对应钟点
+  const tlab = _narrow ? [['09:30',0],['11:30',120],['14:00',180],['15:00',266]]
+                       : [['09:30',0],['10:30',60],['11:30',120],['13:30',150],['14:30',210],['15:00',266]];
+  tlab.forEach(function(p){
+    const i = Math.min(p[1], want-1), x = X(i);
+    grid += '<text x="'+x.toFixed(1)+'" y="'+(H-9)+'" text-anchor="middle" font-size="9" '+
+            'fill="#878a93">'+p[0]+'</text>';
+  });
+  let paths = '';
+  lines.forEach(function(L){
+    let d='';
+    L.per.forEach(function(v,i){ d += (i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)+' '; });
+    paths += '<path d="'+d+'" fill="none" stroke="'+L.color+'" stroke-width="1.5" '+
+             'stroke-opacity=".78" vector-effect="non-scaling-stroke"/>';
+  });
+  // 放量打点：合计成交额曲线上标前几个共同异动时刻（只标位置，不命名行为）
+  let agg = new Array(want).fill(0);
+  lines.forEach(function(L){ for(let i=0;i<want && i<L.per.length;i++) agg[i]+=L.per[i]; });
+  const asp = efSpikes(agg, _efExpK);
+  const picked = [], GAP = 18;
+  for(let i=0;i<asp.length;i++){
+    if(!picked.length || asp[i]-picked[picked.length-1] >= GAP) picked.push(asp[i]);
+    if(picked.length>=6) break;
+  }
+  let dots='';
+  picked.forEach(function(i,k){
+    const x=X(i), y=Y(agg[i]);
+    dots += '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="9" fill="#fff" '+
+            'stroke="#b4452e" stroke-width="1.2"/>';
+    dots += '<text x="'+x.toFixed(1)+'" y="'+(y+3.2).toFixed(1)+'" text-anchor="middle" '+
+            'font-size="9" fill="#b4452e">'+(k+1)+'</text>';
+  });
+  const svg = '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="7 只 ETF 分钟成交额曲线">'+
+              '<title>7 只宽基 ETF 分钟成交额与放量异动打点</title>'+grid+paths+dots+'</svg>';
+  let legend = '';
+  lines.forEach(function(L){
+    legend += '<span><i style="background:'+L.color+'"></i>'+esc(L.nm)+' <b>'+efFmtAmt(L.amt)+
+              (L.yoy==null?'':' <span class="'+(L.yoy>0?'up':(L.yoy<0?'dn':''))+'">'+
+               (L.yoy>0?'+':'')+L.yoy.toFixed(1)+'%</span>')+'</b></span>';
+  });
+  box.innerHTML =
+    '<div class="ef-cards">'+
+      '<div class="ef-card"><div class="k">核心ETF成交额 · 合计</div>'+
+        '<div class="v">'+efFmtAmt(curSum)+'</div>'+
+        '<div class="s">较上一交易日同期 <b class="'+yoyCls+'">'+yoyTxt+'</b> · '+lines.length+' 只合计</div></div>'+
+      '<div class="ef-card"><div class="k">明显放量 ETF</div>'+
+        '<div class="v">'+strong+' <small>/ '+lines.length+'</small></div>'+
+        '<div class="s">当期累计额 &gt; 上一交易日同期 +5%</div></div>'+
+      '<div class="ef-card"><div class="k">分钟放量异动</div>'+
+        '<div class="v">'+picked.length+' <small>处</small></div>'+
+        '<div class="s">合计单分钟 &gt; 近 20 分钟均值 × '+_efExpK.toFixed(1)+'</div></div>'+
+    '</div>'+
+    '<div class="ef-chart">'+svg+'</div>'+
+    '<div class="ef-legend">'+legend+'</div>'+
+    '<div class="ef-note">'+
+      '<b>口径</b>：腾讯行情 <span class="mono">web.ifzq.gtimg.cn</span> 分钟接口，'+
+      '数据日 <b>'+dstr+'</b>（对比日 '+pstr+'），本次 <b>'+at+'</b> 拉取；'+
+      '成交额为当日累计，分钟值由相邻两分钟差分得到。<br>'+
+      '<b>边界</b>：<span class="warn">只标客观数字与异动位置，不推断「护盘 / 托底 / 国家队」'+
+      '——那需要逐笔资金流与持仓数据，公开分钟接口拿不到，本站不搬别人的结论。</span>'+
+      '异动阈值与放量口径写在上方卡片，可自行复核。<br>'+
+      '<b>频率</b>：浏览器每 60 秒直连，失败按 1→5→15 分钟退避；取不到整块隐藏，'+
+      '不影响分数与倍数。无后端、不落库、不参与打分。'+
+    '</div>';
+}
 
 /* ---------- 统一心跳 ----------
    原来三个 setInterval 各跑各的：移动端回前台瞬间所有定时器一起补触发，
@@ -2219,7 +2467,7 @@ const _narrow = (window.innerWidth || 1200) < 640;
    浏览器周期性唤醒。现在只留一个 60 秒心跳，各任务按自己的周期节流：
    实时条 60s · VIX 报价 60s（各自另带失败退避）· 新版本探测 窄屏 10min / 宽屏 3min。
    后台全停；回前台延迟 3 秒补一轮（避开恢复渲染高峰），30 秒内不重复补。 */
-let _hbLive = 0, _hbVix = 0, _hbVer = 0, _hbZl = 0, _hbResume = 0;
+let _hbLive = 0, _hbVix = 0, _hbVer = 0, _hbZl = 0, _hbEf = 0, _hbResume = 0;
 const _VER_EVERY = _narrow ? 600000 : 180000;
 function heartbeat(force){
   if(document.hidden) return;
@@ -2231,6 +2479,7 @@ function heartbeat(force){
   if(now - _hbLive >= 60000){ _hbLive = now; loadLive(); }
   if(now - _hbVix >= 60000){ _hbVix = now; refreshVix(); }
   if(now - _hbZl >= 60000){ _hbZl = now; refreshZhulong(); }
+  if(now - _hbEf >= 60000){ _hbEf = now; efLoad(); }
   if(now - _hbVer >= _VER_EVERY){ _hbVer = now; checkNewer(); }
 }
 setInterval(function(){ heartbeat(false); }, 60000);
@@ -2293,7 +2542,8 @@ window.addEventListener('resize', function(){
   if(window.innerWidth === _lastW) return;
   _lastW = window.innerWidth;
   clearTimeout(_rz);
-  _rz = setTimeout(function(){ renderChart(); }, 200);
+  // ETF 图的画布也随屏宽切 430 / 980，宽度变了要重画（用缓存，不发请求）
+  _rz = setTimeout(function(){ renderChart(); if(_efCache) efRender(); }, 200);
 });
 """
 
@@ -3647,6 +3897,8 @@ def render(payload):
 
 <div class="live" id="live"></div>
 {vix_sec}
+<h2>ETF 资金流 <small>7 只宽基 ETF · 分钟成交额与放量异动 · 不参与打分 · 不做方向推断</small><em class="fq rt">盘中实时</em></h2>
+<div class="etfflow" id="etfflow"><div class="ef-note">正在加载腾讯行情分钟数据…</div></div>
 {sig_sec}
 <div class="macro" id="macro"></div>
 
