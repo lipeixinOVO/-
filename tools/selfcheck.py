@@ -126,6 +126,38 @@ else:
     if 'stroke-width="3.2"' not in _szk:
         bad("年线没加粗（找不到 stroke-width=3.2 的那条线）")
 
+# ---------- 4e. ETF 分钟成交额板块（纯前端，7 只宽基）----------
+# 这一块没有服务端数据，全部靠浏览器 fetch 腾讯分钟接口，所以静态自检只能查
+# 「代码还在不在 + 关键口径有没有被改掉」。真正能不能出数由线上浏览器决定。
+_i = h.find('id="etfflow"')
+if _i < 0:
+    bad('找不到 ETF 成交额板块（id="etfflow"）')
+else:
+    # 不能从 id="etfflow" 往后切片：HTML 区块在 body 里，JS 在文末的 <script> 里，
+    # 后半段的函数名根本不在切片范围内。这些标记全页唯一，直接查全文。
+    _ef = h
+    for _tag, _why in (
+        ("function efLoad", "加载函数被删了"),
+        ("function efRender", "渲染函数被删了"),
+        ("web.ifzq.gtimg.cn/appstock/app/day/query", "分钟数据接口地址被改了"),
+        ("_efExpK", "异动阈值常量不见了"),
+        # got[idx] 是对象 {cur,prev,...}，判定必须用 x.cur.length。
+        # 写成 x.length 会恒为 false，7 个请求全成功也走失败分支 —— 2026-12-10 踩过。
+        ("x.cur && x.cur.length", "成功判定写错了（对象没有 .length，会导致永远判失败）"),
+        ("ef-fail", "取不到数据时的兜底提示没了（会退化成静默隐藏）"),
+        ("efretry", "兜底提示里的重试按钮没了"),
+    ):
+        if _tag not in _ef:
+            bad(f"ETF 板块：{_why}（缺 {_tag}）")
+    # 7 只宽基 ETF 一个都不能少：科创50 / 创业板是用户点名要的
+    for _c in ("sh510050", "sh510300", "sh510500", "sh588000",
+               "sz159915", "sh512100", "sh563800"):
+        if _c not in _ef:
+            bad(f"ETF 板块缺少 {_c}（7 只宽基应全在）")
+    # 分钟点按索引铺、午休要压缩：267 点 = 121（9:30–11:30）+ 146（13:00–15:00）
+    if "267" not in _ef:
+        bad("ETF 板块的分钟点数（267）不见了，午休压缩逻辑可能被改坏")
+
 # ---------- 4. 单标的数据完整性 ----------
 need = ("id", "name", "score", "multiplier", "label", "band_pos", "dimensions",
         "price", "price_date", "advisory_only", "gates")

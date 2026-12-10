@@ -368,6 +368,16 @@ h2 .fq.snap{color:#8a6b25;border-color:rgba(156,120,47,.3);background:rgba(156,1
   color:var(--dim2);line-height:1.7}
 .ef-note b{color:var(--dim);font-weight:500}
 .ef-note .warn{color:#8a6b25}
+/* 取不到数据时保留一块可见提示：静默 display:none 会让人分不清
+   「本来就没这个板块」和「网络临时不通」—— 2026-12-10 改 */
+.ef-fail{display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  justify-content:space-between;padding:13px 14px;font-size:10.5px;
+  color:var(--dim2);line-height:1.7}
+.ef-fail b{color:#8a6b25;font-weight:500}
+.ef-fail button{font:inherit;font-size:10px;line-height:1.5;padding:2px 11px;
+  border-radius:4px;border:1px solid rgba(156,120,47,.4);background:rgba(255,255,255,.7);
+  color:#6b5423;cursor:pointer;white-space:nowrap}
+.ef-fail button:hover{background:rgba(198,168,96,.18)}
 @media (max-width:639px){
   .ef-card{padding:10px 11px 11px}
   .ef-card .k{font-size:9px;letter-spacing:.02em}
@@ -2312,7 +2322,11 @@ function efLoad(){
     if(doneN < ETF_FLOW.length) return;
     if(killer) clearTimeout(killer);
     _efBusy = 0;
-    const ok = got.filter(function(x){ return x && x.length >= 2; });
+    // ★ 2026-12-10 修：这里原来写的是 x && x.length >= 2。
+    //   但 got[idx] 存的是对象 {cur, prev, curDate, prevDate}，对象没有 .length
+    //   → undefined >= 2 恒为 false → ok 永远空 → 即使 7 个 fetch 全成功也走失败分支。
+    //   上一轮的 mock 测试是直接调 efRender 注入数据，绕过了这条判定，所以没暴露。
+    const ok = got.filter(function(x){ return x && x.cur && x.cur.length >= 2; });
     if(ok.length >= 3){
       _efCache = {rows:got, at:new Date()};
       _efFail = 0; _efNext = 0;
@@ -2320,7 +2334,23 @@ function efLoad(){
     }else{
       _efFail++;
       _efNext = Date.now() + (_efFail>=3?900000:(_efFail===2?300000:60000));
-      if(!_efCache){ box.style.display='none'; }
+      // 失败不再静默隐藏：留一行可见说明 + 重试入口。
+      // 隐藏的代价是读者分不清「这板块不存在」和「这会儿取不到」，
+      // 而他刚要求加的就是这个板块 —— 消失比报错更让人困惑。
+      // 已有旧快照时不动它（数据虽然是上次的，仍比空白信息量大）。
+      if(!_efCache){
+        box.style.display = '';
+        box.innerHTML = '<div class="ef-fail"><span>'+
+          '<b>分钟成交额暂时取不到</b>　腾讯接口无响应或当前网络受限；'+
+          '这块只做观察，不影响下方分数、倍数与本月金额。</span>'+
+          '<button type="button" id="efretry">重试</button></div>';
+        const rb = document.getElementById('efretry');
+        if(rb) rb.addEventListener('click', function(){
+          _efFail = 0; _efNext = 0; _efBusy = 0;      // 绕过退避，也不累计失败次数
+          box.innerHTML = '<div class="ef-note">正在加载腾讯行情分钟数据…</div>';
+          efLoad();
+        });
+      }
     }
   };
   ETF_FLOW.forEach(function(it, idx){
