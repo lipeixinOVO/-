@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10 18:45:50",
-  "generated_at_ts": 1796899550,
+  "generated_at": "2026-12-10 19:08:01",
+  "generated_at_ts": 1796900881,
   "generated_tz": "Asia/Shanghai",
-  "trade_date": "2026-12-10",
+  "trade_date": "2026-12-09",
   "base_amount": 1000,
   "plan": {
     "as_of": "2026-11-27",
@@ -185,7 +185,7 @@
               "score": 88.13,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva pe_history（2026-12-10 10:43 取）",
+              "source": "蛋卷基金 index_eva pe_history（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "PE 越低分位越低，价格越便宜、分数越高"
             },
@@ -197,7 +197,7 @@
               "score": 48.52,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva detail（2026-12-10 10:43 取）",
+              "source": "蛋卷基金 index_eva detail（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "蛋卷口径；交叉校验 PE 分位=0.1176"
             }
@@ -218,7 +218,7 @@
               "score": 88.36,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .NDX（2026-12-10 10:43 取）",
+              "source": "新浪财经 US_MinKService .NDX（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -230,7 +230,7 @@
               "score": 86.71,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .NDX（2026-12-10 10:43 取）",
+              "source": "新浪财经 US_MinKService .NDX（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -251,7 +251,7 @@
               "score": 96.48,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪财经 US_MinKService .NDX（2026-12-10 10:43 取）",
+              "source": "新浪财经 US_MinKService .NDX（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -263,7 +263,7 @@
               "score": 89.6,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .NDX（2026-12-10 10:43 取）",
+              "source": "新浪财经 US_MinKService .NDX（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -284,7 +284,7 @@
               "score": 0.84,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-10 10:43 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -296,7 +296,7 @@
               "score": 3.04,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-10 10:43 取）",
+              "source": "美国财政部 yield_curve（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -499,7 +499,7 @@
               "score": 82.35,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "新浪 .RSP ÷ .INX（2026-12-10 10:44 取）",
+              "source": "新浪 .RSP ÷ .INX（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "比值越低=资金越往大权重股挤、等权重相对越便宜，分数越高"
             },
@@ -511,7 +511,7 @@
               "score": 29.86,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService RSP（2026-12-10 10:44 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "偏离对数趋势越多=越贵；CAPE 近似思路，趋势窗口 10 年"
             }
@@ -532,7 +532,7 @@
               "score": 56.9,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService RSP（2026-12-10 10:44 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -544,7 +544,7 @@
               "score": 47.1,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService RSP（2026-12-10 10:44 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -565,7 +565,7 @@
               "score": 74.55,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪财经 US_MinKService RSP（2026-12-10 10:44 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -577,7 +577,7 @@
               "score": 58.14,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService RSP（2026-12-10 10:44 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -598,7 +598,7 @@
               "score": 0.84,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-10 10:44 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -610,7 +610,7 @@
               "score": 3.04,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-10 10:44 取）",
+              "source": "美国财政部 yield_curve（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -754,7 +754,7 @@
               "score": 65.93,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "usIXJ ÷ MSCI 990100（标普全球1200医疗 ÷ 全球大盘）（2026-12-10 10:44 取）",
+              "source": "usIXJ ÷ MSCI 990100（标普全球1200医疗 ÷ 全球大盘）（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "比价越高=医疗相对全球大盘越贵，分数越低；usIXJ 仅约 5 年历史，故为近 5 年分位"
             },
@@ -766,7 +766,7 @@
               "score": 18.92,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-10 10:44 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "偏离对数趋势越多=越贵；CAPE 近似思路。usIXJ 仅约 5 年历史，趋势窗口取 2 年（其余标的为 10 年）"
             }
@@ -787,7 +787,7 @@
               "score": 1.65,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-10 10:44 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -799,7 +799,7 @@
               "score": 28.33,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-10 10:44 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -820,7 +820,7 @@
               "score": 94.71,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-10 10:44 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -832,7 +832,7 @@
               "score": 22.82,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-10 10:44 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -853,7 +853,7 @@
               "score": 0.84,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-10 10:44 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -865,7 +865,7 @@
               "score": 3.04,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-10 10:44 取）",
+              "source": "美国财政部 yield_curve（2026-12-10 10:59 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -1029,7 +1029,7 @@
               "score": 78.1,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva pe_history（2026-12-10 10:44 取）",
+              "source": "蛋卷基金 index_eva pe_history（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "PE 越低分位越低，价格越便宜、分数越高"
             },
@@ -1041,7 +1041,7 @@
               "score": 18.0,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva detail（2026-12-10 10:44 取）",
+              "source": "蛋卷基金 index_eva detail（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "蛋卷口径；交叉校验 PE 分位=0.2176"
             }
@@ -1062,7 +1062,7 @@
               "score": 86.11,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .INX（2026-12-10 10:44 取）",
+              "source": "新浪财经 US_MinKService .INX（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -1074,7 +1074,7 @@
               "score": 78.95,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .INX（2026-12-10 10:44 取）",
+              "source": "新浪财经 US_MinKService .INX（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -1095,7 +1095,7 @@
               "score": 91.64,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪财经 US_MinKService .INX（2026-12-10 10:44 取）",
+              "source": "新浪财经 US_MinKService .INX（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -1107,7 +1107,7 @@
               "score": 86.99,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .INX（2026-12-10 10:44 取）",
+              "source": "新浪财经 US_MinKService .INX（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -1128,7 +1128,7 @@
               "score": 0.84,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-10 10:44 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -1140,7 +1140,7 @@
               "score": 3.04,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-10 10:44 取）",
+              "source": "美国财政部 yield_curve（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -1201,13 +1201,13 @@
       "advisory_only": false,
       "plan_weight": 0.0,
       "in_plan": false,
-      "price": 3793.4,
+      "price": 3795.9,
       "price_date": "2026-12-10",
       "month": {
         "base_date": "2026-11-10",
         "base": 4040.2,
         "end_date": "2026-12-10",
-        "end": 3793.4,
+        "end": 3795.9,
         "n": 23,
         "pts": [
           [
@@ -1300,20 +1300,20 @@
           ],
           [
             "2026-12-10",
-            -6.11
+            -6.05
           ]
         ],
-        "chg_month": -6.11,
-        "chg_week": 0.93,
+        "chg_month": -6.05,
+        "chg_week": 1.0,
         "week_from": "2026-12-03",
         "week_n": 5,
         "hi": 0.0,
         "lo": -12.42
       },
-      "score": 56.78,
+      "score": 56.76,
       "multiplier": 1.2,
       "label": "温和加码",
-      "band_pos": 6.5,
+      "band_pos": 6.3,
       "completeness": 1.0,
       "suggest_amount": null,
       "dimensions": [
@@ -1325,13 +1325,13 @@
           "metrics": [
             {
               "name": "金价 10 年名义分位",
-              "raw": 3793.4,
+              "raw": 3795.9,
               "unit": "",
               "pct": 88.08,
               "score": 11.92,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "新浪外盘期货 GC 日线（2026-12-10 10:44 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "未做通胀调整，属近似口径"
             },
@@ -1343,7 +1343,7 @@
               "score": 24.53,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "东财 GC00Y ÷ 新浪 .INX（2026-12-10 10:44 取）",
+              "source": "东财 GC00Y ÷ 新浪 .INX（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "金/股比价越高说明黄金相对股票越贵"
             }
@@ -1353,30 +1353,30 @@
         {
           "key": "trend",
           "weight": 30,
-          "score": 99.32,
+          "score": 99.3,
           "anchor": null,
           "metrics": [
             {
               "name": "距 200 日均线偏离",
-              "raw": -0.1244,
+              "raw": -0.1238,
               "unit": "%",
-              "pct": 0.84,
-              "score": 99.16,
+              "pct": 0.88,
+              "score": 99.12,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪外盘期货 GC 日线（2026-12-10 10:44 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
             {
               "name": "距 52 周高点回撤",
-              "raw": -0.3035,
+              "raw": -0.3031,
               "unit": "%",
               "pct": 0.52,
               "score": 99.48,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪外盘期货 GC 日线（2026-12-10 10:44 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -1386,30 +1386,30 @@
         {
           "key": "sentiment",
           "weight": 25,
-          "score": 95.95,
+          "score": 95.89,
           "anchor": null,
           "metrics": [
             {
               "name": "20 日年化波动率",
-              "raw": 0.2962,
+              "raw": 0.2957,
               "unit": "%",
-              "pct": 94.32,
-              "score": 94.32,
+              "pct": 94.24,
+              "score": 94.24,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪外盘期货 GC 日线（2026-12-10 10:44 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
             {
               "name": "60 日动量",
-              "raw": -0.134,
+              "raw": -0.1335,
               "unit": "%",
-              "pct": 1.6,
-              "score": 98.4,
+              "pct": 1.64,
+              "score": 98.36,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪外盘期货 GC 日线（2026-12-10 10:44 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -1430,7 +1430,7 @@
               "score": 0.84,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-10 10:44 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -1442,7 +1442,7 @@
               "score": 3.04,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-10 10:44 取）",
+              "source": "美国财政部 yield_curve（2026-12-10 11:00 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -1453,7 +1453,7 @@
       "trend_flag": {
         "flag": "weakening",
         "ma200_slope_60d": -0.0508,
-        "dev": -0.1244
+        "dev": -0.1238
       },
       "execution": {
         "why": "场外定投首选，跟踪上海金 AU9999，申购费 0.06%（天天基金 2026-10-22 查）；备选 002610 博时黄金ETF联接A。注意：本站评分口径是 COMEX 主力连续，落地标的是上海金，两者存在汇率与内外盘基差，长期方向一致但短期会有偏离",
@@ -1471,10 +1471,10 @@
             "fund_code": "002610",
             "fund_name": "博时黄金ETF联接A",
             "tracking_error": null,
-            "nav_date": "2026-12-09",
-            "nav": 2.6262,
-            "acc_nav": 2.6262,
-            "chg_pct": -0.64,
+            "nav_date": "2026-12-10",
+            "nav": 2.638,
+            "acc_nav": 2.638,
+            "chg_pct": 0.45,
             "subscribe_status": "开放申购",
             "redeem_status": "开放赎回"
           },
@@ -1500,289 +1500,6 @@
       ],
       "note": "本期不在计划内（只观察）。评分口径：COMEX 黄金主力连续合约日线",
       "conclusion": "综合 56.8 分 → 1.2 倍（温和加码）：估值偏贵，价格在均值下方。"
-    },
-    {
-      "id": "CSI_DIVIDEND",
-      "name": "中证红利指数",
-      "kind": "index",
-      "advisory_only": false,
-      "plan_weight": 0.0,
-      "in_plan": false,
-      "price": 5518.56,
-      "price_date": "2026-12-10",
-      "month": {
-        "base_date": "2026-11-10",
-        "base": 5529.32,
-        "end_date": "2026-12-10",
-        "end": 5518.56,
-        "n": 23,
-        "pts": [
-          [
-            "2026-11-10",
-            0.0
-          ],
-          [
-            "2026-11-11",
-            -0.08
-          ],
-          [
-            "2026-11-12",
-            -0.67
-          ],
-          [
-            "2026-11-13",
-            -0.33
-          ],
-          [
-            "2026-11-16",
-            1.08
-          ],
-          [
-            "2026-11-17",
-            0.71
-          ],
-          [
-            "2026-11-18",
-            0.8
-          ],
-          [
-            "2026-11-19",
-            0.34
-          ],
-          [
-            "2026-11-20",
-            0.01
-          ],
-          [
-            "2026-11-23",
-            -0.67
-          ],
-          [
-            "2026-11-24",
-            -1.47
-          ],
-          [
-            "2026-11-25",
-            -1.91
-          ],
-          [
-            "2026-11-26",
-            -0.89
-          ],
-          [
-            "2026-11-27",
-            -0.82
-          ],
-          [
-            "2026-11-30",
-            -1.13
-          ],
-          [
-            "2026-12-01",
-            -0.64
-          ],
-          [
-            "2026-12-02",
-            -1.15
-          ],
-          [
-            "2026-12-03",
-            -1.3
-          ],
-          [
-            "2026-12-04",
-            -1.75
-          ],
-          [
-            "2026-12-07",
-            -0.53
-          ],
-          [
-            "2026-12-08",
-            0.04
-          ],
-          [
-            "2026-12-09",
-            -0.4
-          ],
-          [
-            "2026-12-10",
-            -0.19
-          ]
-        ],
-        "chg_month": -0.19,
-        "chg_week": 1.12,
-        "week_from": "2026-12-03",
-        "week_n": 5,
-        "hi": 1.08,
-        "lo": -1.91
-      },
-      "score": 36.68,
-      "multiplier": 0.8,
-      "label": "偏贵，略减",
-      "band_pos": 72.3,
-      "completeness": 1.0,
-      "suggest_amount": null,
-      "dimensions": [
-        {
-          "key": "valuation",
-          "weight": 40,
-          "score": 24.65,
-          "anchor": "中证红利(000922) 指数估值，蛋卷口径",
-          "metrics": [
-            {
-              "name": "股息率分位（PE 分位反向代理）",
-              "raw": 9.1258,
-              "unit": "",
-              "pct": 86.41,
-              "score": 13.59,
-              "weight": 60,
-              "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva pe_history（2026-12-10 10:45 取）",
-              "fetched_at": "",
-              "note": "真实股息率=0.0448，历史股息率序列不可得，用 PE 分位反向代理"
-            },
-            {
-              "name": "PB 分位",
-              "raw": 0.8873,
-              "unit": "",
-              "pct": 58.76,
-              "score": 41.24,
-              "weight": 40,
-              "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva detail（2026-12-10 10:45 取）",
-              "fetched_at": "",
-              "note": "蛋卷口径"
-            }
-          ],
-          "missing_ratio": 0.0
-        },
-        {
-          "key": "trend",
-          "weight": 20,
-          "score": 60.87,
-          "anchor": null,
-          "metrics": [
-            {
-              "name": "距 200 日均线偏离",
-              "raw": -0.0115,
-              "unit": "%",
-              "pct": 29.85,
-              "score": 70.15,
-              "weight": 50,
-              "higher_is_cheaper": false,
-              "source": "中证指数官网 indexCode=000922（2026-12-10 10:45 取）",
-              "fetched_at": "",
-              "note": "偏离越大越贵，分位越高分数越低"
-            },
-            {
-              "name": "距 52 周高点回撤",
-              "raw": -0.0766,
-              "unit": "%",
-              "pct": 48.42,
-              "score": 51.58,
-              "weight": 50,
-              "higher_is_cheaper": false,
-              "source": "中证指数官网 indexCode=000922（2026-12-10 10:45 取）",
-              "fetched_at": "",
-              "note": "回撤越深（历史分位越低）分数越高"
-            }
-          ],
-          "missing_ratio": 0.0
-        },
-        {
-          "key": "sentiment",
-          "weight": 15,
-          "score": 37.69,
-          "anchor": null,
-          "metrics": [
-            {
-              "name": "20 日年化波动率",
-              "raw": 0.1024,
-              "unit": "%",
-              "pct": 21.73,
-              "score": 21.73,
-              "weight": 60,
-              "higher_is_cheaper": true,
-              "source": "中证指数官网 indexCode=000922（2026-12-10 10:45 取）",
-              "fetched_at": "",
-              "note": "波动放大=恐慌，分数升高"
-            },
-            {
-              "name": "成交额 / 60 日均额",
-              "raw": 1.035,
-              "unit": "倍",
-              "pct": 61.62,
-              "score": 61.62,
-              "weight": 40,
-              "higher_is_cheaper": true,
-              "source": "中证指数官网 indexCode=000922（2026-12-10 10:45 取）",
-              "fetched_at": "",
-              "note": "放量（恐慌或狂热）给分，需结合趋势看"
-            }
-          ],
-          "missing_ratio": 0.0
-        },
-        {
-          "key": "macro",
-          "weight": 25,
-          "score": 35.96,
-          "anchor": "A股10Y国债未接入，股债性价比暂用相对沪深300 强弱替代",
-          "metrics": [
-            {
-              "name": "中证红利 / 沪深300 相对强弱",
-              "raw": 1.3738,
-              "unit": "",
-              "pct": 83.43,
-              "score": 16.57,
-              "weight": 60,
-              "higher_is_cheaper": false,
-              "source": "东财 000922 ÷ 000300（2026-12-10 10:45 取）",
-              "fetched_at": "",
-              "note": "红利相对大盘越强，性价比越低"
-            },
-            {
-              "name": "沪深300 PE 分位（A股整体估值环境）",
-              "raw": 13.4553,
-              "unit": "",
-              "pct": 65.05,
-              "score": 65.05,
-              "weight": 40,
-              "higher_is_cheaper": true,
-              "source": "蛋卷基金 index_eva pe_history SH000300（2026-12-10 10:45 取）",
-              "fetched_at": "",
-              "note": "大盘越贵，资金越倾向高股息防御，红利相对吸引力上升 → 方向为正"
-            }
-          ],
-          "missing_ratio": 0.0
-        }
-      ],
-      "trend_flag": {
-        "flag": "weakening",
-        "ma200_slope_60d": -0.0023,
-        "dev": -0.0115
-      },
-      "execution": {
-        "why": "跟踪中证红利(000922)；C类 009052。注意「中证红利价值」024564 与「中证红利低波动」020602 是不同指数，勿混",
-        "fund_code": "009051",
-        "fund_name": "易方达中证红利ETF联接发起式A",
-        "tracking_error": null,
-        "nav_date": "2026-12-09",
-        "nav": 1.2303,
-        "acc_nav": 1.5373,
-        "chg_pct": -0.37,
-        "subscribe_status": "开放申购",
-        "redeem_status": "开放赎回",
-        "fallbacks": []
-      },
-      "fund_meta": {
-        "yeild": 0.0448,
-        "pe": 9.1258,
-        "pb": 0.8873
-      },
-      "gates": [],
-      "note": "本期不在计划内（只观察）。评分口径：中证红利指数 000922 本身",
-      "conclusion": "综合 36.7 分 → 0.8 倍（偏贵，略减）：估值偏贵，价格在均值下方。"
     },
     {
       "id": "IXIC",
@@ -1917,7 +1634,7 @@
               "score": 88.13,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva pe_history（2026-12-10 10:45 取）",
+              "source": "蛋卷基金 index_eva pe_history（2026-12-10 11:02 取）",
               "fetched_at": "",
               "note": "PE 越低分位越低，价格越便宜、分数越高"
             },
@@ -1929,7 +1646,7 @@
               "score": 48.52,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva detail（2026-12-10 10:45 取）",
+              "source": "蛋卷基金 index_eva detail（2026-12-10 11:02 取）",
               "fetched_at": "",
               "note": "蛋卷口径；交叉校验 PE 分位=0.1176"
             }
@@ -1950,7 +1667,7 @@
               "score": 87.03,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .IXIC（2026-12-10 10:45 取）",
+              "source": "新浪财经 US_MinKService .IXIC（2026-12-10 11:02 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -1962,7 +1679,7 @@
               "score": 84.59,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .IXIC（2026-12-10 10:45 取）",
+              "source": "新浪财经 US_MinKService .IXIC（2026-12-10 11:02 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -1983,7 +1700,7 @@
               "score": 95.2,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪财经 US_MinKService .IXIC（2026-12-10 10:45 取）",
+              "source": "新浪财经 US_MinKService .IXIC（2026-12-10 11:02 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -1995,7 +1712,7 @@
               "score": 88.4,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .IXIC（2026-12-10 10:45 取）",
+              "source": "新浪财经 US_MinKService .IXIC（2026-12-10 11:02 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -2016,7 +1733,7 @@
               "score": 0.84,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-10 10:45 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-10 11:02 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -2028,7 +1745,7 @@
               "score": 3.04,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-10 10:45 取）",
+              "source": "美国财政部 yield_curve（2026-12-10 11:02 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -2057,3851 +1774,23 @@
   "macro": {
     "ust_10y_real": 2.81,
     "ust_10y_nominal": 4.92,
-    "dxy": 104.76,
-    "usdcnh": 6.6733,
-    "gold_spot": 3773.76
+    "dxy": null,
+    "usdcnh": null,
+    "gold_spot": 3777.17
   },
-  "errors": [],
-  "data_notes": [],
+  "errors": [
+    "CSI_DIVIDEND: 中证红利指数全部数据源失败 → csindex: The read operation timed out；em_kline: em_kline 无数据: 1.000922（RemoteDisconnected: Remote end closed connection without response）"
+  ],
+  "data_notes": [
+    "dxy 本期取不到（仅展示项，不影响分数）",
+    "usdcny 本期取不到（仅展示项，不影响分数）"
+  ],
   "labs": {
-    "errors": [],
+    "errors": [
+      "中证红利日线(东财): em_kline 无数据: 1.000922（RemoteDisconnected: Remote end closed connection without response）",
+      "中证红利日线(中证官网兜底): The read operation timed out"
+    ],
     "notes": [],
-    "div_anchor": {
-      "as_of": "2026-12-10",
-      "month": "2026-12",
-      "close": 5518.56,
-      "ma40": 5428.65,
-      "ma90": 5071.19,
-      "dev40": 1.66,
-      "dev90": 8.82,
-      "dev90_pct": 8.3,
-      "dev40_pct": 36.3,
-      "months": 221,
-      "series": [
-        [
-          "2008-08",
-          2233.28,
-          null,
-          null
-        ],
-        [
-          "2008-09",
-          2203.04,
-          null,
-          null
-        ],
-        [
-          "2008-10",
-          1615.56,
-          null,
-          null
-        ],
-        [
-          "2008-11",
-          1798.44,
-          null,
-          null
-        ],
-        [
-          "2008-12",
-          1711.02,
-          null,
-          null
-        ],
-        [
-          "2009-01",
-          1918.79,
-          null,
-          null
-        ],
-        [
-          "2009-02",
-          2038.24,
-          null,
-          null
-        ],
-        [
-          "2009-03",
-          2407.3,
-          null,
-          null
-        ],
-        [
-          "2009-04",
-          2513.34,
-          null,
-          null
-        ],
-        [
-          "2009-05",
-          2656.95,
-          null,
-          null
-        ],
-        [
-          "2009-06",
-          2887.43,
-          null,
-          null
-        ],
-        [
-          "2009-07",
-          3618.04,
-          null,
-          null
-        ],
-        [
-          "2009-08",
-          2777.81,
-          null,
-          null
-        ],
-        [
-          "2009-09",
-          2826.99,
-          null,
-          null
-        ],
-        [
-          "2009-10",
-          3131.57,
-          null,
-          null
-        ],
-        [
-          "2009-11",
-          3520.22,
-          null,
-          null
-        ],
-        [
-          "2009-12",
-          3566.12,
-          null,
-          null
-        ],
-        [
-          "2010-01",
-          3197.7,
-          null,
-          null
-        ],
-        [
-          "2010-02",
-          3270.35,
-          null,
-          null
-        ],
-        [
-          "2010-03",
-          3291.28,
-          null,
-          null
-        ],
-        [
-          "2010-04",
-          3027.91,
-          null,
-          null
-        ],
-        [
-          "2010-05",
-          2768.06,
-          null,
-          null
-        ],
-        [
-          "2010-06",
-          2508.11,
-          null,
-          null
-        ],
-        [
-          "2010-07",
-          2797.42,
-          null,
-          null
-        ],
-        [
-          "2010-08",
-          2840.62,
-          null,
-          null
-        ],
-        [
-          "2010-09",
-          2842.85,
-          null,
-          null
-        ],
-        [
-          "2010-10",
-          3250.08,
-          null,
-          null
-        ],
-        [
-          "2010-11",
-          3040.73,
-          null,
-          null
-        ],
-        [
-          "2010-12",
-          3092.6,
-          null,
-          null
-        ],
-        [
-          "2011-01",
-          3043.73,
-          null,
-          null
-        ],
-        [
-          "2011-02",
-          3226.03,
-          null,
-          null
-        ],
-        [
-          "2011-03",
-          3234.1,
-          null,
-          null
-        ],
-        [
-          "2011-04",
-          3211.36,
-          null,
-          null
-        ],
-        [
-          "2011-05",
-          3016.73,
-          null,
-          null
-        ],
-        [
-          "2011-06",
-          3027.75,
-          null,
-          null
-        ],
-        [
-          "2011-07",
-          2951.43,
-          null,
-          null
-        ],
-        [
-          "2011-08",
-          2800.04,
-          null,
-          null
-        ],
-        [
-          "2011-09",
-          2595.0,
-          null,
-          null
-        ],
-        [
-          "2011-10",
-          2673.53,
-          null,
-          null
-        ],
-        [
-          "2011-11",
-          2526.56,
-          2791.45,
-          null
-        ],
-        [
-          "2011-12",
-          2363.78,
-          2794.72,
-          null
-        ],
-        [
-          "2012-01",
-          2490.31,
-          2801.9,
-          null
-        ],
-        [
-          "2012-02",
-          2625.79,
-          2827.15,
-          null
-        ],
-        [
-          "2012-03",
-          2463.93,
-          2843.79,
-          null
-        ],
-        [
-          "2012-04",
-          2604.71,
-          2866.13,
-          null
-        ],
-        [
-          "2012-05",
-          2580.99,
-          2882.69,
-          null
-        ],
-        [
-          "2012-06",
-          2394.1,
-          2891.58,
-          null
-        ],
-        [
-          "2012-07",
-          2271.36,
-          2888.19,
-          null
-        ],
-        [
-          "2012-08",
-          2168.27,
-          2879.56,
-          null
-        ],
-        [
-          "2012-09",
-          2242.93,
-          2869.21,
-          null
-        ],
-        [
-          "2012-10",
-          2213.34,
-          2852.36,
-          null
-        ],
-        [
-          "2012-11",
-          2122.62,
-          2814.97,
-          null
-        ],
-        [
-          "2012-12",
-          2530.56,
-          2808.79,
-          null
-        ],
-        [
-          "2013-01",
-          2747.54,
-          2806.8,
-          null
-        ],
-        [
-          "2013-02",
-          2712.25,
-          2796.32,
-          null
-        ],
-        [
-          "2013-03",
-          2522.29,
-          2771.37,
-          null
-        ],
-        [
-          "2013-04",
-          2474.5,
-          2744.08,
-          null
-        ],
-        [
-          "2013-05",
-          2613.04,
-          2729.46,
-          null
-        ],
-        [
-          "2013-06",
-          2182.98,
-          2702.28,
-          null
-        ],
-        [
-          "2013-07",
-          2153.9,
-          2673.85,
-          null
-        ],
-        [
-          "2013-08",
-          2271.29,
-          2654.93,
-          null
-        ],
-        [
-          "2013-09",
-          2368.54,
-          2644.94,
-          null
-        ],
-        [
-          "2013-10",
-          2343.25,
-          2640.82,
-          null
-        ],
-        [
-          "2013-11",
-          2379.23,
-          2630.37,
-          null
-        ],
-        [
-          "2013-12",
-          2273.68,
-          2616.19,
-          null
-        ],
-        [
-          "2014-01",
-          2208.28,
-          2600.33,
-          null
-        ],
-        [
-          "2014-02",
-          2276.91,
-          2576.0,
-          null
-        ],
-        [
-          "2014-03",
-          2244.32,
-          2556.09,
-          null
-        ],
-        [
-          "2014-04",
-          2215.1,
-          2534.15,
-          null
-        ],
-        [
-          "2014-05",
-          2204.89,
-          2513.18,
-          null
-        ],
-        [
-          "2014-06",
-          2232.08,
-          2488.33,
-          null
-        ],
-        [
-          "2014-07",
-          2450.5,
-          2468.74,
-          null
-        ],
-        [
-          "2014-08",
-          2462.89,
-          2450.03,
-          null
-        ],
-        [
-          "2014-09",
-          2629.08,
-          2440.34,
-          null
-        ],
-        [
-          "2014-10",
-          2691.59,
-          2431.93,
-          null
-        ],
-        [
-          "2014-11",
-          2923.64,
-          2431.24,
-          null
-        ],
-        [
-          "2014-12",
-          3448.81,
-          2447.46,
-          null
-        ],
-        [
-          "2015-01",
-          3452.85,
-          2468.91,
-          null
-        ],
-        [
-          "2015-02",
-          3522.47,
-          2490.13,
-          null
-        ],
-        [
-          "2015-03",
-          4167.37,
-          2531.15,
-          null
-        ],
-        [
-          "2015-04",
-          4955.86,
-          2595.95,
-          null
-        ],
-        [
-          "2015-05",
-          5369.28,
-          2667.93,
-          null
-        ],
-        [
-          "2015-06",
-          5118.2,
-          2730.24,
-          null
-        ],
-        [
-          "2015-07",
-          4346.63,
-          2777.3,
-          null
-        ],
-        [
-          "2015-08",
-          3784.07,
-          2806.79,
-          null
-        ],
-        [
-          "2015-09",
-          3591.53,
-          2832.05,
-          null
-        ],
-        [
-          "2015-10",
-          4016.33,
-          2872.61,
-          null
-        ],
-        [
-          "2015-11",
-          4232.35,
-          2921.63,
-          null
-        ],
-        [
-          "2015-12",
-          4375.17,
-          2976.8,
-          null
-        ],
-        [
-          "2016-01",
-          3430.87,
-          3006.5,
-          2845.83
-        ],
-        [
-          "2016-02",
-          3395.02,
-          3036.04,
-          2858.73
-        ],
-        [
-          "2016-03",
-          3793.31,
-          3077.81,
-          2876.4
-        ],
-        [
-          "2016-04",
-          3751.26,
-          3108.33,
-          2900.13
-        ],
-        [
-          "2016-05",
-          3720.27,
-          3132.65,
-          2921.49
-        ],
-        [
-          "2016-06",
-          3703.5,
-          3157.43,
-          2943.63
-        ],
-        [
-          "2016-07",
-          3840.54,
-          3190.38,
-          2964.98
-        ],
-        [
-          "2016-08",
-          3986.49,
-          3228.18,
-          2986.63
-        ],
-        [
-          "2016-09",
-          3925.2,
-          3260.99,
-          3003.49
-        ],
-        [
-          "2016-10",
-          4031.49,
-          3307.2,
-          3020.36
-        ],
-        [
-          "2016-11",
-          4250.25,
-          3359.61,
-          3038.06
-        ],
-        [
-          "2016-12",
-          4040.73,
-          3403.85,
-          3050.88
-        ],
-        [
-          "2017-01",
-          4157.87,
-          3448.58,
-          3056.88
-        ],
-        [
-          "2017-02",
-          4275.43,
-          3496.88,
-          3073.52
-        ],
-        [
-          "2017-03",
-          4323.96,
-          3545.5,
-          3090.15
-        ],
-        [
-          "2017-04",
-          4302.84,
-          3596.23,
-          3103.16
-        ],
-        [
-          "2017-05",
-          4338.31,
-          3649.48,
-          3112.25
-        ],
-        [
-          "2017-06",
-          4527.24,
-          3705.74,
-          3122.93
-        ],
-        [
-          "2017-07",
-          4599.89,
-          3764.63,
-          3138.51
-        ],
-        [
-          "2017-08",
-          4653.35,
-          3825.59,
-          3153.88
-        ],
-        [
-          "2017-09",
-          4672.25,
-          3887.27,
-          3169.22
-        ],
-        [
-          "2017-10",
-          4767.55,
-          3950.66,
-          3188.55
-        ],
-        [
-          "2017-11",
-          4725.78,
-          4007.54,
-          3210.31
-        ],
-        [
-          "2017-12",
-          4750.79,
-          4064.74,
-          3235.22
-        ],
-        [
-          "2018-01",
-          5071.81,
-          4125.8,
-          3260.49
-        ],
-        [
-          "2018-02",
-          4789.78,
-          4178.26,
-          3282.15
-        ],
-        [
-          "2018-03",
-          4601.87,
-          4220.21,
-          3301.7
-        ],
-        [
-          "2018-04",
-          4440.9,
-          4245.02,
-          3314.93
-        ],
-        [
-          "2018-05",
-          4559.62,
-          4272.69,
-          3331.8
-        ],
-        [
-          "2018-06",
-          4187.02,
-          4289.3,
-          3343.96
-        ],
-        [
-          "2018-07",
-          4207.78,
-          4290.31,
-          3356.9
-        ],
-        [
-          "2018-08",
-          3970.52,
-          4265.68,
-          3365.17
-        ],
-        [
-          "2018-09",
-          4108.73,
-          4234.16,
-          3374.89
-        ],
-        [
-          "2018-10",
-          3808.41,
-          4201.42,
-          3381.52
-        ],
-        [
-          "2018-11",
-          3846.95,
-          4188.93,
-          3390.75
-        ],
-        [
-          "2018-12",
-          3836.87,
-          4190.25,
-          3399.74
-        ],
-        [
-          "2019-01",
-          4012.07,
-          4200.76,
-          3411.52
-        ],
-        [
-          "2019-02",
-          4440.87,
-          4211.37,
-          3429.75
-        ],
-        [
-          "2019-03",
-          4742.96,
-          4224.14,
-          3453.62
-        ],
-        [
-          "2019-04",
-          4735.74,
-          4233.15,
-          3476.53
-        ],
-        [
-          "2019-05",
-          4469.51,
-          4259.12,
-          3498.12
-        ],
-        [
-          "2019-06",
-          4406.91,
-          4284.42,
-          3520.82
-        ],
-        [
-          "2019-07",
-          4350.95,
-          4298.36,
-          3541.5
-        ],
-        [
-          "2019-08",
-          4196.77,
-          4309.49,
-          3558.95
-        ],
-        [
-          "2019-09",
-          4193.89,
-          4321.33,
-          3578.17
-        ],
-        [
-          "2019-10",
-          4220.22,
-          4334.25,
-          3596.12
-        ],
-        [
-          "2019-11",
-          4183.41,
-          4342.82,
-          3613.93
-        ],
-        [
-          "2019-12",
-          4440.59,
-          4354.18,
-          3636.67
-        ],
-        [
-          "2020-01",
-          4318.04,
-          4364.0,
-          3659.41
-        ],
-        [
-          "2020-02",
-          4189.41,
-          4367.95,
-          3681.87
-        ],
-        [
-          "2020-03",
-          3975.14,
-          4361.07,
-          3701.11
-        ],
-        [
-          "2020-04",
-          4090.12,
-          4362.3,
-          3721.97
-        ],
-        [
-          "2020-05",
-          4002.18,
-          4358.41,
-          3742.85
-        ],
-        [
-          "2020-06",
-          4089.54,
-          4353.76,
-          3760.17
-        ],
-        [
-          "2020-07",
-          4468.9,
-          4357.39,
-          3779.3
-        ],
-        [
-          "2020-08",
-          4610.92,
-          4365.09,
-          3800.39
-        ],
-        [
-          "2020-09",
-          4395.75,
-          4366.52,
-          3821.21
-        ],
-        [
-          "2020-10",
-          4433.77,
-          4364.19,
-          3842.98
-        ],
-        [
-          "2020-11",
-          4817.82,
-          4369.64,
-          3867.48
-        ],
-        [
-          "2020-12",
-          4595.59,
-          4368.19,
-          3894.28
-        ],
-        [
-          "2021-01",
-          4431.62,
-          4362.18,
-          3919.59
-        ],
-        [
-          "2021-02",
-          4705.62,
-          4360.63,
-          3946.64
-        ],
-        [
-          "2021-03",
-          4827.2,
-          4363.16,
-          3973.96
-        ],
-        [
-          "2021-04",
-          4956.5,
-          4368.31,
-          4003.0
-        ],
-        [
-          "2021-05",
-          5204.73,
-          4371.63,
-          4034.39
-        ],
-        [
-          "2021-06",
-          5153.4,
-          4380.72,
-          4066.39
-        ],
-        [
-          "2021-07",
-          4858.43,
-          4387.13,
-          4095.83
-        ],
-        [
-          "2021-08",
-          5385.98,
-          4410.76,
-          4130.38
-        ],
-        [
-          "2021-09",
-          5245.35,
-          4427.9,
-          4163.72
-        ],
-        [
-          "2021-10",
-          4964.67,
-          4447.35,
-          4194.27
-        ],
-        [
-          "2021-11",
-          5044.12,
-          4468.25,
-          4225.82
-        ],
-        [
-          "2021-12",
-          5209.9,
-          4499.24,
-          4258.91
-        ],
-        [
-          "2022-01",
-          5009.74,
-          4521.76,
-          4287.34
-        ],
-        [
-          "2022-02",
-          5219.15,
-          4557.03,
-          4317.97
-        ],
-        [
-          "2022-03",
-          5303.28,
-          4593.44,
-          4347.68
-        ],
-        [
-          "2022-04",
-          5019.23,
-          4623.0,
-          4373.54
-        ],
-        [
-          "2022-05",
-          5070.53,
-          4649.46,
-          4397.4
-        ],
-        [
-          "2022-06",
-          5106.47,
-          4666.1,
-          4415.82
-        ],
-        [
-          "2022-07",
-          4921.72,
-          4670.57,
-          4432.14
-        ],
-        [
-          "2022-08",
-          5009.62,
-          4677.42,
-          4448.66
-        ],
-        [
-          "2022-09",
-          4869.99,
-          4687.43,
-          4456.47
-        ],
-        [
-          "2022-10",
-          4562.0,
-          4691.31,
-          4452.09
-        ],
-        [
-          "2022-11",
-          5120.05,
-          4710.53,
-          4449.32
-        ],
-        [
-          "2022-12",
-          4925.86,
-          4728.76,
-          4447.19
-        ],
-        [
-          "2023-01",
-          5099.71,
-          4751.41,
-          4455.55
-        ],
-        [
-          "2023-02",
-          5245.94,
-          4777.05,
-          4471.8
-        ],
-        [
-          "2023-03",
-          5175.89,
-          4801.86,
-          4489.4
-        ],
-        [
-          "2023-04",
-          5414.95,
-          4826.22,
-          4504.94
-        ],
-        [
-          "2023-05",
-          5214.21,
-          4848.62,
-          4515.85
-        ],
-        [
-          "2023-06",
-          5072.55,
-          4870.7,
-          4523.6
-        ],
-        [
-          "2023-07",
-          5278.66,
-          4903.29,
-          4544.13
-        ],
-        [
-          "2023-08",
-          5060.9,
-          4927.56,
-          4562.64
-        ],
-        [
-          "2023-09",
-          5161.13,
-          4956.53,
-          4577.84
-        ],
-        [
-          "2023-10",
-          4998.89,
-          4979.27,
-          4591.7
-        ],
-        [
-          "2023-11",
-          5008.61,
-          4992.76,
-          4606.02
-        ],
-        [
-          "2023-12",
-          4969.67,
-          5001.73,
-          4620.08
-        ],
-        [
-          "2024-01",
-          5079.34,
-          5018.82,
-          4633.85
-        ],
-        [
-          "2024-02",
-          5414.02,
-          5043.33,
-          4649.71
-        ],
-        [
-          "2024-03",
-          5380.73,
-          5057.4,
-          4665.88
-        ],
-        [
-          "2024-04",
-          5499.66,
-          5080.0,
-          4682.2
-        ],
-        [
-          "2024-05",
-          5669.49,
-          5110.95,
-          4697.96
-        ],
-        [
-          "2024-06",
-          5354.83,
-          5127.18,
-          4712.57
-        ],
-        [
-          "2024-07",
-          5114.86,
-          5134.37,
-          4723.2
-        ],
-        [
-          "2024-08",
-          4946.1,
-          5134.11,
-          4730.65
-        ],
-        [
-          "2024-09",
-          5699.29,
-          5146.47,
-          4745.93
-        ],
-        [
-          "2024-10",
-          5319.41,
-          5150.62,
-          4757.23
-        ],
-        [
-          "2024-11",
-          5392.24,
-          5163.97,
-          4768.94
-        ],
-        [
-          "2024-12",
-          5581.5,
-          5168.86,
-          4780.65
-        ],
-        [
-          "2025-01",
-          5397.84,
-          5172.67,
-          4789.52
-        ],
-        [
-          "2025-02",
-          5311.65,
-          5181.34,
-          4796.83
-        ],
-        [
-          "2025-03",
-          5407.99,
-          5190.44,
-          4805.01
-        ],
-        [
-          "2025-04",
-          5341.77,
-          5193.74,
-          4811.39
-        ],
-        [
-          "2025-05",
-          5445.8,
-          5204.64,
-          4819.39
-        ],
-        [
-          "2025-06",
-          5410.26,
-          5209.42,
-          4826.72
-        ],
-        [
-          "2025-07",
-          5484.71,
-          5213.95,
-          4831.3
-        ],
-        [
-          "2025-08",
-          5538.04,
-          5226.92,
-          4839.62
-        ],
-        [
-          "2025-09",
-          5461.08,
-          5236.69,
-          4849.16
-        ],
-        [
-          "2025-10",
-          5627.67,
-          5249.72,
-          4862.35
-        ],
-        [
-          "2025-11",
-          5545.84,
-          5265.32,
-          4873.31
-        ],
-        [
-          "2025-12",
-          5503.98,
-          5277.68,
-          4887.94
-        ],
-        [
-          "2026-01",
-          5700.01,
-          5298.43,
-          4904.52
-        ],
-        [
-          "2026-02",
-          5826.71,
-          5330.05,
-          4925.15
-        ],
-        [
-          "2026-03",
-          5727.85,
-          5345.24,
-          4943.14
-        ],
-        [
-          "2026-04",
-          5865.07,
-          5368.72,
-          4965.99
-        ],
-        [
-          "2026-05",
-          5578.69,
-          5380.7,
-          4985.23
-        ],
-        [
-          "2026-06",
-          5022.46,
-          5375.11,
-          4998.4
-        ],
-        [
-          "2026-07",
-          5569.41,
-          5384.95,
-          5015.71
-        ],
-        [
-          "2026-08",
-          5718.42,
-          5392.53,
-          5029.9
-        ],
-        [
-          "2026-09",
-          5493.34,
-          5399.51,
-          5038.24
-        ],
-        [
-          "2026-10",
-          5592.45,
-          5412.51,
-          5047.76
-        ],
-        [
-          "2026-11",
-          5466.81,
-          5417.21,
-          5058.84
-        ],
-        [
-          "2026-12",
-          5518.56,
-          5428.65,
-          5071.19
-        ]
-      ]
-    },
-    "cyb_ratio": {
-      "as_of": "2026-12-10",
-      "from": "2014-08-07",
-      "cyb": 2339.31,
-      "div": 5518.56,
-      "ratio": 0.4239,
-      "ref": 0.3,
-      "pct": 38.8,
-      "min": 0.3045,
-      "min_d": "2024-08-27",
-      "max": 0.8647,
-      "max_d": "2026-06-30",
-      "n": 3000,
-      "series": [
-        [
-          "2014-08-07",
-          0.5565
-        ],
-        [
-          "2014-08-13",
-          0.553
-        ],
-        [
-          "2014-08-20",
-          0.5697
-        ],
-        [
-          "2014-08-27",
-          0.5785
-        ],
-        [
-          "2014-09-03",
-          0.5815
-        ],
-        [
-          "2014-09-11",
-          0.589
-        ],
-        [
-          "2014-09-18",
-          0.5815
-        ],
-        [
-          "2014-09-24",
-          0.5827
-        ],
-        [
-          "2014-10-08",
-          0.5881
-        ],
-        [
-          "2014-10-15",
-          0.5852
-        ],
-        [
-          "2014-10-22",
-          0.584
-        ],
-        [
-          "2014-10-29",
-          0.5784
-        ],
-        [
-          "2014-11-05",
-          0.559
-        ],
-        [
-          "2014-11-11",
-          0.5363
-        ],
-        [
-          "2014-11-18",
-          0.5414
-        ],
-        [
-          "2014-11-25",
-          0.5391
-        ],
-        [
-          "2014-12-02",
-          0.5219
-        ],
-        [
-          "2014-12-09",
-          0.4902
-        ],
-        [
-          "2014-12-16",
-          0.497
-        ],
-        [
-          "2014-12-22",
-          0.4414
-        ],
-        [
-          "2014-12-29",
-          0.4385
-        ],
-        [
-          "2015-01-07",
-          0.4236
-        ],
-        [
-          "2015-01-14",
-          0.4613
-        ],
-        [
-          "2015-01-21",
-          0.4931
-        ],
-        [
-          "2015-01-28",
-          0.4919
-        ],
-        [
-          "2015-02-03",
-          0.5104
-        ],
-        [
-          "2015-02-10",
-          0.5229
-        ],
-        [
-          "2015-02-17",
-          0.5476
-        ],
-        [
-          "2015-03-03",
-          0.5581
-        ],
-        [
-          "2015-03-10",
-          0.571
-        ],
-        [
-          "2015-03-17",
-          0.5618
-        ],
-        [
-          "2015-03-24",
-          0.5807
-        ],
-        [
-          "2015-03-30",
-          0.5456
-        ],
-        [
-          "2015-04-07",
-          0.5611
-        ],
-        [
-          "2015-04-14",
-          0.5325
-        ],
-        [
-          "2015-04-21",
-          0.5311
-        ],
-        [
-          "2015-04-28",
-          0.5474
-        ],
-        [
-          "2015-05-06",
-          0.6027
-        ],
-        [
-          "2015-05-12",
-          0.6548
-        ],
-        [
-          "2015-05-19",
-          0.6605
-        ],
-        [
-          "2015-05-26",
-          0.637
-        ],
-        [
-          "2015-06-02",
-          0.6673
-        ],
-        [
-          "2015-06-09",
-          0.609
-        ],
-        [
-          "2015-06-16",
-          0.6106
-        ],
-        [
-          "2015-06-23",
-          0.6144
-        ],
-        [
-          "2015-06-30",
-          0.5585
-        ],
-        [
-          "2015-07-07",
-          0.5627
-        ],
-        [
-          "2015-07-14",
-          0.5886
-        ],
-        [
-          "2015-07-21",
-          0.6144
-        ],
-        [
-          "2015-07-28",
-          0.603
-        ],
-        [
-          "2015-08-03",
-          0.5485
-        ],
-        [
-          "2015-08-10",
-          0.5677
-        ],
-        [
-          "2015-08-17",
-          0.546
-        ],
-        [
-          "2015-08-24",
-          0.5611
-        ],
-        [
-          "2015-08-31",
-          0.5277
-        ],
-        [
-          "2015-09-09",
-          0.5425
-        ],
-        [
-          "2015-09-15",
-          0.5238
-        ],
-        [
-          "2015-09-22",
-          0.5625
-        ],
-        [
-          "2015-09-29",
-          0.5868
-        ],
-        [
-          "2015-10-13",
-          0.601
-        ],
-        [
-          "2015-10-20",
-          0.6144
-        ],
-        [
-          "2015-10-27",
-          0.6272
-        ],
-        [
-          "2015-11-03",
-          0.6191
-        ],
-        [
-          "2015-11-09",
-          0.633
-        ],
-        [
-          "2015-11-16",
-          0.6488
-        ],
-        [
-          "2015-11-23",
-          0.6359
-        ],
-        [
-          "2015-11-30",
-          0.6315
-        ],
-        [
-          "2015-12-07",
-          0.6333
-        ],
-        [
-          "2015-12-14",
-          0.6301
-        ],
-        [
-          "2015-12-18",
-          0.6465
-        ],
-        [
-          "2015-12-25",
-          0.6241
-        ],
-        [
-          "2016-01-04",
-          0.6128
-        ],
-        [
-          "2016-01-11",
-          0.5604
-        ],
-        [
-          "2016-01-18",
-          0.5979
-        ],
-        [
-          "2016-01-25",
-          0.589
-        ],
-        [
-          "2016-01-29",
-          0.5812
-        ],
-        [
-          "2016-02-05",
-          0.6032
-        ],
-        [
-          "2016-02-19",
-          0.6152
-        ],
-        [
-          "2016-02-26",
-          0.5784
-        ],
-        [
-          "2016-03-04",
-          0.5254
-        ],
-        [
-          "2016-03-11",
-          0.5437
-        ],
-        [
-          "2016-03-17",
-          0.567
-        ],
-        [
-          "2016-03-24",
-          0.5955
-        ],
-        [
-          "2016-03-31",
-          0.5901
-        ],
-        [
-          "2016-04-08",
-          0.5908
-        ],
-        [
-          "2016-04-15",
-          0.5965
-        ],
-        [
-          "2016-04-22",
-          0.569
-        ],
-        [
-          "2016-04-28",
-          0.5736
-        ],
-        [
-          "2016-05-06",
-          0.5751
-        ],
-        [
-          "2016-05-13",
-          0.556
-        ],
-        [
-          "2016-05-20",
-          0.5721
-        ],
-        [
-          "2016-05-27",
-          0.5722
-        ],
-        [
-          "2016-06-03",
-          0.5889
-        ],
-        [
-          "2016-06-14",
-          0.5692
-        ],
-        [
-          "2016-06-20",
-          0.5765
-        ],
-        [
-          "2016-06-27",
-          0.597
-        ],
-        [
-          "2016-07-04",
-          0.5978
-        ],
-        [
-          "2016-07-11",
-          0.5926
-        ],
-        [
-          "2016-07-18",
-          0.5863
-        ],
-        [
-          "2016-07-25",
-          0.5911
-        ],
-        [
-          "2016-07-29",
-          0.5526
-        ],
-        [
-          "2016-08-05",
-          0.5491
-        ],
-        [
-          "2016-08-12",
-          0.5382
-        ],
-        [
-          "2016-08-19",
-          0.5481
-        ],
-        [
-          "2016-08-26",
-          0.5527
-        ],
-        [
-          "2016-09-02",
-          0.5481
-        ],
-        [
-          "2016-09-08",
-          0.5533
-        ],
-        [
-          "2016-09-19",
-          0.5524
-        ],
-        [
-          "2016-09-26",
-          0.5466
-        ],
-        [
-          "2016-10-10",
-          0.5553
-        ],
-        [
-          "2016-10-17",
-          0.5472
-        ],
-        [
-          "2016-10-24",
-          0.5407
-        ],
-        [
-          "2016-10-28",
-          0.5375
-        ],
-        [
-          "2016-11-04",
-          0.5317
-        ],
-        [
-          "2016-11-11",
-          0.5222
-        ],
-        [
-          "2016-11-18",
-          0.5236
-        ],
-        [
-          "2016-11-25",
-          0.5094
-        ],
-        [
-          "2016-12-02",
-          0.5046
-        ],
-        [
-          "2016-12-08",
-          0.5043
-        ],
-        [
-          "2016-12-15",
-          0.4885
-        ],
-        [
-          "2016-12-22",
-          0.4878
-        ],
-        [
-          "2016-12-29",
-          0.4872
-        ],
-        [
-          "2017-01-06",
-          0.479
-        ],
-        [
-          "2017-01-13",
-          0.468
-        ],
-        [
-          "2017-01-20",
-          0.4561
-        ],
-        [
-          "2017-01-26",
-          0.4537
-        ],
-        [
-          "2017-02-09",
-          0.4579
-        ],
-        [
-          "2017-02-16",
-          0.4467
-        ],
-        [
-          "2017-02-23",
-          0.4476
-        ],
-        [
-          "2017-03-02",
-          0.4511
-        ],
-        [
-          "2017-03-09",
-          0.4607
-        ],
-        [
-          "2017-03-15",
-          0.4555
-        ],
-        [
-          "2017-03-22",
-          0.4524
-        ],
-        [
-          "2017-03-29",
-          0.4466
-        ],
-        [
-          "2017-04-07",
-          0.4415
-        ],
-        [
-          "2017-04-14",
-          0.4292
-        ],
-        [
-          "2017-04-21",
-          0.4209
-        ],
-        [
-          "2017-04-27",
-          0.4257
-        ],
-        [
-          "2017-05-05",
-          0.4299
-        ],
-        [
-          "2017-05-12",
-          0.4223
-        ],
-        [
-          "2017-05-19",
-          0.4227
-        ],
-        [
-          "2017-05-26",
-          0.4063
-        ],
-        [
-          "2017-06-06",
-          0.4071
-        ],
-        [
-          "2017-06-12",
-          0.3979
-        ],
-        [
-          "2017-06-19",
-          0.4134
-        ],
-        [
-          "2017-06-26",
-          0.4024
-        ],
-        [
-          "2017-07-03",
-          0.4063
-        ],
-        [
-          "2017-07-10",
-          0.4002
-        ],
-        [
-          "2017-07-17",
-          0.369
-        ],
-        [
-          "2017-07-21",
-          0.3686
-        ],
-        [
-          "2017-07-28",
-          0.3785
-        ],
-        [
-          "2017-08-04",
-          0.3781
-        ],
-        [
-          "2017-08-11",
-          0.3878
-        ],
-        [
-          "2017-08-18",
-          0.3983
-        ],
-        [
-          "2017-08-25",
-          0.3902
-        ],
-        [
-          "2017-09-01",
-          0.4
-        ],
-        [
-          "2017-09-07",
-          0.4062
-        ],
-        [
-          "2017-09-14",
-          0.402
-        ],
-        [
-          "2017-09-21",
-          0.3998
-        ],
-        [
-          "2017-09-28",
-          0.3977
-        ],
-        [
-          "2017-10-12",
-          0.4008
-        ],
-        [
-          "2017-10-19",
-          0.3929
-        ],
-        [
-          "2017-10-25",
-          0.3997
-        ],
-        [
-          "2017-11-01",
-          0.3947
-        ],
-        [
-          "2017-11-08",
-          0.3897
-        ],
-        [
-          "2017-11-15",
-          0.388
-        ],
-        [
-          "2017-11-22",
-          0.3761
-        ],
-        [
-          "2017-11-29",
-          0.3758
-        ],
-        [
-          "2017-12-05",
-          0.3714
-        ],
-        [
-          "2017-12-12",
-          0.3845
-        ],
-        [
-          "2017-12-19",
-          0.3824
-        ],
-        [
-          "2017-12-26",
-          0.3718
-        ],
-        [
-          "2018-01-03",
-          0.3694
-        ],
-        [
-          "2018-01-10",
-          0.3608
-        ],
-        [
-          "2018-01-16",
-          0.344
-        ],
-        [
-          "2018-01-23",
-          0.342
-        ],
-        [
-          "2018-01-30",
-          0.351
-        ],
-        [
-          "2018-02-06",
-          0.3227
-        ],
-        [
-          "2018-02-13",
-          0.349
-        ],
-        [
-          "2018-02-27",
-          0.3616
-        ],
-        [
-          "2018-03-05",
-          0.3759
-        ],
-        [
-          "2018-03-12",
-          0.3846
-        ],
-        [
-          "2018-03-19",
-          0.3846
-        ],
-        [
-          "2018-03-26",
-          0.3898
-        ],
-        [
-          "2018-04-02",
-          0.415
-        ],
-        [
-          "2018-04-11",
-          0.3969
-        ],
-        [
-          "2018-04-18",
-          0.4095
-        ],
-        [
-          "2018-04-24",
-          0.3996
-        ],
-        [
-          "2018-05-03",
-          0.4064
-        ],
-        [
-          "2018-05-10",
-          0.4047
-        ],
-        [
-          "2018-05-17",
-          0.3994
-        ],
-        [
-          "2018-05-24",
-          0.403
-        ],
-        [
-          "2018-05-31",
-          0.3824
-        ],
-        [
-          "2018-06-06",
-          0.3807
-        ],
-        [
-          "2018-06-13",
-          0.3745
-        ],
-        [
-          "2018-06-21",
-          0.3558
-        ],
-        [
-          "2018-06-28",
-          0.3768
-        ],
-        [
-          "2018-07-05",
-          0.3829
-        ],
-        [
-          "2018-07-12",
-          0.3911
-        ],
-        [
-          "2018-07-18",
-          0.3934
-        ],
-        [
-          "2018-07-25",
-          0.3846
-        ],
-        [
-          "2018-08-01",
-          0.3734
-        ],
-        [
-          "2018-08-08",
-          0.363
-        ],
-        [
-          "2018-08-15",
-          0.3751
-        ],
-        [
-          "2018-08-22",
-          0.3658
-        ],
-        [
-          "2018-08-28",
-          0.3701
-        ],
-        [
-          "2018-09-04",
-          0.3639
-        ],
-        [
-          "2018-09-11",
-          0.3609
-        ],
-        [
-          "2018-09-18",
-          0.3509
-        ],
-        [
-          "2018-09-26",
-          0.3485
-        ],
-        [
-          "2018-10-10",
-          0.34
-        ],
-        [
-          "2018-10-16",
-          0.3288
-        ],
-        [
-          "2018-10-23",
-          0.3389
-        ],
-        [
-          "2018-10-30",
-          0.3346
-        ],
-        [
-          "2018-11-06",
-          0.3464
-        ],
-        [
-          "2018-11-13",
-          0.3547
-        ],
-        [
-          "2018-11-20",
-          0.3465
-        ],
-        [
-          "2018-11-27",
-          0.345
-        ],
-        [
-          "2018-12-03",
-          0.3479
-        ],
-        [
-          "2018-12-10",
-          0.3433
-        ],
-        [
-          "2018-12-17",
-          0.331
-        ],
-        [
-          "2018-12-24",
-          0.3321
-        ],
-        [
-          "2019-01-02",
-          0.3251
-        ],
-        [
-          "2019-01-09",
-          0.3218
-        ],
-        [
-          "2019-01-15",
-          0.3202
-        ],
-        [
-          "2019-01-22",
-          0.316
-        ],
-        [
-          "2019-01-29",
-          0.309
-        ],
-        [
-          "2019-02-12",
-          0.32
-        ],
-        [
-          "2019-02-19",
-          0.3304
-        ],
-        [
-          "2019-02-26",
-          0.3473
-        ],
-        [
-          "2019-03-04",
-          0.3555
-        ],
-        [
-          "2019-03-11",
-          0.3787
-        ],
-        [
-          "2019-03-18",
-          0.3629
-        ],
-        [
-          "2019-03-25",
-          0.3579
-        ],
-        [
-          "2019-04-01",
-          0.3608
-        ],
-        [
-          "2019-04-09",
-          0.3436
-        ],
-        [
-          "2019-04-15",
-          0.3374
-        ],
-        [
-          "2019-04-22",
-          0.347
-        ],
-        [
-          "2019-04-29",
-          0.3458
-        ],
-        [
-          "2019-05-09",
-          0.334
-        ],
-        [
-          "2019-05-16",
-          0.3366
-        ],
-        [
-          "2019-05-23",
-          0.3295
-        ],
-        [
-          "2019-05-29",
-          0.3346
-        ],
-        [
-          "2019-06-05",
-          0.333
-        ],
-        [
-          "2019-06-13",
-          0.3362
-        ],
-        [
-          "2019-06-20",
-          0.3369
-        ],
-        [
-          "2019-06-27",
-          0.3436
-        ],
-        [
-          "2019-07-04",
-          0.3413
-        ],
-        [
-          "2019-07-11",
-          0.3472
-        ],
-        [
-          "2019-07-17",
-          0.3527
-        ],
-        [
-          "2019-07-24",
-          0.3573
-        ],
-        [
-          "2019-07-31",
-          0.3609
-        ],
-        [
-          "2019-08-07",
-          0.366
-        ],
-        [
-          "2019-08-14",
-          0.3713
-        ],
-        [
-          "2019-08-21",
-          0.3812
-        ],
-        [
-          "2019-08-27",
-          0.3843
-        ],
-        [
-          "2019-09-03",
-          0.3893
-        ],
-        [
-          "2019-09-10",
-          0.3938
-        ],
-        [
-          "2019-09-18",
-          0.3864
-        ],
-        [
-          "2019-09-25",
-          0.393
-        ],
-        [
-          "2019-10-09",
-          0.3806
-        ],
-        [
-          "2019-10-15",
-          0.3836
-        ],
-        [
-          "2019-10-22",
-          0.3898
-        ],
-        [
-          "2019-10-29",
-          0.3939
-        ],
-        [
-          "2019-11-05",
-          0.3983
-        ],
-        [
-          "2019-11-12",
-          0.3972
-        ],
-        [
-          "2019-11-19",
-          0.4085
-        ],
-        [
-          "2019-11-25",
-          0.3924
-        ],
-        [
-          "2019-12-02",
-          0.3977
-        ],
-        [
-          "2019-12-09",
-          0.4062
-        ],
-        [
-          "2019-12-16",
-          0.4103
-        ],
-        [
-          "2019-12-23",
-          0.4043
-        ],
-        [
-          "2019-12-30",
-          0.4057
-        ],
-        [
-          "2020-01-06",
-          0.4146
-        ],
-        [
-          "2020-01-13",
-          0.4262
-        ],
-        [
-          "2020-01-20",
-          0.44
-        ],
-        [
-          "2020-02-04",
-          0.4688
-        ],
-        [
-          "2020-02-11",
-          0.4825
-        ],
-        [
-          "2020-02-18",
-          0.5009
-        ],
-        [
-          "2020-02-25",
-          0.5295
-        ],
-        [
-          "2020-03-02",
-          0.4904
-        ],
-        [
-          "2020-03-09",
-          0.4896
-        ],
-        [
-          "2020-03-16",
-          0.473
-        ],
-        [
-          "2020-03-23",
-          0.4725
-        ],
-        [
-          "2020-03-30",
-          0.4672
-        ],
-        [
-          "2020-04-07",
-          0.4854
-        ],
-        [
-          "2020-04-13",
-          0.4793
-        ],
-        [
-          "2020-04-20",
-          0.5028
-        ],
-        [
-          "2020-04-27",
-          0.4993
-        ],
-        [
-          "2020-05-07",
-          0.5138
-        ],
-        [
-          "2020-05-14",
-          0.5187
-        ],
-        [
-          "2020-05-21",
-          0.5203
-        ],
-        [
-          "2020-05-27",
-          0.5135
-        ],
-        [
-          "2020-06-03",
-          0.5238
-        ],
-        [
-          "2020-06-10",
-          0.5396
-        ],
-        [
-          "2020-06-17",
-          0.5553
-        ],
-        [
-          "2020-06-24",
-          0.5836
-        ],
-        [
-          "2020-07-03",
-          0.5728
-        ],
-        [
-          "2020-07-09",
-          0.6005
-        ],
-        [
-          "2020-07-16",
-          0.6076
-        ],
-        [
-          "2020-07-23",
-          0.6222
-        ],
-        [
-          "2020-07-30",
-          0.6192
-        ],
-        [
-          "2020-08-06",
-          0.6166
-        ],
-        [
-          "2020-08-13",
-          0.579
-        ],
-        [
-          "2020-08-19",
-          0.5653
-        ],
-        [
-          "2020-08-26",
-          0.5839
-        ],
-        [
-          "2020-09-02",
-          0.6005
-        ],
-        [
-          "2020-09-09",
-          0.5607
-        ],
-        [
-          "2020-09-16",
-          0.5658
-        ],
-        [
-          "2020-09-23",
-          0.5759
-        ],
-        [
-          "2020-09-30",
-          0.5857
-        ],
-        [
-          "2020-10-14",
-          0.5993
-        ],
-        [
-          "2020-10-21",
-          0.592
-        ],
-        [
-          "2020-10-28",
-          0.5963
-        ],
-        [
-          "2020-11-04",
-          0.6034
-        ],
-        [
-          "2020-11-11",
-          0.5674
-        ],
-        [
-          "2020-11-18",
-          0.538
-        ],
-        [
-          "2020-11-24",
-          0.5432
-        ],
-        [
-          "2020-12-01",
-          0.5526
-        ],
-        [
-          "2020-12-08",
-          0.5737
-        ],
-        [
-          "2020-12-15",
-          0.5914
-        ],
-        [
-          "2020-12-22",
-          0.6086
-        ],
-        [
-          "2020-12-29",
-          0.6191
-        ],
-        [
-          "2021-01-05",
-          0.6703
-        ],
-        [
-          "2021-01-12",
-          0.6913
-        ],
-        [
-          "2021-01-19",
-          0.6614
-        ],
-        [
-          "2021-01-26",
-          0.7192
-        ],
-        [
-          "2021-02-02",
-          0.7155
-        ],
-        [
-          "2021-02-09",
-          0.733
-        ],
-        [
-          "2021-02-22",
-          0.6504
-        ],
-        [
-          "2021-03-01",
-          0.6238
-        ],
-        [
-          "2021-03-08",
-          0.5732
-        ],
-        [
-          "2021-03-15",
-          0.5446
-        ],
-        [
-          "2021-03-22",
-          0.5508
-        ],
-        [
-          "2021-03-29",
-          0.5639
-        ],
-        [
-          "2021-04-02",
-          0.5897
-        ],
-        [
-          "2021-04-12",
-          0.5584
-        ],
-        [
-          "2021-04-19",
-          0.5846
-        ],
-        [
-          "2021-04-26",
-          0.6034
-        ],
-        [
-          "2021-05-06",
-          0.5994
-        ],
-        [
-          "2021-05-13",
-          0.5868
-        ],
-        [
-          "2021-05-20",
-          0.6294
-        ],
-        [
-          "2021-05-26",
-          0.6224
-        ],
-        [
-          "2021-06-02",
-          0.6225
-        ],
-        [
-          "2021-06-09",
-          0.6219
-        ],
-        [
-          "2021-06-17",
-          0.6339
-        ],
-        [
-          "2021-06-24",
-          0.6351
-        ],
-        [
-          "2021-07-01",
-          0.6736
-        ],
-        [
-          "2021-07-07",
-          0.6689
-        ],
-        [
-          "2021-07-14",
-          0.6873
-        ],
-        [
-          "2021-07-21",
-          0.701
-        ],
-        [
-          "2021-07-28",
-          0.6916
-        ],
-        [
-          "2021-08-04",
-          0.7291
-        ],
-        [
-          "2021-08-11",
-          0.6824
-        ],
-        [
-          "2021-08-17",
-          0.6433
-        ],
-        [
-          "2021-08-24",
-          0.6502
-        ],
-        [
-          "2021-08-31",
-          0.5968
-        ],
-        [
-          "2021-09-07",
-          0.5814
-        ],
-        [
-          "2021-09-14",
-          0.5707
-        ],
-        [
-          "2021-09-23",
-          0.5702
-        ],
-        [
-          "2021-09-29",
-          0.6146
-        ],
-        [
-          "2021-10-13",
-          0.6232
-        ],
-        [
-          "2021-10-20",
-          0.6311
-        ],
-        [
-          "2021-10-27",
-          0.6546
-        ],
-        [
-          "2021-11-03",
-          0.6718
-        ],
-        [
-          "2021-11-10",
-          0.6892
-        ],
-        [
-          "2021-11-16",
-          0.6854
-        ],
-        [
-          "2021-11-23",
-          0.6854
-        ],
-        [
-          "2021-11-30",
-          0.693
-        ],
-        [
-          "2021-12-07",
-          0.658
-        ],
-        [
-          "2021-12-14",
-          0.6901
-        ],
-        [
-          "2021-12-21",
-          0.646
-        ],
-        [
-          "2021-12-28",
-          0.645
-        ],
-        [
-          "2022-01-04",
-          0.6164
-        ],
-        [
-          "2022-01-11",
-          0.5689
-        ],
-        [
-          "2022-01-18",
-          0.5929
-        ],
-        [
-          "2022-01-25",
-          0.5867
-        ],
-        [
-          "2022-02-08",
-          0.5417
-        ],
-        [
-          "2022-02-15",
-          0.5394
-        ],
-        [
-          "2022-02-21",
-          0.5213
-        ],
-        [
-          "2022-02-28",
-          0.5521
-        ],
-        [
-          "2022-03-07",
-          0.499
-        ],
-        [
-          "2022-03-14",
-          0.5131
-        ],
-        [
-          "2022-03-21",
-          0.5402
-        ],
-        [
-          "2022-03-28",
-          0.5001
-        ],
-        [
-          "2022-04-01",
-          0.4978
-        ],
-        [
-          "2022-04-12",
-          0.4794
-        ],
-        [
-          "2022-04-19",
-          0.4596
-        ],
-        [
-          "2022-04-26",
-          0.4512
-        ],
-        [
-          "2022-05-06",
-          0.4561
-        ],
-        [
-          "2022-05-13",
-          0.469
-        ],
-        [
-          "2022-05-19",
-          0.4731
-        ],
-        [
-          "2022-05-26",
-          0.4567
-        ],
-        [
-          "2022-06-02",
-          0.4864
-        ],
-        [
-          "2022-06-10",
-          0.4979
-        ],
-        [
-          "2022-06-17",
-          0.5255
-        ],
-        [
-          "2022-06-24",
-          0.5611
-        ],
-        [
-          "2022-06-30",
-          0.5504
-        ],
-        [
-          "2022-07-07",
-          0.5608
-        ],
-        [
-          "2022-07-14",
-          0.5709
-        ],
-        [
-          "2022-07-21",
-          0.5619
-        ],
-        [
-          "2022-07-28",
-          0.5452
-        ],
-        [
-          "2022-08-04",
-          0.5545
-        ],
-        [
-          "2022-08-11",
-          0.5527
-        ],
-        [
-          "2022-08-17",
-          0.5542
-        ],
-        [
-          "2022-08-24",
-          0.5375
-        ],
-        [
-          "2022-08-31",
-          0.5131
-        ],
-        [
-          "2022-09-07",
-          0.4956
-        ],
-        [
-          "2022-09-15",
-          0.4722
-        ],
-        [
-          "2022-09-22",
-          0.4625
-        ],
-        [
-          "2022-09-28",
-          0.4751
-        ],
-        [
-          "2022-10-12",
-          0.4758
-        ],
-        [
-          "2022-10-19",
-          0.4949
-        ],
-        [
-          "2022-10-26",
-          0.5004
-        ],
-        [
-          "2022-11-02",
-          0.5077
-        ],
-        [
-          "2022-11-09",
-          0.5004
-        ],
-        [
-          "2022-11-15",
-          0.4901
-        ],
-        [
-          "2022-11-22",
-          0.4784
-        ],
-        [
-          "2022-11-29",
-          0.4561
-        ],
-        [
-          "2022-12-06",
-          0.4669
-        ],
-        [
-          "2022-12-13",
-          0.4658
-        ],
-        [
-          "2022-12-20",
-          0.4688
-        ],
-        [
-          "2022-12-26",
-          0.4779
-        ],
-        [
-          "2023-01-03",
-          0.4753
-        ],
-        [
-          "2023-01-10",
-          0.4979
-        ],
-        [
-          "2023-01-17",
-          0.506
-        ],
-        [
-          "2023-01-31",
-          0.5061
-        ],
-        [
-          "2023-02-07",
-          0.4999
-        ],
-        [
-          "2023-02-13",
-          0.5034
-        ],
-        [
-          "2023-02-20",
-          0.4787
-        ],
-        [
-          "2023-02-27",
-          0.4614
-        ],
-        [
-          "2023-03-06",
-          0.4585
-        ],
-        [
-          "2023-03-13",
-          0.4516
-        ],
-        [
-          "2023-03-20",
-          0.4411
-        ],
-        [
-          "2023-03-27",
-          0.4666
-        ],
-        [
-          "2023-03-31",
-          0.4636
-        ],
-        [
-          "2023-04-10",
-          0.4693
-        ],
-        [
-          "2023-04-17",
-          0.4542
-        ],
-        [
-          "2023-04-24",
-          0.433
-        ],
-        [
-          "2023-05-04",
-          0.416
-        ],
-        [
-          "2023-05-11",
-          0.4142
-        ],
-        [
-          "2023-05-17",
-          0.425
-        ],
-        [
-          "2023-05-24",
-          0.4308
-        ],
-        [
-          "2023-05-31",
-          0.4207
-        ],
-        [
-          "2023-06-07",
-          0.4059
-        ],
-        [
-          "2023-06-14",
-          0.4148
-        ],
-        [
-          "2023-06-21",
-          0.4388
-        ],
-        [
-          "2023-06-29",
-          0.4302
-        ],
-        [
-          "2023-07-06",
-          0.4337
-        ],
-        [
-          "2023-07-13",
-          0.4375
-        ],
-        [
-          "2023-07-20",
-          0.427
-        ],
-        [
-          "2023-07-27",
-          0.4243
-        ],
-        [
-          "2023-08-03",
-          0.4259
-        ],
-        [
-          "2023-08-09",
-          0.4308
-        ],
-        [
-          "2023-08-16",
-          0.4154
-        ],
-        [
-          "2023-08-23",
-          0.4009
-        ],
-        [
-          "2023-08-30",
-          0.414
-        ],
-        [
-          "2023-09-06",
-          0.4078
-        ],
-        [
-          "2023-09-13",
-          0.3947
-        ],
-        [
-          "2023-09-19",
-          0.3839
-        ],
-        [
-          "2023-09-26",
-          0.3843
-        ],
-        [
-          "2023-10-11",
-          0.3948
-        ],
-        [
-          "2023-10-18",
-          0.3806
-        ],
-        [
-          "2023-10-25",
-          0.373
-        ],
-        [
-          "2023-11-01",
-          0.3924
-        ],
-        [
-          "2023-11-08",
-          0.4078
-        ],
-        [
-          "2023-11-14",
-          0.4027
-        ],
-        [
-          "2023-11-21",
-          0.3957
-        ],
-        [
-          "2023-11-28",
-          0.3856
-        ],
-        [
-          "2023-12-05",
-          0.3773
-        ],
-        [
-          "2023-12-12",
-          0.3749
-        ],
-        [
-          "2023-12-19",
-          0.3669
-        ],
-        [
-          "2023-12-25",
-          0.3699
-        ],
-        [
-          "2024-01-02",
-          0.3696
-        ],
-        [
-          "2024-01-09",
-          0.345
-        ],
-        [
-          "2024-01-16",
-          0.3453
-        ],
-        [
-          "2024-01-23",
-          0.349
-        ],
-        [
-          "2024-01-30",
-          0.3106
-        ],
-        [
-          "2024-02-05",
-          0.3112
-        ],
-        [
-          "2024-02-20",
-          0.3228
-        ],
-        [
-          "2024-02-27",
-          0.332
-        ],
-        [
-          "2024-03-05",
-          0.3353
-        ],
-        [
-          "2024-03-12",
-          0.3543
-        ],
-        [
-          "2024-03-19",
-          0.3572
-        ],
-        [
-          "2024-03-25",
-          0.3425
-        ],
-        [
-          "2024-04-01",
-          0.3469
-        ],
-        [
-          "2024-04-10",
-          0.3282
-        ],
-        [
-          "2024-04-17",
-          0.317
-        ],
-        [
-          "2024-04-24",
-          0.3204
-        ],
-        [
-          "2024-05-06",
-          0.3412
-        ],
-        [
-          "2024-05-10",
-          0.3337
-        ],
-        [
-          "2024-05-17",
-          0.3278
-        ],
-        [
-          "2024-05-24",
-          0.3218
-        ],
-        [
-          "2024-05-31",
-          0.3184
-        ],
-        [
-          "2024-06-07",
-          0.3164
-        ],
-        [
-          "2024-06-17",
-          0.3319
-        ],
-        [
-          "2024-06-24",
-          0.3238
-        ],
-        [
-          "2024-06-28",
-          0.3144
-        ],
-        [
-          "2024-07-05",
-          0.3086
-        ],
-        [
-          "2024-07-12",
-          0.3204
-        ],
-        [
-          "2024-07-19",
-          0.3319
-        ],
-        [
-          "2024-07-26",
-          0.3278
-        ],
-        [
-          "2024-08-02",
-          0.3217
-        ],
-        [
-          "2024-08-08",
-          0.3188
-        ],
-        [
-          "2024-08-15",
-          0.3128
-        ],
-        [
-          "2024-08-22",
-          0.3075
-        ],
-        [
-          "2024-08-29",
-          0.3127
-        ],
-        [
-          "2024-09-05",
-          0.3178
-        ],
-        [
-          "2024-09-12",
-          0.3289
-        ],
-        [
-          "2024-09-20",
-          0.3228
-        ],
-        [
-          "2024-09-27",
-          0.352
-        ],
-        [
-          "2024-10-11",
-          0.3903
-        ],
-        [
-          "2024-10-18",
-          0.4042
-        ],
-        [
-          "2024-10-25",
-          0.4134
-        ],
-        [
-          "2024-11-01",
-          0.3962
-        ],
-        [
-          "2024-11-07",
-          0.4224
-        ],
-        [
-          "2024-11-14",
-          0.4346
-        ],
-        [
-          "2024-11-21",
-          0.4149
-        ],
-        [
-          "2024-11-28",
-          0.4049
-        ],
-        [
-          "2024-12-05",
-          0.4058
-        ],
-        [
-          "2024-12-12",
-          0.4086
-        ],
-        [
-          "2024-12-18",
-          0.3952
-        ],
-        [
-          "2024-12-25",
-          0.396
-        ],
-        [
-          "2025-01-02",
-          0.3767
-        ],
-        [
-          "2025-01-09",
-          0.3768
-        ],
-        [
-          "2025-01-16",
-          0.383
-        ],
-        [
-          "2025-01-23",
-          0.3953
-        ],
-        [
-          "2025-02-07",
-          0.4078
-        ],
-        [
-          "2025-02-13",
-          0.4069
-        ],
-        [
-          "2025-02-20",
-          0.4206
-        ],
-        [
-          "2025-02-27",
-          0.4217
-        ],
-        [
-          "2025-03-06",
-          0.4193
-        ],
-        [
-          "2025-03-13",
-          0.4009
-        ],
-        [
-          "2025-03-20",
-          0.4039
-        ],
-        [
-          "2025-03-26",
-          0.3904
-        ],
-        [
-          "2025-04-02",
-          0.384
-        ],
-        [
-          "2025-04-10",
-          0.3574
-        ],
-        [
-          "2025-04-17",
-          0.3548
-        ],
-        [
-          "2025-04-24",
-          0.3584
-        ],
-        [
-          "2025-05-06",
-          0.3709
-        ],
-        [
-          "2025-05-12",
-          0.3795
-        ],
-        [
-          "2025-05-19",
-          0.3716
-        ],
-        [
-          "2025-05-26",
-          0.3694
-        ],
-        [
-          "2025-06-03",
-          0.3664
-        ],
-        [
-          "2025-06-10",
-          0.3735
-        ],
-        [
-          "2025-06-17",
-          0.3778
-        ],
-        [
-          "2025-06-23",
-          0.3731
-        ],
-        [
-          "2025-06-30",
-          0.398
-        ],
-        [
-          "2025-07-07",
-          0.3842
-        ],
-        [
-          "2025-07-14",
-          0.3937
-        ],
-        [
-          "2025-07-21",
-          0.4119
-        ],
-        [
-          "2025-07-28",
-          0.424
-        ],
-        [
-          "2025-08-01",
-          0.4235
-        ],
-        [
-          "2025-08-08",
-          0.4156
-        ],
-        [
-          "2025-08-15",
-          0.4563
-        ],
-        [
-          "2025-08-22",
-          0.4791
-        ],
-        [
-          "2025-08-29",
-          0.5219
-        ],
-        [
-          "2025-09-05",
-          0.5369
-        ],
-        [
-          "2025-09-12",
-          0.5462
-        ],
-        [
-          "2025-09-18",
-          0.5708
-        ],
-        [
-          "2025-09-25",
-          0.5948
-        ],
-        [
-          "2025-10-10",
-          0.56
-        ],
-        [
-          "2025-10-17",
-          0.5245
-        ],
-        [
-          "2025-10-24",
-          0.5608
-        ],
-        [
-          "2025-10-31",
-          0.5664
-        ],
-        [
-          "2025-11-06",
-          0.5612
-        ],
-        [
-          "2025-11-13",
-          0.5518
-        ],
-        [
-          "2025-11-20",
-          0.5379
-        ],
-        [
-          "2025-11-27",
-          0.5472
-        ],
-        [
-          "2025-12-04",
-          0.5524
-        ],
-        [
-          "2025-12-11",
-          0.582
-        ],
-        [
-          "2025-12-17",
-          0.5849
-        ],
-        [
-          "2025-12-24",
-          0.5902
-        ],
-        [
-          "2025-12-31",
-          0.582
-        ],
-        [
-          "2026-01-09",
-          0.595
-        ],
-        [
-          "2026-01-16",
-          0.6118
-        ],
-        [
-          "2026-01-23",
-          0.5969
-        ],
-        [
-          "2026-01-29",
-          0.5739
-        ],
-        [
-          "2026-02-05",
-          0.5733
-        ],
-        [
-          "2026-02-12",
-          0.5786
-        ],
-        [
-          "2026-02-27",
-          0.5681
-        ],
-        [
-          "2026-03-06",
-          0.551
-        ],
-        [
-          "2026-03-13",
-          0.5559
-        ],
-        [
-          "2026-03-19",
-          0.5706
-        ],
-        [
-          "2026-03-26",
-          0.5712
-        ],
-        [
-          "2026-04-02",
-          0.5523
-        ],
-        [
-          "2026-04-10",
-          0.6058
-        ],
-        [
-          "2026-04-17",
-          0.6458
-        ],
-        [
-          "2026-04-24",
-          0.635
-        ],
-        [
-          "2026-05-06",
-          0.6423
-        ],
-        [
-          "2026-05-12",
-          0.6814
-        ],
-        [
-          "2026-05-19",
-          0.6902
-        ],
-        [
-          "2026-05-26",
-          0.7249
-        ],
-        [
-          "2026-06-02",
-          0.7105
-        ],
-        [
-          "2026-06-09",
-          0.7037
-        ],
-        [
-          "2026-06-16",
-          0.7468
-        ],
-        [
-          "2026-06-23",
-          0.7847
-        ],
-        [
-          "2026-06-30",
-          0.8647
-        ],
-        [
-          "2026-07-07",
-          0.7466
-        ],
-        [
-          "2026-07-14",
-          0.7256
-        ],
-        [
-          "2026-07-21",
-          0.6837
-        ],
-        [
-          "2026-07-28",
-          0.6118
-        ],
-        [
-          "2026-08-03",
-          0.5951
-        ],
-        [
-          "2026-08-10",
-          0.636
-        ],
-        [
-          "2026-08-17",
-          0.68
-        ],
-        [
-          "2026-08-24",
-          0.607
-        ],
-        [
-          "2026-08-31",
-          0.6013
-        ],
-        [
-          "2026-09-07",
-          0.6091
-        ],
-        [
-          "2026-09-11",
-          0.5953
-        ],
-        [
-          "2026-09-18",
-          0.6175
-        ],
-        [
-          "2026-09-28",
-          0.5772
-        ],
-        [
-          "2026-10-12",
-          0.5275
-        ],
-        [
-          "2026-10-19",
-          0.4884
-        ],
-        [
-          "2026-10-26",
-          0.4827
-        ],
-        [
-          "2026-10-30",
-          0.4316
-        ],
-        [
-          "2026-11-06",
-          0.4456
-        ],
-        [
-          "2026-11-13",
-          0.4402
-        ],
-        [
-          "2026-11-20",
-          0.4
-        ],
-        [
-          "2026-11-27",
-          0.4457
-        ],
-        [
-          "2026-12-10",
-          0.4239
-        ]
-      ]
-    },
     "vix": {
       "last": 20.73,
       "date": "2026-12-09",
@@ -9966,17 +5855,17 @@
         20.73
       ],
       "live": {
-        "last": 21.54,
-        "chg": 0.81,
-        "chg_pct": 3.91,
+        "last": 21.4,
+        "chg": 0.67,
+        "chg_pct": 3.23,
         "prev_close": 20.73,
-        "at": "5:45 AM EST",
+        "at": "6:04 AM EST",
         "label": "警惕",
         "zone": [
           20,
           30
         ],
-        "pct": 74.6,
+        "pct": 73.9,
         "source": "CNBC 报价（quote.cnbc.com，CORS 开放，前端每分钟直连）"
       },
       "source": "CBOE 官方 VIX_History.csv（日频收盘，1990 起）"
@@ -32237,48 +28126,7 @@
       "dt": 1,
       "max_lbc": 4
     },
-    "concepts": [
-      {
-        "name": "旅游酒店",
-        "code": "BK0485",
-        "chg": 5.61
-      },
-      {
-        "name": "旅游概念",
-        "code": "BK0692",
-        "chg": 4.33
-      },
-      {
-        "name": "昨日打二板以上表现",
-        "code": "BK1645",
-        "chg": 4.22
-      },
-      {
-        "name": "昨日首板",
-        "code": "BK1630",
-        "chg": 4.14
-      },
-      {
-        "name": "乳业",
-        "code": "BK0892",
-        "chg": 4.06
-      },
-      {
-        "name": "冰雪经济",
-        "code": "BK1185",
-        "chg": 3.73
-      },
-      {
-        "name": "预制菜概念",
-        "code": "BK1025",
-        "chg": 3.49
-      },
-      {
-        "name": "社区团购",
-        "code": "BK0965",
-        "chg": 3.41
-      }
-    ],
+    "concepts": [],
     "themes": [
       {
         "name": "旅游及景",
@@ -33220,7 +29068,7 @@
         "lbc": 1,
         "ct": 1,
         "zbc": 3,
-        "fund": "618万",
+        "fund": "344万",
         "amount": "5.35亿",
         "fbt": "10:18",
         "zf": null,
@@ -34046,36 +29894,7 @@
         "cycle": "7天4板"
       }
     ],
-    "catchup": [
-      {
-        "theme": "通信服务",
-        "code": "300050",
-        "name": "世纪鼎利",
-        "chg": 5.83,
-        "hs": 11.64
-      },
-      {
-        "theme": "通信服务",
-        "code": "301380",
-        "name": "挖金客",
-        "chg": 5.04,
-        "hs": 4.12
-      },
-      {
-        "theme": "通信服务",
-        "code": "300211",
-        "name": "亿通科技",
-        "chg": 4.6,
-        "hs": 2.47
-      },
-      {
-        "theme": "通信服务",
-        "code": "300560",
-        "name": "中富通",
-        "chg": 3.85,
-        "hs": 7.33
-      }
-    ],
+    "catchup": [],
     "picks": [
       {
         "theme": "旅游及景",
@@ -34144,6 +29963,9 @@
         "catchup": null
       }
     ],
-    "notes": []
+    "notes": [
+      "概念板块涨幅榜取不到：<urlopen error _ssl.c:994: The handshake operation timed out>",
+      "补涨候选取不到（行业成分接口）：<urlopen error _ssl.c:994: The handshake operation timed out>"
+    ]
   }
 }
