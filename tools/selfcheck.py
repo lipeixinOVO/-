@@ -158,6 +158,22 @@ else:
     if "267" not in _ef:
         bad("ETF 板块的分钟点数（267）不见了，午休压缩逻辑可能被改坏")
 
+# ---------- 4f. 超短线擒龙整段折叠（纯前端显示开关）----------
+# 只查标记与口径：按钮在、折叠 class 在、状态键在，且折叠时藏的是动态区/方法论/免责，
+# 不是把标题行一起藏了（那样收起来就只剩一个空壳，反而不知道板块在哪）。
+for _tag, _why in (
+    ('id="zl-tog"', "收起/展开按钮没了"),
+    ("zlFoldApply", "折叠函数被删了"),
+    ("zlFoldInit", "折叠初始化没被调用"),
+    ("dca_zl_fold_v1", "折叠状态键改了（老用户的记忆会失效）"),
+    (".zl-fold #zl-dyn", "折叠时没藏动态区（照样占满高度）"),
+    (".zl-fold>.zl-method", "折叠时没藏方法论"),
+):
+    if _tag not in h:
+        bad(f"擒龙折叠：{_why}（缺 {_tag}）")
+if "aria-expanded" not in h:
+    bad("擒龙折叠：按钮缺 aria-expanded，读屏用户不知道当前是收起还是展开")
+
 # ---------- 4. 单标的数据完整性 ----------
 need = ("id", "name", "score", "multiplier", "label", "band_pos", "dimensions",
         "price", "price_date", "advisory_only", "gates")

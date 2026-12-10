@@ -656,6 +656,8 @@ h2 .fq.snap{color:#8a6b25;border-color:rgba(156,120,47,.3);background:rgba(156,1
   background:rgba(47,125,84,.05);padding:1.5px 6px;border-radius:4px;margin-left:8px;white-space:nowrap}
 .zl-at.idle{color:var(--dim3);border-color:var(--line-2);background:rgba(20,22,27,.03)}
 .zl-at.warn{color:#8a6b25;border-color:rgba(156,120,47,.4);background:rgba(156,120,47,.08)}
+/* 空标签（非交易时段 / 首次刷新前 / 正在清空）不占位：否则会显示成一个空的小方框 */
+.zl-at:empty{display:none}
 .zl-ct{font-size:11.5px;font-weight:600;color:#0e1013;letter-spacing:.04em;margin:18px 0 8px;
   display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .zl-ct .hint{font-weight:400;color:var(--dim3);font-size:10px;letter-spacing:.02em}
@@ -728,7 +730,27 @@ h2 .fq.snap{color:#8a6b25;border-color:rgba(156,120,47,.3);background:rgba(156,1
 .zl-method li b{color:#14161b;font-weight:600}
 .zl-method .case{font-size:10.5px;color:var(--dim2);line-height:1.8;margin-top:6px}
 .zl-method .case b{color:#3f434c}
+/* 整段折叠：这个板块太长（题材卡 + 四张表 + 方法论），给一个「收起/展开」开关。
+   收起后只留标题行：「数据日 · 涨停 / 炸板 / 最高板」那行摘要还在，扫一眼就知道盘面温度。
+   状态只存本机 localStorage（dca_zl_fold_v1），刷新/重开保持，别人看到的默认仍是展开。 */
+.zl .mhead{position:relative;padding-right:78px}
+/* 收起后这行摘要就是全部信息，日期/计数不能被换行拆成「2026-」+「12-09」 */
+.zl .mhead .sub b{white-space:nowrap}
+.zl-tog{position:absolute;top:-1px;right:0;display:inline-flex;align-items:center;gap:6px;
+  font-family:inherit;font-size:10.5px;letter-spacing:.06em;color:var(--dim2);cursor:pointer;
+  border:1px solid var(--line-2);background:rgba(20,22,27,.02);border-radius:14px;padding:4px 11px;
+  transition:background .18s ease,border-color .18s ease,color .18s ease;
+  -webkit-tap-highlight-color:transparent}
+.zl-tog:hover{border-color:var(--gold);color:#5c4519;background:rgba(156,120,47,.07)}
+.zl-tog:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.zl-tog .car{display:inline-block;width:0;height:0;border-left:4px solid transparent;
+  border-right:4px solid transparent;border-bottom:5px solid currentColor;
+  transition:transform .2s ease;transform-origin:50% 60%}
+.zl-fold .zl-tog .car{transform:rotate(180deg)}
+.zl-fold #zl-dyn,.zl-fold>.zl-method,.zl-fold>.cap{display:none}
+.zl-fold{contain-intrinsic-size:auto 210px}
 @media(max-width:760px){
+  .zl .mhead{padding-right:72px}
   .zl-grid{grid-template-columns:1fr}
   .zl .zl-stats{grid-template-columns:repeat(2,1fr);gap:8px}
   .zl-tbl{font-size:11px}
@@ -1364,6 +1386,44 @@ function refreshZhulong(){
       zlDone(true, date);
     }).catch(function(){ zlDone(false); });
   }).catch(function(){ zlDone(false); });
+}
+
+/* 超短线擒龙整段折叠。点击「收起/展开」只切 .zl-fold 一个 class：
+   动态部分 #zl-dyn / 方法论 / 免责声明一起藏掉，头部那行「数据日 · 涨停/炸板/最高板」
+   留着当摘要。盘中每分钟的刷新只是重写 #zl-dyn 的 innerHTML，跟折叠状态互不干扰。
+   付费屏抖动处理：只在标题还在可视区内时补偿 scrollTop，标题已经滚出屏幕就不动，
+   免得在页面下方点/收起时把用户「拽」回首屏。 */
+const ZLF_KEY = 'dca_zl_fold_v1';
+function zlFoldApply(fold, keepScroll){
+  const root = document.getElementById('zl-root');
+  if(!root) return;
+  const btn = document.getElementById('zl-tog');
+  const r0 = btn ? btn.getBoundingClientRect() : null;
+  root.classList.toggle('zl-fold', fold);
+  if(btn){
+    const lab = btn.querySelector('.zl-tog-t');
+    if(lab) lab.textContent = fold ? '展开' : '收起';
+    btn.setAttribute('aria-expanded', fold ? 'false' : 'true');
+    btn.title = fold ? '展开超短线擒龙（题材/龙头/异动/补涨）'
+                     : '收起超短线擒龙（只留标题与盘面摘要）';
+  }
+  if(keepScroll && r0 && r0.top >= 0 && r0.top < (window.innerHeight || 800)){
+    const r1 = btn.getBoundingClientRect();
+    const d = r1.top - r0.top;
+    if(d) window.scrollBy(0, d);
+  }
+  try{ localStorage.setItem(ZLF_KEY, fold ? '1' : '0'); }catch(e){}
+}
+function zlFoldInit(){
+  const root = document.getElementById('zl-root');
+  const btn = document.getElementById('zl-tog');
+  if(!root || !btn) return;                        // 本期没这块，不做任何事
+  btn.addEventListener('click', function(){
+    zlFoldApply(!root.classList.contains('zl-fold'), true);
+  });
+  let fold = false;
+  try{ fold = localStorage.getItem(ZLF_KEY) === '1'; }catch(e){}
+  if(fold) zlFoldApply(true, false);
 }
 
 /* 非交易日说明：周六周日跑批照跑（抓隔夜美股 / MSCI），但 A 股不开盘，
@@ -2259,6 +2319,8 @@ loadLive();
 setTimeout(function(){ refreshVix(); }, 12000);
 // 超短线擒龙：盘中每分钟直连东财。首次延迟 8 秒（非交易时段会自己跳过）。
 setTimeout(function(){ refreshZhulong(); }, 8000);
+// 超短线擒龙：整段折叠开关（状态存 localStorage，刷新后保持）。
+zlFoldInit();
 // ETF 资金流：7 只并发拉腾讯分钟接口，首次延迟 15 秒错开首屏请求。
 setTimeout(function(){ efLoad(); }, 15000);
 
@@ -3567,6 +3629,9 @@ def _zhulong_html(zl):
     return ('<div class="zl chart" id="zl-root">'
             '<div class="mhead">'
             '<div class="t">超短线擒龙</div>'
+            '<button type="button" class="zl-tog" id="zl-tog" aria-expanded="true" aria-controls="zl-dyn"'
+            ' title="收起超短线擒龙（只留标题与盘面摘要）">'
+            '<span class="zl-tog-t">收起</span><span class="car"></span></button>'
             '<div class="sub">热点题材 → 龙头 → 异动 → 补涨　·　数据日 <b id="zl-date">{}</b>　·　'
             '涨停 <b id="zl-zt">{}</b> / 炸板 <b id="zl-zb">{}</b> / 最高 <b id="zl-maxlbc">{} 连板</b>'
             ' <span class="zl-at" id="zl-at"></span></div></div>'
