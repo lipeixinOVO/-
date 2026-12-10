@@ -2592,11 +2592,28 @@ function efRender(save){
   }
   let dots='';
   picked.forEach(function(i,k){
-    const x=X(i), y=Y(agg[i]);
+    // ★ 2026-12-10 修：原来按合计值 Y(agg[i]) 画圈。但纵轴刻度是按**单只** ETF 的
+    //   最大值定的（agg 不是一条画出来的线），合计峰值 4.4 亿 > 轴顶 → cy 算到 -8.9，
+    //   整个圆圈被裁到画布外。用户看到「说 3 处，图上只有 ① ③」就是这个原因。
+    //   现在把圈画在**当分钟贡献最大的那只**曲线上：位置一定在轴内，
+    //   而且一眼看出是谁在放量 —— 用户 2026-12-10 提的正是这个需求。
+    let who = null, wv = -1;
+    lines.forEach(function(L){ const v = L.per[i] || 0; if(v > wv){ wv = v; who = L; } });
+    const x = X(i), y = Y(Math.max(0, wv));
     dots += '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="9" fill="#fff" '+
-            'stroke="#b4452e" stroke-width="1.2"/>';
+            'stroke="'+(who?who.color:'#b4452e')+'" stroke-width="1.2"/>';
     dots += '<text x="'+x.toFixed(1)+'" y="'+(y+3.2).toFixed(1)+'" text-anchor="middle" '+
             'font-size="9" fill="#b4452e">'+(k+1)+'</text>';
+    if(who){
+      // 名称+金额贴在圈的上/下方，避开画布上下边界；靠左右边时改对齐方式防出界
+      const tag = who.nm + ' ' + efFmtAmt(wv);
+      const up = (y - 15) >= PT;
+      const ty = up ? y - 15 : y + 20;
+      const anc = x < PL + 34 ? 'start' : (x > W - PR - 34 ? 'end' : 'middle');
+      dots += '<text x="'+x.toFixed(1)+'" y="'+ty.toFixed(1)+'" text-anchor="'+anc+'" '+
+              'font-size="9" fill="'+who.color+'" stroke="#fff" stroke-width="2.6" '+
+              'paint-order="stroke" stroke-linejoin="round">'+esc(tag)+'</text>';
+    }
   });
   const svg = '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="7 只 ETF 分钟成交额曲线">'+
               '<title>7 只宽基 ETF 分钟成交额与放量异动打点</title>'+grid+paths+dots+'</svg>';
@@ -2626,7 +2643,9 @@ function efRender(save){
       '成交额为当日累计，分钟值由相邻两分钟差分得到。<br>'+
       '<b>边界</b>：<span class="warn">只标客观数字与异动位置，不推断「护盘 / 托底 / 国家队」'+
       '——那需要逐笔资金流与持仓数据，公开分钟接口拿不到，本站不搬别人的结论。</span>'+
-      '异动阈值与放量口径写在上方卡片，可自行复核。<br>'+
+      '异动阈值与放量口径写在上方卡片，可自行复核。'+
+      '圈①②③ 标在**当分钟贡献最大的那只**曲线上，圈旁写着它的名字与那一分钟成交额 —— '+
+      '圈的位置就是「谁在放量」，不是合计值画在单只轴上（那样会跑出画布）。<br>'+
       '<b>频率</b>：浏览器每 60 秒直连，失败按 1→5→15 分钟退避；打开页面时先按构建快照出图、'+
       '再补最新——所以被代理/VPN 拦掉那条跨域请求时，图也照样在，只是顶部标明「快照」。'+
       '无后端、不落库、不参与打分。'+
