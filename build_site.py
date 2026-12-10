@@ -101,6 +101,11 @@ def main():
                    "td": latest.get("trade_date")},
                   f, ensure_ascii=False, separators=(",", ":"))
 
+    # ETF 分钟成交额快照：构建期抓一次落成同源 JSON，让首屏不必等浏览器
+    # 跨域连腾讯接口（那条路在代理/VPN 下经常不通，表现就是「这块没有图」）
+    from src import efseed as EFS
+    EFS.refresh(HERE)
+
     from src import site_template as T
     html = T.render(payload)
     with open(os.path.join(SITE_DIR, "index.html"), "w", encoding="utf-8") as f:

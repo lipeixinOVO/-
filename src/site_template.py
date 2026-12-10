@@ -2349,6 +2349,18 @@ let _efBusy = 0, _efNext = 0, _efFail = 0, _efCache = null, _efExpK = 3.0;
    目的：刷新/重开页面时先把上一版图铺上去，不让卡片先空 5~20 秒。 */
 let _efBooted = false, _efAt = 0;
 const EF_KEY = 'dca_ef_last_v1';
+/* 构建期抓的快照（同源 docs/ef_seed.json，由 build_site.py 落盘）。
+   本机没有快照时先用它出图：哪怕浏览器连不上腾讯接口，这块也不会是空的。 */
+const EF_SEED_URL = 'ef_seed.json';
+let _efSrc = '';          // 当前这张图的数据来源描述；'' 表示刚取到的实时数
+/* 单只 ETF 的分钟行解析："HHMM 价 累计量(手) 累计额(元)" → 只要时间与累计额。
+   抽成公共函数，是因为构建快照与实时接口共用它 —— 两套口径算出不同的数最难查。 */
+function efParse(list){
+  return (list || []).map(function(s){
+    const p = String(s).split(/[ \t]+/);
+    return {t:p[0], amt:parseFloat(p[3])};
+  }).filter(function(x){ return !isNaN(x.amt); });
+}
 function efClock(ts){
   const d = new Date(ts), p = function(x){ return ('0' + x).slice(-2); };
   return (d.getMonth() + 1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
@@ -2360,7 +2372,9 @@ function efTag(txt, withRetry){
   if(!t){
     t = document.createElement('div');
     t.className = 'ef-fail ef-stale';
-    box.appendChild(t);
+    // 放在卡片最前面：这条是「你看到的是快照 / 取不到了」的说明，
+    // 跟在口径文字后面容易被当脚注略过——而它恰恰是读者最需要先知道的。
+    if(box.firstChild) box.insertBefore(t, box.firstChild); else box.appendChild(t);
   }
   t.innerHTML = '<span>' + esc(txt) + '</span>' +
     (withRetry ? '<button type="button" id="efretry">重试</button>' : '');
@@ -2384,8 +2398,34 @@ function efBoot(){
   if(!c || !c.html || !c.at) return;
   if(Date.now() - c.at > 7 * 86400000) return;   // 超过 7 天的快照不如不显示（会把旧额当现价）
   _efBooted = true; _efAt = c.at;
+  _efSrc = ' ' + efClock(c.at) + ' 的本机快照';
   box.innerHTML = c.html;
-  efTag('显示 ' + efClock(c.at) + ' 的快照，正在取最新…');
+  efTag('显示' + _efSrc + '，正在取最新…');
+}
+/* 构建快照兜底：本机没快照时，先按同源 ef_seed.json 把图画出来，
+   再让 5 秒后的 efLoad 用实时数据覆盖。只铺一次。
+   这条路的可靠性跟页面本身同级（同一个 CDN、同源），不会比 HTML 更先挂。 */
+let _efSeedTried = false;
+function efSeedBoot(){
+  if(_efSeedTried || _efCache || _efBooted) return;
+  _efSeedTried = true;
+  fetch(EF_SEED_URL, {cache:'force-cache'})
+    .then(function(r){ return r.ok ? r.json() : Promise.reject(r.status); })
+    .then(function(j){
+      if(_efCache || !j || !j.rows) return;
+      const rows = ETF_FLOW.map(function(it){
+        const s = j.rows[it.c];
+        if(!s || !s.cur || s.cur.length < 2) return null;
+        return {cur:efParse(s.cur), prev:efParse(s.prev),
+                curDate:s.curDate, prevDate:s.prevDate};
+      });
+      if(rows.filter(function(x){ return x; }).length < 3) return;
+      _efCache = {rows:rows, at:new Date()};
+      _efSrc = ' 构建时（' + efClock(new Date(j.at)) + '）的快照';
+      efRender(false);            // false：这不是实时数据，不写本机快照
+      efTag('显示' + _efSrc + '，正在取最新…');
+    })
+    .catch(function(){});         // 连快照都没有：交给 efLoad 的失败提示
 }
 function efFmtAmt(yuan){
   if(yuan == null || isNaN(yuan)) return '—';
@@ -2437,6 +2477,7 @@ function efLoad(){
     if(ok.length >= 3){
       _efCache = {rows:got, at:new Date()};
       _efFail = 0; _efNext = 0;
+      _efSrc = '';                        // 实时数据，顶部不再挂「快照」说明
       efRender(true);                     // true = 成功取数，顺手更新本机快照
     }else{
       _efFail++;
@@ -2444,20 +2485,18 @@ function efLoad(){
       // 失败不再静默隐藏：留一行可见说明 + 重试入口。
       // 隐藏的代价是读者分不清「这板块不存在」和「这会儿取不到」，
       // 而他刚要求加的就是这个板块 —— 消失比报错更让人困惑。
-      // 已有旧快照时不动图，只把顶部那行说明改成「更新失败」，图仍是上次的。
-      if(!_efCache){
-        if(_efBooted && _efAt){
-          efTag('更新失败（腾讯接口无响应或当前网络受限）· 仍显示 ' + efClock(_efAt) +
-                ' 的快照，不影响下方分数与倍数', true);
-        }else{
-          box.style.display = '';
-          box.innerHTML = '<div class="ef-fail"><span>'+
-            '<b>分钟成交额暂时取不到</b>　腾讯接口无响应或当前网络受限；'+
-            '这块只做观察，不影响下方分数、倍数与本月金额。</span>'+
-            '<button type="button" id="efretry">重试</button></div>';
-          const rb = document.getElementById('efretry');
-          if(rb) rb.addEventListener('click', efRetryClick);
-        }
+      // 图已经在（本机快照或构建快照）时不动图，只把顶部那行改成「更新失败」。
+      if(_efCache){
+        efTag('更新失败（腾讯接口无响应或当前网络受限）· 仍显示' + _efSrc +
+              '，不影响下方分数与倍数', true);
+      }else{
+        box.style.display = '';
+        box.innerHTML = '<div class="ef-fail"><span>'+
+          '<b>分钟成交额暂时取不到</b>　腾讯接口无响应或当前网络受限；'+
+          '这块只做观察，不影响下方分数、倍数与本月金额。</span>'+
+          '<button type="button" id="efretry">重试</button></div>';
+        const rb = document.getElementById('efretry');
+        if(rb) rb.addEventListener('click', efRetryClick);
       }
     }
   };
@@ -2469,13 +2508,7 @@ function efLoad(){
         const node = j && j.data && j.data[it.c];
         const days = node && node.data;
         if(!days || days.length < 2) throw new Error('no days');
-        const parse = function(d){
-          return (d.data || []).map(function(s){
-            const p = s.split(/[ \t]+/);
-            return {t:p[0], amt:parseFloat(p[3])};
-          }).filter(function(x){ return !isNaN(x.amt); });
-        };
-        got[idx] = {cur:parse(days[0]), prev:parse(days[1]),
+        got[idx] = {cur:efParse(days[0].data), prev:efParse(days[1].data),
                     curDate:days[0].date, prevDate:days[1].date};
       })
       .catch(function(){ got[idx] = null; })
@@ -2594,8 +2627,9 @@ function efRender(save){
       '<b>边界</b>：<span class="warn">只标客观数字与异动位置，不推断「护盘 / 托底 / 国家队」'+
       '——那需要逐笔资金流与持仓数据，公开分钟接口拿不到，本站不搬别人的结论。</span>'+
       '异动阈值与放量口径写在上方卡片，可自行复核。<br>'+
-      '<b>频率</b>：浏览器每 60 秒直连，失败按 1→5→15 分钟退避；取不到会留一行说明 + 重试入口，'+
-      '并保留上次成功的快照，不静默消失，也不影响分数与倍数。无后端、不落库、不参与打分。'+
+      '<b>频率</b>：浏览器每 60 秒直连，失败按 1→5→15 分钟退避；打开页面时先按构建快照出图、'+
+      '再补最新——所以被代理/VPN 拦掉那条跨域请求时，图也照样在，只是顶部标明「快照」。'+
+      '无后端、不落库、不参与打分。'+
     '</div>';
   // 成功后留一份本机快照：下次打开先铺图，再后台刷新（改窗口宽度重画的调用不带 save，
   // 免得把「上次取数时间」刷成本地重绘的时间）。
@@ -2610,6 +2644,7 @@ function efRender(save){
 /* ETF 先铺上次的快照（本机有的话），再等首轮 efLoad / 心跳更新。
    放在这里是因为它要读 EF_KEY / _efAt 这些 const/let，早于定义调用会踩 TDZ。 */
 efBoot();
+efSeedBoot();          // 本机没快照时先用构建快照出图（同源，几乎必成）
 
 /* ---------- 统一心跳 ----------
    原来三个 setInterval 各跑各的：移动端回前台瞬间所有定时器一起补触发，

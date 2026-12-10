@@ -163,9 +163,43 @@ else:
         ("dca_ef_last_v1", "快照的 localStorage 键改了"),
         ("ef-stale", "快照/失败状态那行的样式标记没了"),
         ("efRender(true)", "成功取数后没有落本机快照"),
+        # 构建快照兜底：本机没快照时先按同源 ef_seed.json 出图。
+        # 这条是 2026-12-10 用户第二次说「这块没有」之后加的 ——
+        # 他那边浏览器连不上腾讯接口，只有本机快照等于没有。
+        ("function efSeedBoot", "构建快照兜底函数没了"),
+        ("EF_SEED_URL", "构建快照的地址常量被删了"),
+        ("function efParse", "分钟行解析没抽成公共函数（快照与实时会算出两套数）"),
+        ("efSeedBoot();", "构建快照兜底没被调用（开机不会先去读 ef_seed.json）"),
     ):
         if _tag not in _ef:
             bad(f"ETF 板块：{_why}（缺 {_tag}）")
+
+# ---------- 4g. 构建快照文件本身 ----------
+# 文件不在 / 只数不足 / 点数太少，都等于没有兜底：页面会退回「只剩一行说明」。
+_seed_path = os.path.join(HERE, "..", "docs", "ef_seed.json")
+if not os.path.exists(_seed_path):
+    bad("docs/ef_seed.json 不存在（ETF 构建快照没生成，首屏兜底会失效）")
+else:
+    try:
+        with open(_seed_path, encoding="utf-8") as f:
+            _sd = json.load(f)
+    except Exception as e:  # noqa: BLE001
+        bad(f"docs/ef_seed.json 读不了：{e}")
+        _sd = {}
+    _rows = (_sd or {}).get("rows") or {}
+    if len(_rows) < 7:
+        bad(f"ETF 构建快照只有 {len(_rows)}/7 只（少于 3 只前端会拒绝出图）")
+    for _c, _r in _rows.items():
+        if len(_r.get("cur") or []) < 100:
+            bad(f"ETF 构建快照 {_c} 当日点数只有 {len(_r.get('cur') or [])}（应接近 267）")
+        if not _r.get("prev"):
+            bad(f"ETF 构建快照 {_c} 缺上一交易日序列（较昨同期会算不出来）")
+    # 抓取器与前端必须是同一份代码表，否则快照里少一只、前端等那只永远等不到
+    if os.path.join(HERE, "..") not in sys.path:
+        sys.path.insert(0, os.path.join(HERE, ".."))
+    from src import efseed as _EFS
+    if tuple(_rows.keys()) and set(_rows.keys()) != set(_EFS.ETF):
+        bad("ETF 构建快照的代码表与 src/efseed.py 不一致")
 
 # ---------- 4f. 超短线擒龙整段折叠（纯前端显示开关）----------
 # 只查标记与口径：按钮在、折叠 class 在、状态键在，且折叠时藏的是动态区/方法论/免责，
