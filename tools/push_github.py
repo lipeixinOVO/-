@@ -45,7 +45,7 @@ API = "https://api.github.com"
 SKIP_DIRS = {"cache", "__pycache__", ".git", "node_modules"}
 # 截图相关目录用**前缀**匹配：shot.py / peek.py 每次换个 _shot_profile<N> 名字，
 # 写死名单会漏（2026-10-24 就因为 _shot_profile2~5 各 13MB 被当成源码上传，推了 6 分钟）。
-SKIP_DIR_PREFIX = ("_shot", "_peek")
+SKIP_DIR_PREFIX = ("_shot", "_peek", "_tmp")
 SKIP_NAMES = {".DS_Store", "_selfcheck.js", "_shot_wrap.html", "_peek.html"}   # 临时产物不进仓库
 
 
