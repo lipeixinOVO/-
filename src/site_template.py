@@ -2515,13 +2515,21 @@ function efLoad(){
       .then(settle, settle);
   });
 }
+// 分钟索引 → 时刻：267 点 = 0..120 为 9:30–11:30，121..266 为 13:00–15:00（午休压缩）
+function efClockIdx(i){
+  let m;
+  if(i <= 120) m = 9*60 + 30 + i;            // 9:30 起
+  else         m = 13*60 + (i - 121);        // 13:00 起
+  const h = Math.floor(m/60), mm = m % 60;
+  return ('0'+h).slice(-2)+':'+('0'+mm).slice(-2);
+}
 function efRender(save){
   const box = document.getElementById('etfflow');
   if(!box || !_efCache) return;
   const rows = _efCache.rows;
   const n = rows.reduce(function(m,r){ return r && r.cur.length>m ? r.cur.length:m; },0);
   if(n < 30) return;
-  const want = Math.min(n, 267);
+  const want = Math.min(n, 242);
   // 每只：当日累计末值、上一交易日同期累计、分钟成交额序列、放量点
   let curSum=0, prevSum=0, strong=0;
   const lines=[];
@@ -2556,7 +2564,15 @@ function efRender(save){
   if(mx<=0) mx=1;
   const nice = niceTicks(0, mx, 4);
   const top = nice[nice.length-1];
-  const X = function(i){ return PL + (W-PL-PR) * (want<=1?0:i/(want-1)); };
+  // ★ 2026-12-11 修：横轴必须按**固定全天**铺，不能按「已经有多少点」铺。
+  //   原写法 X=(want-1) 会把盘中 101 个点拉伸到 09:30–15:00 全宽 —— 时间全错位，
+  //   而且看起来像「一整天已经走完」。用户 12-11 说的「这肯定不是（实时）／固定时间轴」
+  //   指的就是这个。现在 11:10 的数据只画到约 43%，右侧留白，一眼看出还在盘中。
+  //   另：腾讯这 267 点实际是到 15:30（121 上午 + 146 下午），原刻度把 15:00 标在末点上，
+  //   整条轴偏了 30 分钟。此处截到 242 点（0..241 = 09:30..15:00），盘后那段不进图。
+  //   盘后 want=242 时与原布局一致，不影响已验收的成品。
+  const FULL = 242;
+  const X = function(i){ return PL + (W-PL-PR) * (i/(FULL-1)); };
   const Y = function(v){ return PT + (H-PT-PB) * (1-v/top); };
   let grid = '';
   nice.forEach(function(t){
@@ -2566,14 +2582,25 @@ function efRender(save){
     grid += '<text x="'+(PL-6)+'" y="'+(y+3).toFixed(1)+'" text-anchor="end" font-size="9" '+
             'fill="#878a93">'+(t>=1e8?(t/1e8).toFixed(0)+'亿':(t/1e4).toFixed(0)+'万')+'</text>';
   });
-  // 横轴时间刻度：分钟序列首点=09:30，索引按 267 点线性推算到对应钟点
-  const tlab = _narrow ? [['09:30',0],['11:30',120],['14:00',180],['15:00',266]]
-                       : [['09:30',0],['10:30',60],['11:30',120],['13:30',150],['14:30',210],['15:00',266]];
+  // 横轴时间刻度：索引按固定全天轴推算（0..120 = 09:30–11:30，121..241 = 13:00–15:00，午休压缩）。
+  // 原来刻度索引取「min(刻度索引, 已有点数-1)」：盘中点数不足时，后面几个刻度全被夹到右边缘
+  // 重叠成一坨，只剩最后一个 15:00 可见 —— 这也是「看着像固定时间轴」的一部分。现在按真实索引摆。
+  const tlab = _narrow ? [['09:30',0],['11:30',120],['14:00',180],['15:00',241]]
+                       : [['09:30',0],['10:30',60],['11:30',120],['13:30',150],['14:30',210],['15:00',241]];
   tlab.forEach(function(p){
-    const i = Math.min(p[1], want-1), x = X(i);
+    const x = X(p[1]);
     grid += '<text x="'+x.toFixed(1)+'" y="'+(H-9)+'" text-anchor="middle" font-size="9" '+
             'fill="#878a93">'+p[0]+'</text>';
   });
+  // 「现在」标线：只在盘中（尚未收满 267 点）时画，明确标出数据画到哪儿，
+  // 让「右侧留白 = 还没发生」一眼可读，而不是被误当成空白 bug。
+  if(want < FULL - 1){
+    const xn = X(want-1);
+    grid += '<line x1="'+xn.toFixed(1)+'" y1="'+PT+'" x2="'+xn.toFixed(1)+'" y2="'+(H-PB)+
+            '" stroke="rgba(180,69,46,.55)" stroke-width="1" stroke-dasharray="3 3"/>';
+    grid += '<text x="'+(xn-4).toFixed(1)+'" y="'+(PT+9)+'" text-anchor="end" font-size="9" '+
+            'fill="#b4452e">现在 '+efClockIdx(want-1)+'</text>';
+  }
   let paths = '';
   lines.forEach(function(L){
     let d='';
