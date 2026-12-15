@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15 11:37:22",
-  "generated_at_ts": 1797305842,
+  "generated_at": "2026-12-16 00:15:52",
+  "generated_at_ts": 1797351352,
   "generated_tz": "Asia/Shanghai",
-  "trade_date": "2026-12-14",
+  "trade_date": "2026-12-15",
   "base_amount": 1000,
   "plan": {
     "as_of": "2026-11-27",
@@ -177,7 +177,7 @@
               "score": 91.23,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva pe_history（2026-12-15 03:35 取）",
+              "source": "蛋卷基金 index_eva pe_history（2026-12-15 16:13 取）",
               "fetched_at": "",
               "note": "PE 越低分位越低，价格越便宜、分数越高"
             },
@@ -189,7 +189,7 @@
               "score": 50.52,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva detail（2026-12-15 03:35 取）",
+              "source": "蛋卷基金 index_eva detail（2026-12-15 16:13 取）",
               "fetched_at": "",
               "note": "蛋卷口径；交叉校验 PE 分位=0.0876"
             }
@@ -210,7 +210,7 @@
               "score": 92.44,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .NDX（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService .NDX（2026-12-15 16:13 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -222,7 +222,7 @@
               "score": 89.0,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .NDX（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService .NDX（2026-12-15 16:13 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -243,7 +243,7 @@
               "score": 96.64,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪财经 US_MinKService .NDX（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService .NDX（2026-12-15 16:13 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -255,7 +255,7 @@
               "score": 95.6,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .NDX（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService .NDX（2026-12-15 16:13 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -276,7 +276,7 @@
               "score": 1.06,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-15 03:35 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-15 16:13 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -288,7 +288,7 @@
               "score": 3.54,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-15 03:35 取）",
+              "source": "美国财政部 yield_curve（2026-12-15 16:13 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -306,10 +306,10 @@
         "fund_code": "000055",
         "fund_name": "广发纳斯达克100A(QDII)",
         "tracking_error": 0.83,
-        "nav_date": "2026-12-11",
-        "nav": 1.0705,
-        "acc_nav": 1.1104,
-        "chg_pct": 1.27,
+        "nav_date": "2026-12-14",
+        "nav": 1.0559,
+        "acc_nav": 1.0958,
+        "chg_pct": -1.36,
         "subscribe_status": "暂停申购",
         "redeem_status": "开放赎回",
         "fallbacks": [
@@ -317,10 +317,10 @@
             "fund_code": "040046",
             "fund_name": "华安纳斯达克100A",
             "tracking_error": 1.0,
-            "nav_date": "2026-12-11",
-            "nav": 7.2229,
-            "acc_nav": 7.2229,
-            "chg_pct": 1.34,
+            "nav_date": "2026-12-14",
+            "nav": 7.1216,
+            "acc_nav": 7.1216,
+            "chg_pct": -1.4,
             "subscribe_status": "暂停申购",
             "redeem_status": "开放赎回"
           },
@@ -328,10 +328,10 @@
             "fund_code": "000834",
             "fund_name": "大成纳斯达克100ETF联接A",
             "tracking_error": 1.03,
-            "nav_date": "2026-12-11",
-            "nav": 5.4977,
-            "acc_nav": 5.4977,
-            "chg_pct": 1.29,
+            "nav_date": "2026-12-14",
+            "nav": 5.4219,
+            "acc_nav": 5.4219,
+            "chg_pct": -1.38,
             "subscribe_status": "限制大额申购",
             "redeem_status": "开放赎回"
           },
@@ -339,10 +339,10 @@
             "fund_code": "016452",
             "fund_name": "南方纳斯达克100A",
             "tracking_error": 1.42,
-            "nav_date": "2026-12-11",
-            "nav": 2.0336,
-            "acc_nav": 2.0336,
-            "chg_pct": 1.27,
+            "nav_date": "2026-12-14",
+            "nav": 2.0062,
+            "acc_nav": 2.0062,
+            "chg_pct": -1.35,
             "subscribe_status": "限制大额申购",
             "redeem_status": "开放赎回"
           }
@@ -483,7 +483,7 @@
               "score": 82.15,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "新浪 .RSP ÷ .INX（2026-12-15 03:35 取）",
+              "source": "新浪 .RSP ÷ .INX（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "比值越低=资金越往大权重股挤、等权重相对越便宜，分数越高"
             },
@@ -495,7 +495,7 @@
               "score": 47.22,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService RSP（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "偏离对数趋势越多=越贵；CAPE 近似思路，趋势窗口 10 年"
             }
@@ -516,7 +516,7 @@
               "score": 80.19,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService RSP（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -528,7 +528,7 @@
               "score": 71.11,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService RSP（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -549,7 +549,7 @@
               "score": 80.79,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪财经 US_MinKService RSP（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -561,7 +561,7 @@
               "score": 76.07,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService RSP（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService RSP（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -582,7 +582,7 @@
               "score": 1.06,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-15 03:35 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -594,7 +594,7 @@
               "score": 3.54,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-15 03:35 取）",
+              "source": "美国财政部 yield_curve（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -612,10 +612,10 @@
         "fund_code": "096001",
         "fund_name": "大成标普500等权重指数(QDII)A人民币",
         "tracking_error": null,
-        "nav_date": "2026-12-11",
-        "nav": 2.7436,
-        "acc_nav": 3.4457,
-        "chg_pct": -0.1,
+        "nav_date": "2026-12-14",
+        "nav": 2.7216,
+        "acc_nav": 3.4237,
+        "chg_pct": -0.8,
         "subscribe_status": "限制大额申购",
         "redeem_status": "开放赎回",
         "fallbacks": [
@@ -623,10 +623,10 @@
             "fund_code": "008401",
             "fund_name": "大成标普500等权重指数(QDII)C人民币",
             "tracking_error": null,
-            "nav_date": "2026-12-11",
-            "nav": 2.7257,
-            "acc_nav": 2.9593,
-            "chg_pct": -0.1,
+            "nav_date": "2026-12-14",
+            "nav": 2.7037,
+            "acc_nav": 2.9373,
+            "chg_pct": -0.81,
             "subscribe_status": "限制大额申购",
             "redeem_status": "开放赎回"
           }
@@ -644,13 +644,13 @@
       "advisory_only": false,
       "plan_weight": 0.2,
       "in_plan": true,
-      "price": 109.31,
-      "price_date": "2026-12-14",
+      "price": 107.65,
+      "price_date": "2026-12-15",
       "month": {
         "base_date": "2026-11-16",
         "base": 114.23,
-        "end_date": "2026-12-14",
-        "end": 109.31,
+        "end_date": "2026-12-15",
+        "end": 107.65,
         "n": 9,
         "pts": [
           [
@@ -686,51 +686,51 @@
             -1.35
           ],
           [
-            "2026-12-14",
-            -4.31
+            "2026-12-15",
+            -5.76
           ]
         ],
-        "chg_month": -4.31,
+        "chg_month": -5.76,
         "chg_week": 0.0,
-        "week_from": "2026-12-14",
+        "week_from": "2026-12-15",
         "week_n": 0,
         "hi": 0.0,
-        "lo": -5.34
+        "lo": -5.76
       },
-      "score": 41.02,
+      "score": 45.18,
       "multiplier": 1.0,
       "label": "中性，基准",
-      "band_pos": 6.4,
+      "band_pos": 32.4,
       "completeness": 1.0,
       "suggest_amount": 200.0,
       "dimensions": [
         {
           "key": "valuation",
           "weight": 35,
-          "score": 53.47,
+          "score": 57.19,
           "anchor": "标普全球1200医疗保健指数官方 PE 历史不可得（需订阅）；用相对 MSCI World 比价 + 对数趋势偏离代理。usIXJ ETF PE-TTM 约 27.6（Yahoo，2026-11 快照）",
           "metrics": [
             {
               "name": "医疗 / MSCI World 比价分位",
-              "raw": 0.0075,
+              "raw": 0.0076,
               "unit": "",
-              "pct": 34.31,
-              "score": 65.69,
+              "pct": 36.21,
+              "score": 63.79,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "usIXJ ÷ MSCI 990100（标普全球1200医疗 ÷ 全球大盘）（2026-12-15 03:35 取）",
+              "source": "usIXJ ÷ MSCI 990100（标普全球1200医疗 ÷ 全球大盘）（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "比价越高=医疗相对全球大盘越贵，分数越低；usIXJ 仅约 5 年历史，故为近 5 年分位"
             },
             {
               "name": "距对数趋势偏离",
-              "raw": 0.0453,
+              "raw": 0.0301,
               "unit": "%",
-              "pct": 64.86,
-              "score": 35.14,
+              "pct": 52.7,
+              "score": 47.3,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-15 03:35 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "偏离对数趋势越多=越贵；CAPE 近似思路。usIXJ 仅约 5 年历史，趋势窗口取 2 年（其余标的为 10 年）"
             }
@@ -740,30 +740,30 @@
         {
           "key": "trend",
           "weight": 25,
-          "score": 28.84,
+          "score": 36.66,
           "anchor": null,
           "metrics": [
             {
               "name": "距 200 日均线偏离",
-              "raw": 0.0909,
+              "raw": 0.0744,
               "unit": "%",
-              "pct": 90.3,
-              "score": 9.7,
+              "pct": 82.93,
+              "score": 17.07,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-15 03:35 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
             {
               "name": "距 52 周高点回撤",
-              "raw": -0.0538,
+              "raw": -0.0682,
               "unit": "%",
-              "pct": 52.03,
-              "score": 47.97,
+              "pct": 43.74,
+              "score": 56.26,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-15 03:35 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -773,30 +773,30 @@
         {
           "key": "sentiment",
           "weight": 20,
-          "score": 73.66,
+          "score": 78.17,
           "anchor": null,
           "metrics": [
             {
               "name": "20 日年化波动率",
-              "raw": 0.251,
+              "raw": 0.2776,
               "unit": "%",
-              "pct": 97.93,
-              "score": 97.93,
+              "pct": 98.6,
+              "score": 98.6,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-15 03:35 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
             {
               "name": "60 日动量",
-              "raw": 0.0342,
+              "raw": 0.0184,
               "unit": "%",
-              "pct": 62.74,
-              "score": 37.26,
+              "pct": 52.48,
+              "score": 47.52,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-15 03:35 取）",
+              "source": "腾讯自选股 usIXJ（iShares 全球医疗保健 ETF，跟踪标普全球1200医疗保健）（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -817,7 +817,7 @@
               "score": 1.06,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-15 03:35 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -829,7 +829,7 @@
               "score": 3.54,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-15 03:35 取）",
+              "source": "美国财政部 yield_curve（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -840,17 +840,17 @@
       "trend_flag": {
         "flag": "healthy",
         "ma200_slope_60d": 0.0278,
-        "dev": 0.0909
+        "dev": 0.0744
       },
       "execution": {
         "why": "该指数国内唯一主流跟踪产品；C类 016280（短持选C）。注意 000370/016281 是美元现汇份额，净值口径不同，勿混用",
         "fund_code": "000369",
         "fund_name": "广发全球医疗保健指数人民币(QDII)A",
         "tracking_error": null,
-        "nav_date": "2026-12-11",
-        "nav": 2.715,
-        "acc_nav": 2.825,
-        "chg_pct": -0.11,
+        "nav_date": "2026-12-14",
+        "nav": 2.699,
+        "acc_nav": 2.809,
+        "chg_pct": -0.59,
         "subscribe_status": "限制大额申购",
         "redeem_status": "开放赎回",
         "fallbacks": []
@@ -858,7 +858,7 @@
       "fund_meta": {},
       "gates": [],
       "note": "评分口径：标普全球1200医疗保健指数（S&P Global 1200 Health Care Sector Capped Index），用 usIXJ（iShares 全球医疗保健 ETF）作行情代理——两者跟踪同一指数。历史约 5 年（腾讯自选股种子 + 每日增量），比价基准仍用 MSCI World。本期计划 20%。",
-      "conclusion": "综合 41.0 分 → 1.0 倍（中性，基准）：估值中性，价格明显高于均值。"
+      "conclusion": "综合 45.2 分 → 1.0 倍（中性，基准）：估值中性，价格明显高于均值。"
     },
     {
       "id": "SPX",
@@ -985,7 +985,7 @@
               "score": 81.17,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva pe_history（2026-12-15 03:35 取）",
+              "source": "蛋卷基金 index_eva pe_history（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "PE 越低分位越低，价格越便宜、分数越高"
             },
@@ -997,7 +997,7 @@
               "score": 20.84,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva detail（2026-12-15 03:35 取）",
+              "source": "蛋卷基金 index_eva detail（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "蛋卷口径；交叉校验 PE 分位=0.1828"
             }
@@ -1018,7 +1018,7 @@
               "score": 92.52,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .INX（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService .INX（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -1030,7 +1030,7 @@
               "score": 86.55,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .INX（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService .INX（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -1051,7 +1051,7 @@
               "score": 92.88,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪财经 US_MinKService .INX（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService .INX（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -1063,7 +1063,7 @@
               "score": 94.4,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .INX（2026-12-15 03:35 取）",
+              "source": "新浪财经 US_MinKService .INX（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -1084,7 +1084,7 @@
               "score": 1.06,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-15 03:35 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -1096,7 +1096,7 @@
               "score": 3.54,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-15 03:35 取）",
+              "source": "美国财政部 yield_curve（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -1114,10 +1114,10 @@
         "fund_code": "050025",
         "fund_name": "博时标普500ETF联接A",
         "tracking_error": null,
-        "nav_date": "2026-12-11",
-        "nav": 5.1269,
-        "acc_nav": 5.1859,
-        "chg_pct": 0.32,
+        "nav_date": "2026-12-14",
+        "nav": 5.0681,
+        "acc_nav": 5.1271,
+        "chg_pct": -1.15,
         "subscribe_status": "暂停申购",
         "redeem_status": "开放赎回",
         "fallbacks": [
@@ -1125,10 +1125,10 @@
             "fund_code": "161125",
             "fund_name": "易方达标普500指数人民币A",
             "tracking_error": null,
-            "nav_date": "2026-12-11",
-            "nav": 2.886,
-            "acc_nav": 2.886,
-            "chg_pct": 0.31,
+            "nav_date": "2026-12-14",
+            "nav": 2.8532,
+            "acc_nav": 2.8532,
+            "chg_pct": -1.14,
             "subscribe_status": "暂停申购",
             "redeem_status": "开放赎回"
           },
@@ -1136,10 +1136,10 @@
             "fund_code": "006075",
             "fund_name": "博时标普500ETF联接C",
             "tracking_error": null,
-            "nav_date": "2026-12-11",
-            "nav": 4.9593,
-            "acc_nav": 4.9593,
-            "chg_pct": 0.32,
+            "nav_date": "2026-12-14",
+            "nav": 4.9023,
+            "acc_nav": 4.9023,
+            "chg_pct": -1.15,
             "subscribe_status": "暂停申购",
             "redeem_status": "开放赎回"
           }
@@ -1162,13 +1162,13 @@
       "advisory_only": false,
       "plan_weight": 0.0,
       "in_plan": false,
-      "price": 3716.2,
+      "price": 3719.5,
       "price_date": "2026-12-15",
       "month": {
         "base_date": "2026-11-16",
         "base": 3858.9,
         "end_date": "2026-12-15",
-        "end": 3716.2,
+        "end": 3719.5,
         "n": 22,
         "pts": [
           [
@@ -1257,38 +1257,38 @@
           ],
           [
             "2026-12-15",
-            -3.7
+            -3.61
           ]
         ],
-        "chg_month": -3.7,
-        "chg_week": -1.77,
+        "chg_month": -3.61,
+        "chg_week": -1.68,
         "week_from": "2026-12-08",
         "week_n": 5,
         "hi": 0.0,
         "lo": -8.3
       },
-      "score": 57.71,
+      "score": 57.69,
       "multiplier": 1.2,
       "label": "温和加码",
-      "band_pos": 14.3,
+      "band_pos": 14.1,
       "completeness": 1.0,
       "suggest_amount": null,
       "dimensions": [
         {
           "key": "valuation",
           "weight": 15,
-          "score": 18.03,
+          "score": 17.98,
           "anchor": "黄金无 PE，用 10 年价格分位 + 金/股比价",
           "metrics": [
             {
               "name": "金价 10 年名义分位",
-              "raw": 3716.2,
+              "raw": 3719.5,
               "unit": "",
-              "pct": 87.64,
-              "score": 12.36,
+              "pct": 87.72,
+              "score": 12.28,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "新浪外盘期货 GC 日线（2026-12-15 03:36 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "未做通胀调整，属近似口径"
             },
@@ -1300,7 +1300,7 @@
               "score": 26.53,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "东财 GC00Y ÷ 新浪 .INX（2026-12-15 03:36 取）",
+              "source": "东财 GC00Y ÷ 新浪 .INX（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "金/股比价越高说明黄金相对股票越贵"
             }
@@ -1315,25 +1315,25 @@
           "metrics": [
             {
               "name": "距 200 日均线偏离",
-              "raw": -0.1379,
+              "raw": -0.1371,
               "unit": "%",
               "pct": 0.63,
               "score": 99.37,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪外盘期货 GC 日线（2026-12-15 03:36 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
             {
               "name": "距 52 周高点回撤",
-              "raw": -0.3177,
+              "raw": -0.3171,
               "unit": "%",
               "pct": 0.48,
               "score": 99.52,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪外盘期货 GC 日线（2026-12-15 03:36 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -1343,30 +1343,30 @@
         {
           "key": "sentiment",
           "weight": 25,
-          "score": 98.52,
+          "score": 98.5,
           "anchor": null,
           "metrics": [
             {
               "name": "20 日年化波动率",
-              "raw": 0.3332,
+              "raw": 0.3336,
               "unit": "%",
               "pct": 98.04,
               "score": 98.04,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪外盘期货 GC 日线（2026-12-15 03:36 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
             {
               "name": "60 日动量",
-              "raw": -0.1546,
+              "raw": -0.1539,
               "unit": "%",
-              "pct": 0.76,
-              "score": 99.24,
+              "pct": 0.8,
+              "score": 99.2,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪外盘期货 GC 日线（2026-12-15 03:36 取）",
+              "source": "新浪外盘期货 GC 日线（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -1387,7 +1387,7 @@
               "score": 1.06,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-15 03:36 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -1399,7 +1399,7 @@
               "score": 3.54,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-15 03:36 取）",
+              "source": "美国财政部 yield_curve（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -1410,17 +1410,17 @@
       "trend_flag": {
         "flag": "weakening",
         "ma200_slope_60d": -0.056,
-        "dev": -0.1379
+        "dev": -0.1371
       },
       "execution": {
         "why": "场外定投首选，跟踪上海金 AU9999，申购费 0.06%（天天基金 2026-10-22 查）；备选 002610 博时黄金ETF联接A。注意：本站评分口径是 COMEX 主力连续，落地标的是上海金，两者存在汇率与内外盘基差，长期方向一致但短期会有偏离",
         "fund_code": "000216",
         "fund_name": "华安黄金ETF联接A",
         "tracking_error": null,
-        "nav_date": "2026-12-14",
-        "nav": 2.7543,
-        "acc_nav": 2.7543,
-        "chg_pct": 0.93,
+        "nav_date": "2026-12-15",
+        "nav": 2.7563,
+        "acc_nav": 2.7563,
+        "chg_pct": 0.07,
         "subscribe_status": "开放申购",
         "redeem_status": "开放赎回",
         "fallbacks": [
@@ -1428,10 +1428,10 @@
             "fund_code": "002610",
             "fund_name": "博时黄金ETF联接A",
             "tracking_error": null,
-            "nav_date": "2026-12-14",
-            "nav": 2.5935,
-            "acc_nav": 2.5935,
-            "chg_pct": 0.93,
+            "nav_date": "2026-12-15",
+            "nav": 2.5952,
+            "acc_nav": 2.5952,
+            "chg_pct": 0.07,
             "subscribe_status": "开放申购",
             "redeem_status": "开放赎回"
           },
@@ -1439,10 +1439,10 @@
             "fund_code": "000307",
             "fund_name": "易方达黄金ETF联接A",
             "tracking_error": null,
-            "nav_date": "2026-12-14",
-            "nav": 2.611,
-            "acc_nav": 2.611,
-            "chg_pct": 0.92,
+            "nav_date": "2026-12-15",
+            "nav": 2.6129,
+            "acc_nav": 2.6129,
+            "chg_pct": 0.07,
             "subscribe_status": "开放申购",
             "redeem_status": "开放赎回"
           }
@@ -1465,14 +1465,14 @@
       "advisory_only": false,
       "plan_weight": 0.0,
       "in_plan": false,
-      "price": 5591.2,
-      "price_date": "2026-12-14",
+      "price": 5606.22,
+      "price_date": "2026-12-15",
       "month": {
         "base_date": "2026-11-16",
         "base": 5589.29,
-        "end_date": "2026-12-14",
-        "end": 5591.2,
-        "n": 21,
+        "end_date": "2026-12-15",
+        "end": 5606.22,
+        "n": 22,
         "pts": [
           [
             "2026-11-16",
@@ -1557,49 +1557,53 @@
           [
             "2026-12-14",
             0.03
+          ],
+          [
+            "2026-12-15",
+            0.3
           ]
         ],
-        "chg_month": 0.03,
-        "chg_week": 1.66,
-        "week_from": "2026-12-07",
+        "chg_month": 0.3,
+        "chg_week": 1.35,
+        "week_from": "2026-12-08",
         "week_n": 5,
-        "hi": 0.03,
+        "hi": 0.3,
         "lo": -2.96
       },
-      "score": 35.76,
+      "score": 33.05,
       "multiplier": 0.8,
       "label": "偏贵，略减",
-      "band_pos": 64.7,
+      "band_pos": 42.1,
       "completeness": 1.0,
       "suggest_amount": null,
       "dimensions": [
         {
           "key": "valuation",
           "weight": 40,
-          "score": 26.75,
+          "score": 27.4,
           "anchor": "中证红利(000922) 指数估值，蛋卷口径",
           "metrics": [
             {
               "name": "股息率分位（PE 分位反向代理）",
-              "raw": 8.9594,
+              "raw": 8.9225,
               "unit": "",
-              "pct": 84.27,
-              "score": 15.73,
+              "pct": 83.72,
+              "score": 16.28,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva pe_history（2026-12-15 03:36 取）",
+              "source": "蛋卷基金 index_eva pe_history（2026-12-15 16:14 取）",
               "fetched_at": "",
-              "note": "真实股息率=0.0472，历史股息率序列不可得，用 PE 分位反向代理"
+              "note": "真实股息率=0.0474，历史股息率序列不可得，用 PE 分位反向代理"
             },
             {
               "name": "PB 分位",
-              "raw": 0.8755,
+              "raw": 0.8719,
               "unit": "",
-              "pct": 56.72,
-              "score": 43.28,
+              "pct": 55.92,
+              "score": 44.08,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva detail（2026-12-15 03:36 取）",
+              "source": "蛋卷基金 index_eva detail（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "蛋卷口径"
             }
@@ -1609,30 +1613,30 @@
         {
           "key": "trend",
           "weight": 20,
-          "score": 52.52,
+          "score": 51.12,
           "anchor": null,
           "metrics": [
             {
               "name": "距 200 日均线偏离",
-              "raw": 0.0019,
+              "raw": 0.0047,
               "unit": "%",
-              "pct": 38.58,
-              "score": 61.42,
+              "pct": 40.06,
+              "score": 59.94,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "中证指数官网 indexCode=000922（2026-12-15 03:36 取）",
+              "source": "中证指数官网 indexCode=000922（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
             {
               "name": "距 52 周高点回撤",
-              "raw": -0.0645,
+              "raw": -0.062,
               "unit": "%",
-              "pct": 56.38,
-              "score": 43.62,
+              "pct": 57.7,
+              "score": 42.3,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "中证指数官网 indexCode=000922（2026-12-15 03:36 取）",
+              "source": "中证指数官网 indexCode=000922（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -1642,30 +1646,30 @@
         {
           "key": "sentiment",
           "weight": 15,
-          "score": 44.11,
+          "score": 28.37,
           "anchor": null,
           "metrics": [
             {
               "name": "20 日年化波动率",
-              "raw": 0.1021,
+              "raw": 0.1015,
               "unit": "%",
-              "pct": 21.41,
-              "score": 21.41,
+              "pct": 20.81,
+              "score": 20.81,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "中证指数官网 indexCode=000922（2026-12-15 03:36 取）",
+              "source": "中证指数官网 indexCode=000922（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
             {
               "name": "成交额 / 60 日均额",
-              "raw": 1.1794,
+              "raw": 0.8911,
               "unit": "倍",
-              "pct": 78.15,
-              "score": 78.15,
+              "pct": 39.7,
+              "score": 39.7,
               "weight": 40,
               "higher_is_cheaper": true,
-              "source": "中证指数官网 indexCode=000922（2026-12-15 03:36 取）",
+              "source": "中证指数官网 indexCode=000922（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "放量（恐慌或狂热）给分，需结合趋势看"
             }
@@ -1675,30 +1679,30 @@
         {
           "key": "macro",
           "weight": 25,
-          "score": 31.75,
+          "score": 30.44,
           "anchor": "A股10Y国债未接入，股债性价比暂用相对沪深300 强弱替代",
           "metrics": [
             {
               "name": "中证红利 / 沪深300 相对强弱",
-              "raw": 1.3984,
+              "raw": 1.4046,
               "unit": "",
-              "pct": 87.47,
-              "score": 12.53,
+              "pct": 88.8,
+              "score": 11.2,
               "weight": 60,
               "higher_is_cheaper": false,
-              "source": "东财 000922 ÷ 000300（2026-12-15 03:36 取）",
+              "source": "东财 000922 ÷ 000300（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "红利相对大盘越强，性价比越低"
             },
             {
               "name": "沪深300 PE 分位（A股整体估值环境）",
-              "raw": 13.2103,
+              "raw": 13.1785,
               "unit": "",
-              "pct": 60.58,
-              "score": 60.58,
+              "pct": 59.3,
+              "score": 59.3,
               "weight": 40,
               "higher_is_cheaper": true,
-              "source": "蛋卷基金 index_eva pe_history SH000300（2026-12-15 03:36 取）",
+              "source": "蛋卷基金 index_eva pe_history SH000300（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "大盘越贵，资金越倾向高股息防御，红利相对吸引力上升 → 方向为正"
             }
@@ -1709,29 +1713,29 @@
       "trend_flag": {
         "flag": "weakening",
         "ma200_slope_60d": -0.0025,
-        "dev": 0.0019
+        "dev": 0.0047
       },
       "execution": {
         "why": "跟踪中证红利(000922)；C类 009052。注意「中证红利价值」024564 与「中证红利低波动」020602 是不同指数，勿混",
         "fund_code": "009051",
         "fund_name": "易方达中证红利ETF联接发起式A",
         "tracking_error": null,
-        "nav_date": "2026-12-14",
-        "nav": 1.2483,
-        "acc_nav": 1.5553,
-        "chg_pct": 1.3,
+        "nav_date": "2026-12-15",
+        "nav": 1.2515,
+        "acc_nav": 1.5585,
+        "chg_pct": 0.26,
         "subscribe_status": "开放申购",
         "redeem_status": "开放赎回",
         "fallbacks": []
       },
       "fund_meta": {
-        "yeild": 0.0472,
-        "pe": 8.9594,
-        "pb": 0.8755
+        "yeild": 0.0474,
+        "pe": 8.9225,
+        "pb": 0.8719
       },
       "gates": [],
       "note": "本期不在计划内（只观察）。评分口径：中证红利指数 000922 本身",
-      "conclusion": "综合 35.8 分 → 0.8 倍（偏贵，略减）：估值偏贵，价格居中。"
+      "conclusion": "综合 33.0 分 → 0.8 倍（偏贵，略减）：估值偏贵，价格居中。"
     },
     {
       "id": "IXIC",
@@ -1858,7 +1862,7 @@
               "score": 91.23,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva pe_history（2026-12-15 03:36 取）",
+              "source": "蛋卷基金 index_eva pe_history（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "PE 越低分位越低，价格越便宜、分数越高"
             },
@@ -1870,7 +1874,7 @@
               "score": 50.52,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "蛋卷基金 index_eva detail（2026-12-15 03:36 取）",
+              "source": "蛋卷基金 index_eva detail（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "蛋卷口径；交叉校验 PE 分位=0.0876"
             }
@@ -1891,7 +1895,7 @@
               "score": 91.12,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .IXIC（2026-12-15 03:36 取）",
+              "source": "新浪财经 US_MinKService .IXIC（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "偏离越大越贵，分位越高分数越低"
             },
@@ -1903,7 +1907,7 @@
               "score": 87.35,
               "weight": 50,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .IXIC（2026-12-15 03:36 取）",
+              "source": "新浪财经 US_MinKService .IXIC（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "回撤越深（历史分位越低）分数越高"
             }
@@ -1924,7 +1928,7 @@
               "score": 96.0,
               "weight": 60,
               "higher_is_cheaper": true,
-              "source": "新浪财经 US_MinKService .IXIC（2026-12-15 03:36 取）",
+              "source": "新浪财经 US_MinKService .IXIC（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "波动放大=恐慌，分数升高"
             },
@@ -1936,7 +1940,7 @@
               "score": 94.68,
               "weight": 40,
               "higher_is_cheaper": false,
-              "source": "新浪财经 US_MinKService .IXIC（2026-12-15 03:36 取）",
+              "source": "新浪财经 US_MinKService .IXIC（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "无成交额数据，改用动量：涨得越多越热，分数越低"
             }
@@ -1957,7 +1961,7 @@
               "score": 1.06,
               "weight": 70,
               "higher_is_cheaper": false,
-              "source": "美国财政部 real_yield_curve（2026-12-15 03:36 取）",
+              "source": "美国财政部 real_yield_curve（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "全历史(2003起)分位；实际利率越高，折现压力越大，分数越低"
             },
@@ -1969,7 +1973,7 @@
               "score": 3.54,
               "weight": 30,
               "higher_is_cheaper": false,
-              "source": "美国财政部 yield_curve（2026-12-15 03:36 取）",
+              "source": "美国财政部 yield_curve（2026-12-15 16:14 取）",
               "fetched_at": "",
               "note": "全历史分位；名义利率抬升压制估值，与实际利率之差反映通胀预期"
             }
@@ -1998,12 +2002,15 @@
   "macro": {
     "ust_10y_real": 2.78,
     "ust_10y_nominal": 4.86,
-    "dxy": 105.93,
-    "usdcnh": 6.7031,
-    "gold_spot": 3694.62
+    "dxy": null,
+    "usdcnh": null,
+    "gold_spot": 3696.31
   },
   "errors": [],
-  "data_notes": [],
+  "data_notes": [
+    "dxy 本期取不到（仅展示项，不影响分数）",
+    "usdcny 本期取不到（仅展示项，不影响分数）"
+  ],
   "labs": {
     "errors": [
       "中证红利日线(东财): em_kline 无数据: 1.000922（RemoteDisconnected: Remote end closed connection without response）"
@@ -2012,15 +2019,15 @@
       "中证红利用中证官网兜底（T+1 延迟，当日数据可能缺失）"
     ],
     "div_anchor": {
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "month": "2026-12",
-      "close": 5591.2,
-      "ma40": 5430.47,
-      "ma90": 5072.0,
-      "dev40": 2.96,
-      "dev90": 10.24,
+      "close": 5606.22,
+      "ma40": 5430.85,
+      "ma90": 5072.16,
+      "dev40": 3.23,
+      "dev90": 10.53,
       "dev90_pct": 27.1,
-      "dev40_pct": 44.1,
+      "dev40_pct": 44.5,
       "months": 266,
       "series": [
         [
@@ -3615,20 +3622,20 @@
         ],
         [
           "2026-12",
-          5591.2,
-          5430.47,
-          5072.0
+          5606.22,
+          5430.85,
+          5072.16
         ]
       ]
     },
     "cyb_ratio": {
-      "as_of": "2026-12-14",
-      "from": "2014-08-11",
-      "cyb": 2322.64,
-      "div": 5591.2,
-      "ratio": 0.4154,
+      "as_of": "2026-12-15",
+      "from": "2014-08-12",
+      "cyb": 2329.16,
+      "div": 5606.22,
+      "ratio": 0.4155,
       "ref": 0.3,
-      "pct": 37.0,
+      "pct": 37.1,
       "min": 0.3045,
       "min_d": "2024-08-27",
       "max": 0.8647,
@@ -3636,2484 +3643,2484 @@
       "n": 3000,
       "series": [
         [
-          "2014-08-11",
-          0.5601
+          "2014-08-12",
+          0.559
         ],
         [
-          "2014-08-15",
-          0.5566
+          "2014-08-18",
+          0.5668
         ],
         [
-          "2014-08-22",
-          0.5859
+          "2014-08-25",
+          0.5827
         ],
         [
-          "2014-08-29",
-          0.5784
+          "2014-09-01",
+          0.5836
         ],
         [
-          "2014-09-05",
+          "2014-09-09",
           0.5781
         ],
         [
-          "2014-09-15",
-          0.5873
-        ],
-        [
-          "2014-09-22",
-          0.583
-        ],
-        [
-          "2014-09-26",
-          0.58
-        ],
-        [
-          "2014-10-10",
-          0.5876
-        ],
-        [
-          "2014-10-17",
-          0.5816
-        ],
-        [
-          "2014-10-24",
-          0.58
-        ],
-        [
-          "2014-10-31",
-          0.5622
-        ],
-        [
-          "2014-11-07",
-          0.5623
-        ],
-        [
-          "2014-11-13",
-          0.5241
-        ],
-        [
-          "2014-11-20",
-          0.5481
-        ],
-        [
-          "2014-11-27",
-          0.541
-        ],
-        [
-          "2014-12-04",
-          0.5175
-        ],
-        [
-          "2014-12-11",
-          0.4922
-        ],
-        [
-          "2014-12-18",
-          0.488
-        ],
-        [
-          "2014-12-24",
-          0.464
-        ],
-        [
-          "2014-12-31",
-          0.4267
-        ],
-        [
-          "2015-01-09",
-          0.4439
-        ],
-        [
-          "2015-01-16",
-          0.4606
-        ],
-        [
-          "2015-01-23",
-          0.4847
-        ],
-        [
-          "2015-01-30",
-          0.4867
-        ],
-        [
-          "2015-02-05",
-          0.5284
-        ],
-        [
-          "2015-02-12",
-          0.5315
-        ],
-        [
-          "2015-02-26",
-          0.5344
-        ],
-        [
-          "2015-03-05",
-          0.5724
-        ],
-        [
-          "2015-03-12",
-          0.5543
-        ],
-        [
-          "2015-03-19",
-          0.5561
-        ],
-        [
-          "2015-03-26",
-          0.5648
-        ],
-        [
-          "2015-04-01",
-          0.5659
-        ],
-        [
-          "2015-04-09",
-          0.5482
-        ],
-        [
-          "2015-04-16",
-          0.5182
-        ],
-        [
-          "2015-04-23",
-          0.5423
-        ],
-        [
-          "2015-04-30",
-          0.5767
-        ],
-        [
-          "2015-05-08",
-          0.631
-        ],
-        [
-          "2015-05-14",
-          0.6335
-        ],
-        [
-          "2015-05-21",
-          0.6706
-        ],
-        [
-          "2015-05-28",
-          0.641
-        ],
-        [
-          "2015-06-04",
-          0.6676
-        ],
-        [
-          "2015-06-11",
-          0.6318
-        ],
-        [
-          "2015-06-18",
-          0.5956
-        ],
-        [
-          "2015-06-25",
-          0.5849
-        ],
-        [
-          "2015-07-02",
-          0.5785
-        ],
-        [
-          "2015-07-09",
-          0.5754
-        ],
-        [
-          "2015-07-16",
-          0.5915
-        ],
-        [
-          "2015-07-23",
-          0.616
-        ],
-        [
-          "2015-07-30",
-          0.5893
-        ],
-        [
-          "2015-08-05",
-          0.5578
-        ],
-        [
-          "2015-08-12",
-          0.5567
-        ],
-        [
-          "2015-08-19",
-          0.5586
-        ],
-        [
-          "2015-08-26",
-          0.5436
-        ],
-        [
-          "2015-09-02",
-          0.5034
-        ],
-        [
-          "2015-09-11",
-          0.5469
-        ],
-        [
-          "2015-09-17",
-          0.5436
-        ],
-        [
-          "2015-09-24",
-          0.575
-        ],
-        [
-          "2015-10-08",
-          0.5906
-        ],
-        [
-          "2015-10-15",
-          0.6104
-        ],
-        [
-          "2015-10-22",
-          0.6193
-        ],
-        [
-          "2015-10-29",
-          0.6159
-        ],
-        [
-          "2015-11-05",
-          0.6158
-        ],
-        [
-          "2015-11-11",
-          0.6475
-        ],
-        [
-          "2015-11-18",
-          0.6247
-        ],
-        [
-          "2015-11-25",
-          0.6537
-        ],
-        [
-          "2015-12-02",
-          0.606
-        ],
-        [
-          "2015-12-09",
-          0.6272
-        ],
-        [
-          "2015-12-16",
-          0.6445
-        ],
-        [
-          "2015-12-22",
-          0.6283
-        ],
-        [
-          "2015-12-29",
-          0.6235
-        ],
-        [
-          "2016-01-06",
-          0.5904
-        ],
-        [
-          "2016-01-13",
-          0.5588
-        ],
-        [
-          "2016-01-20",
-          0.5947
-        ],
-        [
-          "2016-01-27",
-          0.5841
-        ],
-        [
-          "2016-02-02",
-          0.5996
-        ],
-        [
-          "2016-02-16",
-          0.6191
-        ],
-        [
-          "2016-02-23",
-          0.6078
-        ],
-        [
-          "2016-03-01",
-          0.5589
-        ],
-        [
-          "2016-03-08",
-          0.5464
-        ],
-        [
-          "2016-03-15",
-          0.5506
-        ],
-        [
-          "2016-03-21",
-          0.5864
-        ],
-        [
-          "2016-03-28",
-          0.5878
-        ],
-        [
-          "2016-04-05",
-          0.5909
-        ],
-        [
-          "2016-04-12",
-          0.5932
-        ],
-        [
-          "2016-04-19",
-          0.5917
-        ],
-        [
-          "2016-04-26",
-          0.5705
-        ],
-        [
-          "2016-05-03",
-          0.5808
-        ],
-        [
-          "2016-05-10",
-          0.5667
-        ],
-        [
-          "2016-05-17",
-          0.5704
-        ],
-        [
-          "2016-05-24",
-          0.5768
-        ],
-        [
-          "2016-05-31",
-          0.5806
-        ],
-        [
-          "2016-06-07",
-          0.5879
-        ],
-        [
-          "2016-06-16",
-          0.5762
-        ],
-        [
-          "2016-06-22",
-          0.58
-        ],
-        [
-          "2016-06-29",
-          0.5967
-        ],
-        [
-          "2016-07-06",
-          0.593
-        ],
-        [
-          "2016-07-13",
-          0.595
-        ],
-        [
-          "2016-07-20",
-          0.5962
-        ],
-        [
-          "2016-07-27",
-          0.5679
-        ],
-        [
-          "2016-08-02",
-          0.5531
-        ],
-        [
-          "2016-08-09",
-          0.5516
-        ],
-        [
-          "2016-08-16",
-          0.5466
-        ],
-        [
-          "2016-08-23",
-          0.5434
-        ],
-        [
-          "2016-08-30",
-          0.5532
-        ],
-        [
-          "2016-09-06",
-          0.5544
-        ],
-        [
-          "2016-09-12",
-          0.5485
-        ],
-        [
-          "2016-09-21",
-          0.5506
-        ],
-        [
-          "2016-09-28",
-          0.5484
-        ],
-        [
-          "2016-10-12",
-          0.5554
-        ],
-        [
-          "2016-10-19",
-          0.5451
-        ],
-        [
-          "2016-10-26",
-          0.5383
-        ],
-        [
-          "2016-11-01",
-          0.5363
-        ],
-        [
-          "2016-11-08",
-          0.5293
-        ],
-        [
-          "2016-11-15",
-          0.5294
-        ],
-        [
-          "2016-11-22",
-          0.5211
-        ],
-        [
-          "2016-11-29",
-          0.5027
-        ],
-        [
-          "2016-12-06",
-          0.5083
-        ],
-        [
-          "2016-12-12",
-          0.4809
-        ],
-        [
-          "2016-12-19",
-          0.4888
-        ],
-        [
-          "2016-12-26",
-          0.4885
-        ],
-        [
-          "2017-01-03",
-          0.481
-        ],
-        [
-          "2017-01-10",
-          0.4744
-        ],
-        [
-          "2017-01-17",
-          0.4588
-        ],
-        [
-          "2017-01-24",
-          0.4491
-        ],
-        [
-          "2017-02-06",
-          0.4586
-        ],
-        [
-          "2017-02-13",
-          0.4516
-        ],
-        [
-          "2017-02-20",
-          0.4414
-        ],
-        [
-          "2017-02-27",
-          0.4526
-        ],
-        [
-          "2017-03-06",
-          0.4585
-        ],
-        [
-          "2017-03-13",
-          0.4599
-        ],
-        [
-          "2017-03-17",
-          0.4567
-        ],
-        [
-          "2017-03-24",
-          0.4513
-        ],
-        [
-          "2017-03-31",
-          0.4411
-        ],
-        [
-          "2017-04-11",
-          0.4337
-        ],
-        [
-          "2017-04-18",
-          0.4234
-        ],
-        [
-          "2017-04-25",
-          0.4195
-        ],
-        [
-          "2017-05-02",
-          0.4323
-        ],
-        [
-          "2017-05-09",
-          0.4299
-        ],
-        [
-          "2017-05-16",
-          0.4242
-        ],
-        [
-          "2017-05-23",
-          0.4128
-        ],
-        [
-          "2017-06-01",
-          0.3991
-        ],
-        [
-          "2017-06-08",
-          0.4044
-        ],
-        [
-          "2017-06-14",
-          0.4057
-        ],
-        [
-          "2017-06-21",
-          0.4111
-        ],
-        [
-          "2017-06-28",
-          0.4009
-        ],
-        [
-          "2017-07-05",
-          0.4069
-        ],
-        [
-          "2017-07-12",
-          0.3965
-        ],
-        [
-          "2017-07-19",
-          0.3703
-        ],
-        [
-          "2017-07-25",
-          0.3676
-        ],
-        [
-          "2017-08-01",
-          0.3762
-        ],
-        [
-          "2017-08-08",
-          0.3855
-        ],
-        [
-          "2017-08-15",
-          0.3947
-        ],
-        [
-          "2017-08-22",
-          0.3951
-        ],
-        [
-          "2017-08-29",
-          0.3917
-        ],
-        [
-          "2017-09-05",
-          0.4035
-        ],
-        [
-          "2017-09-11",
-          0.4071
-        ],
-        [
-          "2017-09-18",
-          0.4051
-        ],
-        [
-          "2017-09-25",
-          0.3949
-        ],
-        [
-          "2017-10-09",
-          0.4004
-        ],
-        [
-          "2017-10-16",
-          0.3998
-        ],
-        [
-          "2017-10-23",
-          0.4
-        ],
-        [
-          "2017-10-27",
-          0.3945
-        ],
-        [
-          "2017-11-03",
-          0.388
-        ],
-        [
-          "2017-11-10",
-          0.3926
-        ],
-        [
-          "2017-11-17",
-          0.3793
-        ],
-        [
-          "2017-11-24",
-          0.3715
-        ],
-        [
-          "2017-12-01",
-          0.3825
-        ],
-        [
-          "2017-12-07",
-          0.3813
-        ],
-        [
-          "2017-12-14",
-          0.3816
-        ],
-        [
-          "2017-12-21",
-          0.3795
-        ],
-        [
-          "2017-12-28",
-          0.3698
-        ],
-        [
-          "2018-01-05",
-          0.3667
-        ],
-        [
-          "2018-01-12",
-          0.3589
-        ],
-        [
-          "2018-01-18",
-          0.3434
-        ],
-        [
-          "2018-01-25",
-          0.3512
-        ],
-        [
-          "2018-02-01",
-          0.3381
-        ],
-        [
-          "2018-02-08",
-          0.3415
-        ],
-        [
-          "2018-02-22",
-          0.3467
-        ],
-        [
-          "2018-03-01",
-          0.3732
-        ],
-        [
-          "2018-03-07",
-          0.3702
-        ],
-        [
-          "2018-03-14",
-          0.38
-        ],
-        [
-          "2018-03-21",
-          0.3827
-        ],
-        [
-          "2018-03-28",
-          0.4059
-        ],
-        [
-          "2018-04-04",
-          0.4055
-        ],
-        [
-          "2018-04-13",
-          0.4001
-        ],
-        [
-          "2018-04-20",
-          0.4024
-        ],
-        [
-          "2018-04-26",
-          0.4011
-        ],
-        [
-          "2018-05-07",
-          0.4072
-        ],
-        [
-          "2018-05-14",
-          0.3973
-        ],
-        [
-          "2018-05-21",
-          0.4005
-        ],
-        [
-          "2018-05-28",
-          0.3937
-        ],
-        [
-          "2018-06-04",
-          0.3735
-        ],
-        [
-          "2018-06-08",
-          0.3814
-        ],
-        [
-          "2018-06-15",
-          0.368
-        ],
-        [
-          "2018-06-25",
-          0.3618
-        ],
-        [
-          "2018-07-02",
-          0.3897
-        ],
-        [
-          "2018-07-09",
-          0.385
-        ],
-        [
-          "2018-07-16",
-          0.3937
-        ],
-        [
-          "2018-07-20",
-          0.3874
-        ],
-        [
-          "2018-07-27",
-          0.3796
-        ],
-        [
-          "2018-08-03",
-          0.3708
-        ],
-        [
-          "2018-08-10",
-          0.3733
-        ],
-        [
-          "2018-08-17",
-          0.3701
-        ],
-        [
-          "2018-08-24",
-          0.3666
-        ],
-        [
-          "2018-08-30",
-          0.3654
-        ],
-        [
-          "2018-09-06",
-          0.3651
-        ],
-        [
-          "2018-09-13",
-          0.3573
-        ],
-        [
-          "2018-09-20",
-          0.3488
-        ],
-        [
-          "2018-09-28",
-          0.3435
-        ],
-        [
-          "2018-10-12",
-          0.3327
-        ],
-        [
-          "2018-10-18",
-          0.33
-        ],
-        [
-          "2018-10-25",
-          0.3333
-        ],
-        [
-          "2018-11-01",
-          0.3371
-        ],
-        [
-          "2018-11-08",
-          0.3435
-        ],
-        [
-          "2018-11-15",
-          0.3577
-        ],
-        [
-          "2018-11-22",
-          0.3462
-        ],
-        [
-          "2018-11-29",
-          0.3442
-        ],
-        [
-          "2018-12-05",
-          0.3504
-        ],
-        [
-          "2018-12-12",
-          0.3426
-        ],
-        [
-          "2018-12-19",
-          0.3278
-        ],
-        [
-          "2018-12-26",
-          0.3291
-        ],
-        [
-          "2019-01-04",
-          0.325
-        ],
-        [
-          "2019-01-11",
-          0.3216
-        ],
-        [
-          "2019-01-17",
-          0.3168
-        ],
-        [
-          "2019-01-24",
-          0.3168
-        ],
-        [
-          "2019-01-31",
-          0.3061
-        ],
-        [
-          "2019-02-14",
-          0.323
-        ],
-        [
-          "2019-02-21",
-          0.3339
-        ],
-        [
-          "2019-02-28",
-          0.3458
-        ],
-        [
-          "2019-03-06",
-          0.3646
-        ],
-        [
-          "2019-03-13",
-          0.3717
-        ],
-        [
-          "2019-03-20",
-          0.3603
-        ],
-        [
-          "2019-03-27",
-          0.3515
-        ],
-        [
-          "2019-04-03",
-          0.3569
-        ],
-        [
-          "2019-04-11",
-          0.337
-        ],
-        [
-          "2019-04-17",
-          0.3413
-        ],
-        [
-          "2019-04-24",
-          0.351
-        ],
-        [
-          "2019-05-06",
-          0.334
-        ],
-        [
-          "2019-05-13",
-          0.3354
-        ],
-        [
-          "2019-05-20",
-          0.3335
-        ],
-        [
-          "2019-05-27",
-          0.3353
-        ],
-        [
-          "2019-05-31",
-          0.332
-        ],
-        [
-          "2019-06-10",
-          0.3296
-        ],
-        [
-          "2019-06-17",
-          0.3312
-        ],
-        [
-          "2019-06-24",
-          0.3391
-        ],
-        [
-          "2019-07-01",
-          0.3495
-        ],
-        [
-          "2019-07-08",
-          0.343
-        ],
-        [
-          "2019-07-15",
-          0.3517
-        ],
-        [
-          "2019-07-19",
-          0.3539
-        ],
-        [
-          "2019-07-26",
-          0.3572
-        ],
-        [
-          "2019-08-02",
-          0.366
-        ],
-        [
-          "2019-08-09",
-          0.3685
-        ],
-        [
-          "2019-08-16",
-          0.3777
-        ],
-        [
-          "2019-08-23",
-          0.382
-        ],
-        [
-          "2019-08-29",
-          0.3841
-        ],
-        [
-          "2019-09-05",
-          0.3888
-        ],
-        [
-          "2019-09-12",
-          0.3894
-        ],
-        [
-          "2019-09-20",
-          0.3904
-        ],
-        [
-          "2019-09-27",
-          0.3907
-        ],
-        [
-          "2019-10-11",
-          0.3865
-        ],
-        [
-          "2019-10-17",
-          0.3858
-        ],
-        [
-          "2019-10-24",
-          0.3877
-        ],
-        [
-          "2019-10-31",
-          0.396
-        ],
-        [
-          "2019-11-07",
-          0.4005
-        ],
-        [
-          "2019-11-14",
-          0.404
-        ],
-        [
-          "2019-11-21",
-          0.4083
-        ],
-        [
-          "2019-11-27",
-          0.3982
-        ],
-        [
-          "2019-12-04",
-          0.3992
-        ],
-        [
-          "2019-12-11",
-          0.4032
-        ],
-        [
-          "2019-12-18",
-          0.4107
-        ],
-        [
-          "2019-12-25",
-          0.4137
-        ],
-        [
-          "2020-01-02",
-          0.407
-        ],
-        [
-          "2020-01-08",
-          0.4168
-        ],
-        [
-          "2020-01-15",
-          0.4256
-        ],
-        [
-          "2020-01-22",
-          0.4493
-        ],
-        [
-          "2020-02-06",
-          0.4892
-        ],
-        [
-          "2020-02-13",
-          0.491
-        ],
-        [
-          "2020-02-20",
-          0.4995
-        ],
-        [
-          "2020-02-27",
-          0.5081
-        ],
-        [
-          "2020-03-04",
-          0.4919
-        ],
-        [
-          "2020-03-11",
-          0.4872
-        ],
-        [
-          "2020-03-18",
-          0.4757
-        ],
-        [
-          "2020-03-25",
-          0.4792
-        ],
-        [
-          "2020-04-01",
-          0.472
-        ],
-        [
-          "2020-04-09",
-          0.4912
-        ],
-        [
-          "2020-04-15",
-          0.4893
-        ],
-        [
-          "2020-04-22",
-          0.5037
-        ],
-        [
-          "2020-04-29",
-          0.5009
-        ],
-        [
-          "2020-05-11",
-          0.5086
-        ],
-        [
-          "2020-05-18",
-          0.5203
-        ],
-        [
-          "2020-05-25",
-          0.515
-        ],
-        [
-          "2020-05-29",
-          0.5214
-        ],
-        [
-          "2020-06-05",
-          0.5298
-        ],
-        [
-          "2020-06-12",
-          0.5468
-        ],
-        [
-          "2020-06-19",
-          0.5637
-        ],
-        [
-          "2020-06-30",
-          0.5962
-        ],
-        [
-          "2020-07-07",
-          0.5754
-        ],
-        [
-          "2020-07-13",
-          0.6269
-        ],
-        [
-          "2020-07-20",
-          0.5904
-        ],
-        [
-          "2020-07-27",
-          0.6092
-        ],
-        [
-          "2020-08-03",
-          0.6297
-        ],
-        [
-          "2020-08-10",
-          0.5962
-        ],
-        [
-          "2020-08-17",
-          0.5788
-        ],
-        [
-          "2020-08-21",
-          0.5745
-        ],
-        [
-          "2020-08-28",
-          0.5949
-        ],
-        [
-          "2020-09-04",
-          0.5945
-        ],
-        [
-          "2020-09-11",
-          0.5666
-        ],
-        [
-          "2020-09-18",
-          0.5641
-        ],
-        [
-          "2020-09-25",
-          0.5769
-        ],
-        [
-          "2020-10-12",
-          0.6033
-        ],
-        [
-          "2020-10-16",
-          0.5916
-        ],
-        [
-          "2020-10-23",
+          "2014-09-16",
           0.5794
         ],
         [
-          "2020-10-30",
-          0.599
+          "2014-09-23",
+          0.585
         ],
         [
-          "2020-11-06",
-          0.5885
+          "2014-09-29",
+          0.5811
         ],
         [
-          "2020-11-13",
-          0.5733
-        ],
-        [
-          "2020-11-20",
-          0.5471
-        ],
-        [
-          "2020-11-26",
-          0.5395
-        ],
-        [
-          "2020-12-03",
-          0.5585
-        ],
-        [
-          "2020-12-10",
-          0.5741
-        ],
-        [
-          "2020-12-17",
-          0.5936
-        ],
-        [
-          "2020-12-24",
-          0.6159
-        ],
-        [
-          "2020-12-31",
-          0.6455
-        ],
-        [
-          "2021-01-07",
-          0.6874
-        ],
-        [
-          "2021-01-14",
-          0.6749
-        ],
-        [
-          "2021-01-21",
-          0.7021
-        ],
-        [
-          "2021-01-28",
-          0.7074
-        ],
-        [
-          "2021-02-04",
-          0.7223
-        ],
-        [
-          "2021-02-18",
-          0.7076
-        ],
-        [
-          "2021-02-24",
-          0.6348
-        ],
-        [
-          "2021-03-03",
-          0.6155
-        ],
-        [
-          "2021-03-10",
-          0.57
-        ],
-        [
-          "2021-03-17",
-          0.556
-        ],
-        [
-          "2021-03-24",
-          0.5543
-        ],
-        [
-          "2021-03-31",
-          0.5714
-        ],
-        [
-          "2021-04-07",
-          0.573
-        ],
-        [
-          "2021-04-14",
-          0.5766
-        ],
-        [
-          "2021-04-21",
-          0.5893
-        ],
-        [
-          "2021-04-28",
-          0.616
-        ],
-        [
-          "2021-05-10",
-          0.575
-        ],
-        [
-          "2021-05-17",
-          0.6172
-        ],
-        [
-          "2021-05-24",
-          0.6226
-        ],
-        [
-          "2021-05-28",
-          0.6264
-        ],
-        [
-          "2021-06-04",
-          0.626
-        ],
-        [
-          "2021-06-11",
-          0.6408
-        ],
-        [
-          "2021-06-21",
-          0.6494
-        ],
-        [
-          "2021-06-28",
-          0.6635
-        ],
-        [
-          "2021-07-05",
-          0.6569
-        ],
-        [
-          "2021-07-09",
-          0.6762
-        ],
-        [
-          "2021-07-16",
-          0.672
-        ],
-        [
-          "2021-07-23",
-          0.6865
-        ],
-        [
-          "2021-07-30",
-          0.7081
-        ],
-        [
-          "2021-08-06",
-          0.715
-        ],
-        [
-          "2021-08-13",
-          0.6549
-        ],
-        [
-          "2021-08-19",
-          0.6537
-        ],
-        [
-          "2021-08-26",
-          0.6272
-        ],
-        [
-          "2021-09-02",
-          0.5761
-        ],
-        [
-          "2021-09-09",
-          0.5607
-        ],
-        [
-          "2021-09-16",
-          0.5586
-        ],
-        [
-          "2021-09-27",
-          0.6153
-        ],
-        [
-          "2021-10-08",
-          0.6184
-        ],
-        [
-          "2021-10-15",
-          0.637
-        ],
-        [
-          "2021-10-22",
-          0.6379
-        ],
-        [
-          "2021-10-29",
-          0.6749
-        ],
-        [
-          "2021-11-05",
-          0.6868
-        ],
-        [
-          "2021-11-12",
-          0.69
-        ],
-        [
-          "2021-11-18",
-          0.6782
-        ],
-        [
-          "2021-11-25",
-          0.6815
-        ],
-        [
-          "2021-12-02",
-          0.6779
-        ],
-        [
-          "2021-12-09",
-          0.6742
-        ],
-        [
-          "2021-12-16",
-          0.6761
-        ],
-        [
-          "2021-12-23",
-          0.6504
-        ],
-        [
-          "2021-12-30",
-          0.6442
-        ],
-        [
-          "2022-01-06",
-          0.5921
-        ],
-        [
-          "2022-01-13",
-          0.5783
-        ],
-        [
-          "2022-01-20",
-          0.5765
-        ],
-        [
-          "2022-01-27",
-          0.5774
-        ],
-        [
-          "2022-02-10",
-          0.5297
-        ],
-        [
-          "2022-02-17",
-          0.5415
-        ],
-        [
-          "2022-02-23",
-          0.5346
-        ],
-        [
-          "2022-03-02",
-          0.535
-        ],
-        [
-          "2022-03-09",
-          0.5108
-        ],
-        [
-          "2022-03-16",
-          0.5477
-        ],
-        [
-          "2022-03-23",
-          0.5278
-        ],
-        [
-          "2022-03-30",
-          0.5142
-        ],
-        [
-          "2022-04-07",
-          0.4826
-        ],
-        [
-          "2022-04-14",
-          0.4584
-        ],
-        [
-          "2022-04-21",
-          0.4567
-        ],
-        [
-          "2022-04-28",
-          0.4562
-        ],
-        [
-          "2022-05-10",
-          0.4617
-        ],
-        [
-          "2022-05-17",
-          0.47
-        ],
-        [
-          "2022-05-23",
-          0.474
-        ],
-        [
-          "2022-05-30",
-          0.4634
-        ],
-        [
-          "2022-06-07",
-          0.5021
-        ],
-        [
-          "2022-06-14",
-          0.4955
-        ],
-        [
-          "2022-06-21",
-          0.5346
-        ],
-        [
-          "2022-06-28",
-          0.5542
-        ],
-        [
-          "2022-07-04",
-          0.5511
-        ],
-        [
-          "2022-07-11",
-          0.5537
-        ],
-        [
-          "2022-07-18",
-          0.5678
-        ],
-        [
-          "2022-07-25",
-          0.5554
-        ],
-        [
-          "2022-08-01",
-          0.5536
-        ],
-        [
-          "2022-08-08",
-          0.5491
-        ],
-        [
-          "2022-08-15",
-          0.547
-        ],
-        [
-          "2022-08-19",
-          0.5461
-        ],
-        [
-          "2022-08-26",
-          0.5227
-        ],
-        [
-          "2022-09-02",
-          0.5026
-        ],
-        [
-          "2022-09-09",
-          0.4879
-        ],
-        [
-          "2022-09-19",
-          0.4724
-        ],
-        [
-          "2022-09-26",
-          0.4768
-        ],
-        [
-          "2022-09-30",
-          0.47
-        ],
-        [
-          "2022-10-14",
-          0.4933
-        ],
-        [
-          "2022-10-21",
-          0.491
-        ],
-        [
-          "2022-10-28",
-          0.4862
-        ],
-        [
-          "2022-11-04",
-          0.516
-        ],
-        [
-          "2022-11-11",
-          0.4909
-        ],
-        [
-          "2022-11-17",
-          0.4845
-        ],
-        [
-          "2022-11-24",
-          0.4722
-        ],
-        [
-          "2022-12-01",
-          0.4675
-        ],
-        [
-          "2022-12-08",
-          0.4723
-        ],
-        [
-          "2022-12-15",
-          0.4769
-        ],
-        [
-          "2022-12-22",
-          0.4688
-        ],
-        [
-          "2022-12-28",
-          0.4736
-        ],
-        [
-          "2023-01-05",
-          0.4789
-        ],
-        [
-          "2023-01-12",
-          0.494
-        ],
-        [
-          "2023-01-19",
-          0.5085
-        ],
-        [
-          "2023-02-02",
-          0.5079
-        ],
-        [
-          "2023-02-09",
-          0.5047
-        ],
-        [
-          "2023-02-15",
-          0.4988
-        ],
-        [
-          "2023-02-22",
-          0.4675
-        ],
-        [
-          "2023-03-01",
-          0.4627
-        ],
-        [
-          "2023-03-08",
-          0.4514
-        ],
-        [
-          "2023-03-15",
-          0.4462
-        ],
-        [
-          "2023-03-22",
-          0.4487
-        ],
-        [
-          "2023-03-29",
-          0.4625
-        ],
-        [
-          "2023-04-04",
-          0.4641
-        ],
-        [
-          "2023-04-12",
-          0.459
-        ],
-        [
-          "2023-04-19",
-          0.4494
-        ],
-        [
-          "2023-04-26",
-          0.4292
-        ],
-        [
-          "2023-05-08",
-          0.4022
-        ],
-        [
-          "2023-05-15",
-          0.4211
-        ],
-        [
-          "2023-05-19",
-          0.4251
-        ],
-        [
-          "2023-05-26",
-          0.426
-        ],
-        [
-          "2023-06-02",
-          0.4274
-        ],
-        [
-          "2023-06-09",
-          0.4056
-        ],
-        [
-          "2023-06-16",
-          0.4367
-        ],
-        [
-          "2023-06-27",
-          0.4331
-        ],
-        [
-          "2023-07-03",
-          0.4347
-        ],
-        [
-          "2023-07-10",
-          0.4317
-        ],
-        [
-          "2023-07-17",
-          0.4362
-        ],
-        [
-          "2023-07-24",
-          0.4253
-        ],
-        [
-          "2023-07-31",
-          0.4237
-        ],
-        [
-          "2023-08-07",
-          0.4307
-        ],
-        [
-          "2023-08-11",
-          0.4283
-        ],
-        [
-          "2023-08-18",
-          0.4144
-        ],
-        [
-          "2023-08-25",
-          0.4023
-        ],
-        [
-          "2023-09-01",
-          0.4106
-        ],
-        [
-          "2023-09-08",
-          0.4025
-        ],
-        [
-          "2023-09-15",
-          0.3869
-        ],
-        [
-          "2023-09-21",
-          0.3791
-        ],
-        [
-          "2023-09-28",
-          0.3883
-        ],
-        [
-          "2023-10-13",
-          0.3899
-        ],
-        [
-          "2023-10-20",
-          0.3807
-        ],
-        [
-          "2023-10-27",
-          0.3828
-        ],
-        [
-          "2023-11-03",
-          0.3954
-        ],
-        [
-          "2023-11-10",
-          0.403
-        ],
-        [
-          "2023-11-16",
-          0.396
-        ],
-        [
-          "2023-11-23",
-          0.3893
-        ],
-        [
-          "2023-11-30",
-          0.3839
-        ],
-        [
-          "2023-12-07",
-          0.3781
-        ],
-        [
-          "2023-12-14",
-          0.3698
-        ],
-        [
-          "2023-12-21",
-          0.3699
-        ],
-        [
-          "2023-12-27",
-          0.3656
-        ],
-        [
-          "2024-01-04",
-          0.3536
-        ],
-        [
-          "2024-01-11",
-          0.354
-        ],
-        [
-          "2024-01-18",
-          0.3485
-        ],
-        [
-          "2024-01-25",
-          0.3383
-        ],
-        [
-          "2024-02-01",
-          0.316
-        ],
-        [
-          "2024-02-07",
-          0.3257
-        ],
-        [
-          "2024-02-22",
-          0.3202
-        ],
-        [
-          "2024-02-29",
-          0.3338
-        ],
-        [
-          "2024-03-07",
-          0.3258
-        ],
-        [
-          "2024-03-14",
-          0.3506
-        ],
-        [
-          "2024-03-21",
-          0.3536
-        ],
-        [
-          "2024-03-27",
-          0.3358
-        ],
-        [
-          "2024-04-03",
-          0.3364
-        ],
-        [
-          "2024-04-12",
-          0.3215
-        ],
-        [
-          "2024-04-19",
-          0.3075
-        ],
-        [
-          "2024-04-26",
-          0.3315
-        ],
-        [
-          "2024-05-08",
-          0.3353
-        ],
-        [
-          "2024-05-14",
-          0.3297
-        ],
-        [
-          "2024-05-21",
-          0.3233
-        ],
-        [
-          "2024-05-28",
-          0.3166
-        ],
-        [
-          "2024-06-04",
-          0.3255
-        ],
-        [
-          "2024-06-12",
-          0.3179
-        ],
-        [
-          "2024-06-19",
-          0.3289
-        ],
-        [
-          "2024-06-26",
-          0.3223
-        ],
-        [
-          "2024-07-02",
-          0.3047
-        ],
-        [
-          "2024-07-09",
-          0.307
-        ],
-        [
-          "2024-07-16",
-          0.3223
-        ],
-        [
-          "2024-07-23",
-          0.3286
-        ],
-        [
-          "2024-07-30",
-          0.3239
-        ],
-        [
-          "2024-08-06",
-          0.3243
-        ],
-        [
-          "2024-08-12",
-          0.3146
-        ],
-        [
-          "2024-08-19",
-          0.3095
-        ],
-        [
-          "2024-08-26",
-          0.3073
-        ],
-        [
-          "2024-09-02",
-          0.3096
-        ],
-        [
-          "2024-09-09",
-          0.3211
-        ],
-        [
-          "2024-09-18",
-          0.3228
-        ],
-        [
-          "2024-09-24",
-          0.3214
-        ],
-        [
-          "2024-10-08",
-          0.4432
-        ],
-        [
-          "2024-10-15",
-          0.3862
-        ],
-        [
-          "2024-10-22",
-          0.4083
-        ],
-        [
-          "2024-10-29",
-          0.4042
-        ],
-        [
-          "2024-11-05",
-          0.4182
-        ],
-        [
-          "2024-11-11",
-          0.439
-        ],
-        [
-          "2024-11-18",
-          0.4024
-        ],
-        [
-          "2024-11-25",
-          0.4088
-        ],
-        [
-          "2024-12-02",
-          0.4161
-        ],
-        [
-          "2024-12-09",
-          0.4045
-        ],
-        [
-          "2024-12-16",
-          0.3961
-        ],
-        [
-          "2024-12-20",
-          0.4038
-        ],
-        [
-          "2024-12-27",
-          0.3976
-        ],
-        [
-          "2025-01-06",
-          0.37
-        ],
-        [
-          "2025-01-13",
-          0.3801
-        ],
-        [
-          "2025-01-20",
-          0.395
-        ],
-        [
-          "2025-01-27",
-          0.3823
-        ],
-        [
-          "2025-02-11",
-          0.4027
-        ],
-        [
-          "2025-02-17",
-          0.4172
-        ],
-        [
-          "2025-02-24",
-          0.4307
-        ],
-        [
-          "2025-03-03",
-          0.414
-        ],
-        [
-          "2025-03-10",
-          0.411
-        ],
-        [
-          "2025-03-17",
-          0.4054
-        ],
-        [
-          "2025-03-24",
-          0.3946
-        ],
-        [
-          "2025-03-28",
-          0.3915
-        ],
-        [
-          "2025-04-07",
-          0.3529
-        ],
-        [
-          "2025-04-14",
-          0.3619
-        ],
-        [
-          "2025-04-21",
-          0.3617
-        ],
-        [
-          "2025-04-28",
-          0.3588
-        ],
-        [
-          "2025-05-08",
-          0.3762
-        ],
-        [
-          "2025-05-14",
-          0.3781
-        ],
-        [
-          "2025-05-21",
-          0.3736
-        ],
-        [
-          "2025-05-28",
-          0.3656
-        ],
-        [
-          "2025-06-05",
-          0.3759
-        ],
-        [
-          "2025-06-12",
-          0.3778
-        ],
-        [
-          "2025-06-19",
-          0.3764
-        ],
-        [
-          "2025-06-25",
-          0.391
-        ],
-        [
-          "2025-07-02",
-          0.3866
-        ],
-        [
-          "2025-07-09",
-          0.3929
-        ],
-        [
-          "2025-07-16",
-          0.406
-        ],
-        [
-          "2025-07-23",
-          0.4092
-        ],
-        [
-          "2025-07-30",
-          0.4242
-        ],
-        [
-          "2025-08-05",
-          0.4209
-        ],
-        [
-          "2025-08-12",
-          0.4285
-        ],
-        [
-          "2025-08-19",
-          0.4698
-        ],
-        [
-          "2025-08-26",
-          0.4867
-        ],
-        [
-          "2025-09-02",
-          0.5182
-        ],
-        [
-          "2025-09-09",
-          0.5154
-        ],
-        [
-          "2025-09-16",
-          0.5604
-        ],
-        [
-          "2025-09-22",
-          0.5719
-        ],
-        [
-          "2025-09-29",
-          0.5915
-        ],
-        [
-          "2025-10-14",
-          0.5282
-        ],
-        [
-          "2025-10-21",
-          0.5467
-        ],
-        [
-          "2025-10-28",
-          0.5714
-        ],
-        [
-          "2025-11-04",
-          0.5499
-        ],
-        [
-          "2025-11-10",
-          0.5485
-        ],
-        [
-          "2025-11-17",
-          0.541
-        ],
-        [
-          "2025-11-24",
-          0.5299
-        ],
-        [
-          "2025-12-01",
-          0.553
-        ],
-        [
-          "2025-12-08",
-          0.5772
-        ],
-        [
-          "2025-12-15",
-          0.575
-        ],
-        [
-          "2025-12-19",
-          0.5694
-        ],
-        [
-          "2025-12-26",
+          "2014-10-13",
           0.5883
         ],
         [
-          "2026-01-06",
-          0.5937
+          "2014-10-20",
+          0.5847
         ],
         [
-          "2026-01-13",
-          0.594
+          "2014-10-27",
+          0.587
         ],
         [
-          "2026-01-20",
-          0.5841
+          "2014-11-03",
+          0.5637
         ],
         [
-          "2026-01-27",
-          0.5969
+          "2014-11-10",
+          0.5472
         ],
         [
-          "2026-02-02",
-          0.5911
+          "2014-11-14",
+          0.5258
         ],
         [
-          "2026-02-09",
-          0.5838
+          "2014-11-21",
+          0.5446
         ],
         [
-          "2026-02-24",
-          0.5749
+          "2014-11-28",
+          0.5373
         ],
         [
-          "2026-03-03",
-          0.5392
+          "2014-12-05",
+          0.5088
         ],
         [
-          "2026-03-10",
-          0.568
+          "2014-12-12",
+          0.5008
         ],
         [
-          "2026-03-17",
-          0.5589
+          "2014-12-19",
+          0.4664
         ],
         [
-          "2026-03-23",
-          0.575
+          "2014-12-25",
+          0.4533
         ],
         [
-          "2026-03-30",
-          0.5648
+          "2015-01-05",
+          0.4089
         ],
         [
-          "2026-04-07",
+          "2015-01-12",
+          0.4633
+        ],
+        [
+          "2015-01-19",
+          0.4947
+        ],
+        [
+          "2015-01-26",
+          0.4894
+        ],
+        [
+          "2015-02-02",
+          0.503
+        ],
+        [
+          "2015-02-06",
+          0.5276
+        ],
+        [
+          "2015-02-13",
+          0.5355
+        ],
+        [
+          "2015-02-27",
+          0.5474
+        ],
+        [
+          "2015-03-06",
+          0.5553
+        ],
+        [
+          "2015-03-13",
+          0.5639
+        ],
+        [
+          "2015-03-20",
+          0.5592
+        ],
+        [
+          "2015-03-27",
+          0.5673
+        ],
+        [
+          "2015-04-02",
+          0.5722
+        ],
+        [
+          "2015-04-10",
+          0.5459
+        ],
+        [
+          "2015-04-17",
+          0.5088
+        ],
+        [
+          "2015-04-24",
+          0.5541
+        ],
+        [
+          "2015-05-04",
+          0.5647
+        ],
+        [
+          "2015-05-11",
+          0.6441
+        ],
+        [
+          "2015-05-15",
+          0.6445
+        ],
+        [
+          "2015-05-22",
+          0.6529
+        ],
+        [
+          "2015-05-29",
+          0.6598
+        ],
+        [
+          "2015-06-05",
+          0.6457
+        ],
+        [
+          "2015-06-12",
+          0.6263
+        ],
+        [
+          "2015-06-19",
+          0.6051
+        ],
+        [
+          "2015-06-26",
+          0.5776
+        ],
+        [
+          "2015-07-03",
+          0.6095
+        ],
+        [
+          "2015-07-10",
+          0.5657
+        ],
+        [
+          "2015-07-17",
+          0.6019
+        ],
+        [
+          "2015-07-24",
+          0.6132
+        ],
+        [
+          "2015-07-31",
+          0.5843
+        ],
+        [
+          "2015-08-06",
           0.5567
         ],
         [
-          "2026-04-14",
-          0.6243
+          "2015-08-13",
+          0.5562
         ],
         [
-          "2026-04-21",
-          0.6412
+          "2015-08-20",
+          0.5652
         ],
         [
-          "2026-04-28",
+          "2015-08-27",
+          0.5369
+        ],
+        [
+          "2015-09-07",
+          0.5247
+        ],
+        [
+          "2015-09-14",
+          0.529
+        ],
+        [
+          "2015-09-18",
+          0.5527
+        ],
+        [
+          "2015-09-25",
+          0.5622
+        ],
+        [
+          "2015-10-09",
+          0.5922
+        ],
+        [
+          "2015-10-16",
+          0.611
+        ],
+        [
+          "2015-10-23",
+          0.6272
+        ],
+        [
+          "2015-10-30",
           0.6171
         ],
         [
-          "2026-05-08",
-          0.6582
+          "2015-11-06",
+          0.6271
         ],
         [
-          "2026-05-14",
-          0.6939
+          "2015-11-12",
+          0.6477
         ],
         [
-          "2026-05-21",
-          0.6895
+          "2015-11-19",
+          0.6396
         ],
         [
-          "2026-05-28",
-          0.7481
+          "2015-11-26",
+          0.6425
         ],
         [
-          "2026-06-04",
-          0.7197
+          "2015-12-03",
+          0.6197
         ],
         [
-          "2026-06-11",
-          0.6846
+          "2015-12-10",
+          0.6349
         ],
         [
-          "2026-06-18",
-          0.7998
+          "2015-12-17",
+          0.6473
         ],
         [
-          "2026-06-25",
-          0.841
+          "2015-12-23",
+          0.6168
         ],
         [
-          "2026-07-02",
-          0.7793
+          "2015-12-30",
+          0.6292
         ],
         [
-          "2026-07-09",
-          0.7727
+          "2016-01-07",
+          0.5801
         ],
         [
-          "2026-07-16",
-          0.6939
+          "2016-01-14",
+          0.5779
         ],
         [
-          "2026-07-23",
-          0.6494
+          "2016-01-21",
+          0.5868
         ],
         [
-          "2026-07-30",
+          "2016-01-28",
+          0.5724
+        ],
+        [
+          "2016-02-03",
+          0.6063
+        ],
+        [
+          "2016-02-17",
+          0.6166
+        ],
+        [
+          "2016-02-24",
+          0.5995
+        ],
+        [
+          "2016-03-02",
+          0.5575
+        ],
+        [
+          "2016-03-09",
+          0.5459
+        ],
+        [
+          "2016-03-16",
+          0.5438
+        ],
+        [
+          "2016-03-22",
+          0.5874
+        ],
+        [
+          "2016-03-29",
           0.5815
         ],
         [
-          "2026-08-05",
-          0.6489
+          "2016-04-06",
+          0.5956
         ],
         [
-          "2026-08-12",
-          0.6533
+          "2016-04-13",
+          0.5929
         ],
         [
-          "2026-08-19",
-          0.6255
+          "2016-04-20",
+          0.5714
         ],
         [
-          "2026-08-26",
-          0.6034
+          "2016-04-27",
+          0.5702
         ],
         [
-          "2026-09-02",
-          0.5878
+          "2016-05-04",
+          0.581
         ],
         [
-          "2026-09-09",
-          0.5869
+          "2016-05-11",
+          0.5582
         ],
         [
-          "2026-09-15",
-          0.5869
+          "2016-05-18",
+          0.5613
         ],
         [
-          "2026-09-22",
-          0.615
+          "2016-05-25",
+          0.5742
         ],
         [
-          "2026-09-30",
-          0.5707
+          "2016-06-01",
+          0.5833
         ],
         [
-          "2026-10-14",
-          0.5053
+          "2016-06-08",
+          0.5892
         ],
         [
-          "2026-10-21",
-          0.4901
+          "2016-06-17",
+          0.5775
         ],
         [
-          "2026-10-28",
-          0.4791
+          "2016-06-23",
+          0.5819
         ],
         [
-          "2026-11-03",
-          0.4275
+          "2016-06-30",
+          0.6015
         ],
         [
-          "2026-11-10",
-          0.4511
+          "2016-07-07",
+          0.5939
         ],
         [
-          "2026-11-17",
-          0.4116
+          "2016-07-14",
+          0.5995
         ],
         [
-          "2026-11-24",
+          "2016-07-21",
+          0.5919
+        ],
+        [
+          "2016-07-28",
+          0.5566
+        ],
+        [
+          "2016-08-03",
+          0.5505
+        ],
+        [
+          "2016-08-10",
+          0.5496
+        ],
+        [
+          "2016-08-17",
+          0.5484
+        ],
+        [
+          "2016-08-24",
+          0.5495
+        ],
+        [
+          "2016-08-31",
+          0.5498
+        ],
+        [
+          "2016-09-07",
+          0.5513
+        ],
+        [
+          "2016-09-13",
+          0.5476
+        ],
+        [
+          "2016-09-22",
+          0.5472
+        ],
+        [
+          "2016-09-29",
+          0.5482
+        ],
+        [
+          "2016-10-13",
+          0.5536
+        ],
+        [
+          "2016-10-20",
+          0.5466
+        ],
+        [
+          "2016-10-27",
+          0.5385
+        ],
+        [
+          "2016-11-02",
+          0.5339
+        ],
+        [
+          "2016-11-09",
+          0.5257
+        ],
+        [
+          "2016-11-16",
+          0.5305
+        ],
+        [
+          "2016-11-23",
+          0.5164
+        ],
+        [
+          "2016-11-30",
+          0.5136
+        ],
+        [
+          "2016-12-07",
+          0.5088
+        ],
+        [
+          "2016-12-13",
+          0.4818
+        ],
+        [
+          "2016-12-20",
+          0.4924
+        ],
+        [
+          "2016-12-27",
+          0.4869
+        ],
+        [
+          "2017-01-04",
+          0.4839
+        ],
+        [
+          "2017-01-11",
+          0.4746
+        ],
+        [
+          "2017-01-18",
+          0.4505
+        ],
+        [
+          "2017-01-25",
+          0.4508
+        ],
+        [
+          "2017-02-07",
+          0.4556
+        ],
+        [
+          "2017-02-14",
+          0.4515
+        ],
+        [
+          "2017-02-21",
+          0.4468
+        ],
+        [
+          "2017-02-28",
+          0.4508
+        ],
+        [
+          "2017-03-07",
+          0.4615
+        ],
+        [
+          "2017-03-14",
+          0.4571
+        ],
+        [
+          "2017-03-20",
+          0.4555
+        ],
+        [
+          "2017-03-27",
+          0.4486
+        ],
+        [
+          "2017-04-05",
+          0.4434
+        ],
+        [
+          "2017-04-12",
+          0.429
+        ],
+        [
+          "2017-04-19",
+          0.4245
+        ],
+        [
+          "2017-04-26",
+          0.4195
+        ],
+        [
+          "2017-05-03",
+          0.4326
+        ],
+        [
+          "2017-05-10",
+          0.427
+        ],
+        [
+          "2017-05-17",
+          0.4273
+        ],
+        [
+          "2017-05-24",
+          0.4163
+        ],
+        [
+          "2017-06-02",
+          0.4024
+        ],
+        [
+          "2017-06-09",
+          0.4035
+        ],
+        [
+          "2017-06-15",
+          0.4135
+        ],
+        [
+          "2017-06-22",
+          0.4052
+        ],
+        [
+          "2017-06-29",
+          0.4008
+        ],
+        [
+          "2017-07-06",
+          0.4073
+        ],
+        [
+          "2017-07-13",
+          0.3938
+        ],
+        [
+          "2017-07-20",
+          0.368
+        ],
+        [
+          "2017-07-26",
+          0.368
+        ],
+        [
+          "2017-08-02",
+          0.3744
+        ],
+        [
+          "2017-08-09",
+          0.3846
+        ],
+        [
+          "2017-08-16",
+          0.4019
+        ],
+        [
+          "2017-08-23",
+          0.3936
+        ],
+        [
+          "2017-08-30",
+          0.3928
+        ],
+        [
+          "2017-09-06",
+          0.4079
+        ],
+        [
+          "2017-09-12",
+          0.4029
+        ],
+        [
+          "2017-09-19",
+          0.4032
+        ],
+        [
+          "2017-09-26",
+          0.3942
+        ],
+        [
+          "2017-10-10",
+          0.4057
+        ],
+        [
+          "2017-10-17",
+          0.3986
+        ],
+        [
+          "2017-10-24",
+          0.3982
+        ],
+        [
+          "2017-10-30",
+          0.3878
+        ],
+        [
+          "2017-11-06",
+          0.389
+        ],
+        [
+          "2017-11-13",
+          0.3916
+        ],
+        [
+          "2017-11-20",
+          0.3829
+        ],
+        [
+          "2017-11-27",
+          0.3702
+        ],
+        [
+          "2017-12-04",
+          0.3806
+        ],
+        [
+          "2017-12-08",
+          0.3833
+        ],
+        [
+          "2017-12-15",
+          0.3824
+        ],
+        [
+          "2017-12-22",
+          0.3772
+        ],
+        [
+          "2017-12-29",
+          0.3689
+        ],
+        [
+          "2018-01-08",
+          0.3647
+        ],
+        [
+          "2018-01-15",
+          0.3496
+        ],
+        [
+          "2018-01-19",
+          0.3416
+        ],
+        [
+          "2018-01-26",
+          0.35
+        ],
+        [
+          "2018-02-02",
+          0.3363
+        ],
+        [
+          "2018-02-09",
+          0.3447
+        ],
+        [
+          "2018-02-23",
+          0.3439
+        ],
+        [
+          "2018-03-02",
+          0.3704
+        ],
+        [
+          "2018-03-08",
+          0.3684
+        ],
+        [
+          "2018-03-15",
+          0.3811
+        ],
+        [
+          "2018-03-22",
+          0.3831
+        ],
+        [
+          "2018-03-29",
+          0.4005
+        ],
+        [
+          "2018-04-09",
+          0.4074
+        ],
+        [
+          "2018-04-16",
+          0.4101
+        ],
+        [
+          "2018-04-23",
+          0.3956
+        ],
+        [
+          "2018-04-27",
+          0.4066
+        ],
+        [
+          "2018-05-08",
+          0.4048
+        ],
+        [
+          "2018-05-15",
+          0.4015
+        ],
+        [
+          "2018-05-22",
+          0.4045
+        ],
+        [
+          "2018-05-29",
+          0.3897
+        ],
+        [
+          "2018-06-05",
+          0.3813
+        ],
+        [
+          "2018-06-11",
+          0.3768
+        ],
+        [
+          "2018-06-19",
+          0.3605
+        ],
+        [
+          "2018-06-26",
+          0.3724
+        ],
+        [
+          "2018-07-03",
+          0.3937
+        ],
+        [
+          "2018-07-10",
+          0.3865
+        ],
+        [
+          "2018-07-17",
+          0.3975
+        ],
+        [
+          "2018-07-23",
+          0.3863
+        ],
+        [
+          "2018-07-30",
+          0.3709
+        ],
+        [
+          "2018-08-06",
+          0.3654
+        ],
+        [
+          "2018-08-13",
+          0.3804
+        ],
+        [
+          "2018-08-20",
+          0.367
+        ],
+        [
+          "2018-08-27",
+          0.3698
+        ],
+        [
+          "2018-08-31",
+          0.3615
+        ],
+        [
+          "2018-09-07",
+          0.3645
+        ],
+        [
+          "2018-09-14",
+          0.3501
+        ],
+        [
+          "2018-09-21",
+          0.3457
+        ],
+        [
+          "2018-10-08",
+          0.3416
+        ],
+        [
+          "2018-10-15",
+          0.3345
+        ],
+        [
+          "2018-10-19",
+          0.3331
+        ],
+        [
+          "2018-10-26",
+          0.3304
+        ],
+        [
+          "2018-11-02",
+          0.3443
+        ],
+        [
+          "2018-11-09",
+          0.3454
+        ],
+        [
+          "2018-11-16",
+          0.3546
+        ],
+        [
+          "2018-11-23",
+          0.3423
+        ],
+        [
+          "2018-11-30",
+          0.3456
+        ],
+        [
+          "2018-12-06",
+          0.3469
+        ],
+        [
+          "2018-12-13",
+          0.3408
+        ],
+        [
+          "2018-12-20",
+          0.3305
+        ],
+        [
+          "2018-12-27",
+          0.3264
+        ],
+        [
+          "2019-01-07",
+          0.3265
+        ],
+        [
+          "2019-01-14",
+          0.3181
+        ],
+        [
+          "2019-01-18",
+          0.3178
+        ],
+        [
+          "2019-01-25",
+          0.3153
+        ],
+        [
+          "2019-02-01",
+          0.3127
+        ],
+        [
+          "2019-02-15",
+          0.3264
+        ],
+        [
+          "2019-02-22",
+          0.3397
+        ],
+        [
+          "2019-03-01",
+          0.3483
+        ],
+        [
+          "2019-03-07",
+          0.3633
+        ],
+        [
+          "2019-03-14",
+          0.3672
+        ],
+        [
+          "2019-03-21",
+          0.3621
+        ],
+        [
+          "2019-03-28",
+          0.3527
+        ],
+        [
+          "2019-04-04",
+          0.3539
+        ],
+        [
+          "2019-04-12",
+          0.3396
+        ],
+        [
+          "2019-04-18",
+          0.3431
+        ],
+        [
+          "2019-04-25",
+          0.3501
+        ],
+        [
+          "2019-05-07",
+          0.3317
+        ],
+        [
+          "2019-05-14",
+          0.3354
+        ],
+        [
+          "2019-05-21",
+          0.3327
+        ],
+        [
+          "2019-05-28",
+          0.3352
+        ],
+        [
+          "2019-06-03",
+          0.3319
+        ],
+        [
+          "2019-06-11",
+          0.3334
+        ],
+        [
+          "2019-06-18",
+          0.3346
+        ],
+        [
+          "2019-06-25",
+          0.3395
+        ],
+        [
+          "2019-07-02",
+          0.3481
+        ],
+        [
+          "2019-07-09",
+          0.3446
+        ],
+        [
+          "2019-07-16",
+          0.3513
+        ],
+        [
+          "2019-07-22",
+          0.3522
+        ],
+        [
+          "2019-07-29",
+          0.3586
+        ],
+        [
+          "2019-08-05",
+          0.366
+        ],
+        [
+          "2019-08-12",
+          0.3709
+        ],
+        [
+          "2019-08-19",
+          0.3834
+        ],
+        [
+          "2019-08-26",
+          0.3828
+        ],
+        [
+          "2019-08-30",
+          0.3838
+        ],
+        [
+          "2019-09-06",
+          0.3869
+        ],
+        [
+          "2019-09-16",
+          0.3902
+        ],
+        [
+          "2019-09-23",
+          0.3908
+        ],
+        [
+          "2019-09-30",
+          0.3881
+        ],
+        [
+          "2019-10-14",
+          0.3851
+        ],
+        [
+          "2019-10-18",
+          0.3887
+        ],
+        [
+          "2019-10-25",
+          0.3906
+        ],
+        [
+          "2019-11-01",
+          0.3947
+        ],
+        [
+          "2019-11-08",
+          0.4003
+        ],
+        [
+          "2019-11-15",
+          0.4039
+        ],
+        [
+          "2019-11-22",
+          0.4019
+        ],
+        [
+          "2019-11-28",
+          0.3993
+        ],
+        [
+          "2019-12-05",
+          0.4059
+        ],
+        [
+          "2019-12-12",
+          0.4034
+        ],
+        [
+          "2019-12-19",
+          0.4097
+        ],
+        [
+          "2019-12-26",
+          0.4111
+        ],
+        [
+          "2020-01-03",
+          0.4079
+        ],
+        [
+          "2020-01-09",
+          0.4227
+        ],
+        [
+          "2020-01-16",
+          0.4291
+        ],
+        [
+          "2020-01-23",
+          0.4464
+        ],
+        [
+          "2020-02-07",
+          0.4884
+        ],
+        [
+          "2020-02-14",
+          0.4884
+        ],
+        [
+          "2020-02-21",
+          0.5067
+        ],
+        [
+          "2020-02-28",
+          0.4945
+        ],
+        [
+          "2020-03-05",
+          0.4949
+        ],
+        [
+          "2020-03-12",
+          0.483
+        ],
+        [
+          "2020-03-19",
+          0.4825
+        ],
+        [
+          "2020-03-26",
+          0.4813
+        ],
+        [
+          "2020-04-02",
+          0.4786
+        ],
+        [
+          "2020-04-10",
+          0.4847
+        ],
+        [
+          "2020-04-16",
+          0.4985
+        ],
+        [
+          "2020-04-23",
+          0.5019
+        ],
+        [
+          "2020-04-30",
+          0.506
+        ],
+        [
+          "2020-05-12",
+          0.5154
+        ],
+        [
+          "2020-05-19",
+          0.5243
+        ],
+        [
+          "2020-05-26",
+          0.5261
+        ],
+        [
+          "2020-06-01",
+          0.5287
+        ],
+        [
+          "2020-06-08",
+          0.5263
+        ],
+        [
+          "2020-06-15",
+          0.5546
+        ],
+        [
+          "2020-06-22",
+          0.5737
+        ],
+        [
+          "2020-07-01",
+          0.5812
+        ],
+        [
+          "2020-07-08",
+          0.582
+        ],
+        [
+          "2020-07-14",
+          0.6235
+        ],
+        [
+          "2020-07-21",
+          0.6003
+        ],
+        [
+          "2020-07-28",
+          0.6114
+        ],
+        [
+          "2020-08-04",
+          0.6201
+        ],
+        [
+          "2020-08-11",
+          0.592
+        ],
+        [
+          "2020-08-18",
+          0.5789
+        ],
+        [
+          "2020-08-24",
+          0.5825
+        ],
+        [
+          "2020-08-31",
+          0.5917
+        ],
+        [
+          "2020-09-07",
+          0.5814
+        ],
+        [
+          "2020-09-14",
+          0.5722
+        ],
+        [
+          "2020-09-21",
+          0.5617
+        ],
+        [
+          "2020-09-28",
+          0.573
+        ],
+        [
+          "2020-10-13",
+          0.6037
+        ],
+        [
+          "2020-10-19",
+          0.5882
+        ],
+        [
+          "2020-10-26",
+          0.5823
+        ],
+        [
+          "2020-11-02",
+          0.605
+        ],
+        [
+          "2020-11-09",
+          0.5962
+        ],
+        [
+          "2020-11-16",
+          0.5628
+        ],
+        [
+          "2020-11-23",
+          0.5434
+        ],
+        [
+          "2020-11-27",
+          0.5377
+        ],
+        [
+          "2020-12-04",
+          0.5631
+        ],
+        [
+          "2020-12-11",
+          0.571
+        ],
+        [
+          "2020-12-18",
+          0.59
+        ],
+        [
+          "2020-12-25",
+          0.6158
+        ],
+        [
+          "2021-01-04",
+          0.6675
+        ],
+        [
+          "2021-01-08",
+          0.6828
+        ],
+        [
+          "2021-01-15",
+          0.6712
+        ],
+        [
+          "2021-01-22",
+          0.7259
+        ],
+        [
+          "2021-01-29",
+          0.706
+        ],
+        [
+          "2021-02-05",
+          0.7181
+        ],
+        [
+          "2021-02-19",
+          0.6881
+        ],
+        [
+          "2021-02-25",
+          0.6196
+        ],
+        [
+          "2021-03-04",
+          0.5901
+        ],
+        [
+          "2021-03-11",
+          0.5718
+        ],
+        [
+          "2021-03-18",
+          0.5632
+        ],
+        [
+          "2021-03-25",
+          0.5609
+        ],
+        [
+          "2021-04-01",
+          0.5787
+        ],
+        [
+          "2021-04-08",
+          0.5783
+        ],
+        [
+          "2021-04-15",
+          0.5731
+        ],
+        [
+          "2021-04-22",
+          0.5913
+        ],
+        [
+          "2021-04-29",
+          0.6126
+        ],
+        [
+          "2021-05-11",
+          0.5804
+        ],
+        [
+          "2021-05-18",
+          0.6094
+        ],
+        [
+          "2021-05-25",
+          0.6321
+        ],
+        [
+          "2021-05-31",
+          0.6358
+        ],
+        [
+          "2021-06-07",
+          0.6243
+        ],
+        [
+          "2021-06-15",
+          0.639
+        ],
+        [
+          "2021-06-22",
+          0.644
+        ],
+        [
+          "2021-06-29",
+          0.6631
+        ],
+        [
+          "2021-07-06",
+          0.6463
+        ],
+        [
+          "2021-07-12",
+          0.6962
+        ],
+        [
+          "2021-07-19",
+          0.6768
+        ],
+        [
+          "2021-07-26",
+          0.6809
+        ],
+        [
+          "2021-08-02",
+          0.7172
+        ],
+        [
+          "2021-08-09",
+          0.6982
+        ],
+        [
+          "2021-08-16",
+          0.6463
+        ],
+        [
+          "2021-08-20",
+          0.6358
+        ],
+        [
+          "2021-08-27",
+          0.6215
+        ],
+        [
+          "2021-09-03",
+          0.5711
+        ],
+        [
+          "2021-09-10",
+          0.5701
+        ],
+        [
+          "2021-09-17",
+          0.581
+        ],
+        [
+          "2021-09-28",
+          0.602
+        ],
+        [
+          "2021-10-11",
+          0.6059
+        ],
+        [
+          "2021-10-18",
+          0.6276
+        ],
+        [
+          "2021-10-25",
+          0.6476
+        ],
+        [
+          "2021-11-01",
+          0.6677
+        ],
+        [
+          "2021-11-08",
+          0.6882
+        ],
+        [
+          "2021-11-15",
+          0.6832
+        ],
+        [
+          "2021-11-19",
+          0.6758
+        ],
+        [
+          "2021-11-26",
+          0.6854
+        ],
+        [
+          "2021-12-03",
+          0.6755
+        ],
+        [
+          "2021-12-10",
+          0.6773
+        ],
+        [
+          "2021-12-17",
+          0.6695
+        ],
+        [
+          "2021-12-24",
+          0.6395
+        ],
+        [
+          "2021-12-31",
+          0.6378
+        ],
+        [
+          "2022-01-07",
+          0.5847
+        ],
+        [
+          "2022-01-14",
+          0.5958
+        ],
+        [
+          "2022-01-21",
+          0.5751
+        ],
+        [
+          "2022-01-28",
+          0.5807
+        ],
+        [
+          "2022-02-11",
+          0.5157
+        ],
+        [
+          "2022-02-18",
+          0.5289
+        ],
+        [
+          "2022-02-24",
+          0.5337
+        ],
+        [
+          "2022-03-03",
+          0.5214
+        ],
+        [
+          "2022-03-10",
+          0.518
+        ],
+        [
+          "2022-03-17",
+          0.5536
+        ],
+        [
+          "2022-03-24",
+          0.5277
+        ],
+        [
+          "2022-03-31",
+          0.5015
+        ],
+        [
+          "2022-04-08",
+          0.4759
+        ],
+        [
+          "2022-04-15",
+          0.4601
+        ],
+        [
+          "2022-04-22",
+          0.4478
+        ],
+        [
+          "2022-04-29",
+          0.4621
+        ],
+        [
+          "2022-05-11",
+          0.4765
+        ],
+        [
+          "2022-05-18",
+          0.4725
+        ],
+        [
+          "2022-05-24",
+          0.4682
+        ],
+        [
+          "2022-05-31",
+          0.4743
+        ],
+        [
+          "2022-06-08",
+          0.5027
+        ],
+        [
+          "2022-06-15",
+          0.5012
+        ],
+        [
+          "2022-06-22",
+          0.5386
+        ],
+        [
+          "2022-06-29",
+          0.5438
+        ],
+        [
+          "2022-07-05",
+          0.5484
+        ],
+        [
+          "2022-07-12",
+          0.5408
+        ],
+        [
+          "2022-07-19",
+          0.5556
+        ],
+        [
+          "2022-07-26",
+          0.5494
+        ],
+        [
+          "2022-08-02",
+          0.5582
+        ],
+        [
+          "2022-08-09",
+          0.5518
+        ],
+        [
+          "2022-08-16",
+          0.5467
+        ],
+        [
+          "2022-08-22",
+          0.5502
+        ],
+        [
+          "2022-08-29",
+          0.5167
+        ],
+        [
+          "2022-09-05",
+          0.4961
+        ],
+        [
+          "2022-09-13",
+          0.4917
+        ],
+        [
+          "2022-09-20",
+          0.4752
+        ],
+        [
+          "2022-09-27",
+          0.4817
+        ],
+        [
+          "2022-10-10",
+          0.4605
+        ],
+        [
+          "2022-10-17",
+          0.4933
+        ],
+        [
+          "2022-10-24",
+          0.4896
+        ],
+        [
+          "2022-10-31",
+          0.4965
+        ],
+        [
+          "2022-11-07",
+          0.513
+        ],
+        [
+          "2022-11-14",
+          0.4833
+        ],
+        [
+          "2022-11-18",
+          0.4885
+        ],
+        [
+          "2022-11-25",
+          0.4612
+        ],
+        [
+          "2022-12-02",
+          0.4694
+        ],
+        [
+          "2022-12-09",
+          0.4699
+        ],
+        [
+          "2022-12-16",
+          0.467
+        ],
+        [
+          "2022-12-23",
+          0.4675
+        ],
+        [
+          "2022-12-29",
+          0.4802
+        ],
+        [
+          "2023-01-06",
+          0.4844
+        ],
+        [
+          "2023-01-13",
+          0.4967
+        ],
+        [
+          "2023-01-20",
+          0.5064
+        ],
+        [
+          "2023-02-03",
+          0.5081
+        ],
+        [
+          "2023-02-10",
+          0.4997
+        ],
+        [
+          "2023-02-16",
+          0.4963
+        ],
+        [
+          "2023-02-23",
+          0.468
+        ],
+        [
+          "2023-03-02",
+          0.4559
+        ],
+        [
+          "2023-03-09",
+          0.4519
+        ],
+        [
+          "2023-03-16",
+          0.4436
+        ],
+        [
+          "2023-03-23",
+          0.452
+        ],
+        [
+          "2023-03-30",
+          0.4619
+        ],
+        [
+          "2023-04-06",
+          0.468
+        ],
+        [
+          "2023-04-13",
+          0.4545
+        ],
+        [
+          "2023-04-20",
+          0.4433
+        ],
+        [
+          "2023-04-27",
+          0.4306
+        ],
+        [
+          "2023-05-09",
+          0.4005
+        ],
+        [
+          "2023-05-16",
+          0.423
+        ],
+        [
+          "2023-05-22",
+          0.4258
+        ],
+        [
+          "2023-05-29",
           0.4183
         ],
         [
-          "2026-12-01",
-          0.4494
+          "2023-06-05",
+          0.4192
         ],
         [
-          "2026-12-14",
-          0.4154
+          "2023-06-12",
+          0.4098
+        ],
+        [
+          "2023-06-19",
+          0.4413
+        ],
+        [
+          "2023-06-28",
+          0.4292
+        ],
+        [
+          "2023-07-04",
+          0.4377
+        ],
+        [
+          "2023-07-11",
+          0.4344
+        ],
+        [
+          "2023-07-18",
+          0.4352
+        ],
+        [
+          "2023-07-25",
+          0.4272
+        ],
+        [
+          "2023-08-01",
+          0.4209
+        ],
+        [
+          "2023-08-08",
+          0.429
+        ],
+        [
+          "2023-08-14",
+          0.4242
+        ],
+        [
+          "2023-08-21",
+          0.4121
+        ],
+        [
+          "2023-08-28",
+          0.4006
+        ],
+        [
+          "2023-09-04",
+          0.4078
+        ],
+        [
+          "2023-09-11",
+          0.4022
+        ],
+        [
+          "2023-09-18",
+          0.3899
+        ],
+        [
+          "2023-09-22",
+          0.3863
+        ],
+        [
+          "2023-10-09",
+          0.3886
+        ],
+        [
+          "2023-10-16",
+          0.3814
+        ],
+        [
+          "2023-10-23",
+          0.3794
+        ],
+        [
+          "2023-10-30",
+          0.3964
+        ],
+        [
+          "2023-11-06",
+          0.4089
+        ],
+        [
+          "2023-11-13",
+          0.4031
+        ],
+        [
+          "2023-11-17",
+          0.3987
+        ],
+        [
+          "2023-11-24",
+          0.3844
+        ],
+        [
+          "2023-12-01",
+          0.3834
+        ],
+        [
+          "2023-12-08",
+          0.3812
+        ],
+        [
+          "2023-12-15",
+          0.3696
+        ],
+        [
+          "2023-12-22",
+          0.3694
+        ],
+        [
+          "2023-12-28",
+          0.3802
+        ],
+        [
+          "2024-01-05",
+          0.3482
+        ],
+        [
+          "2024-01-12",
+          0.35
+        ],
+        [
+          "2024-01-19",
+          0.3471
+        ],
+        [
+          "2024-01-26",
+          0.3265
+        ],
+        [
+          "2024-02-02",
+          0.3085
+        ],
+        [
+          "2024-02-08",
+          0.3293
+        ],
+        [
+          "2024-02-23",
+          0.3214
+        ],
+        [
+          "2024-03-01",
+          0.3369
+        ],
+        [
+          "2024-03-08",
+          0.3272
+        ],
+        [
+          "2024-03-15",
+          0.3508
+        ],
+        [
+          "2024-03-22",
+          0.3495
+        ],
+        [
+          "2024-03-28",
+          0.3393
+        ],
+        [
+          "2024-04-08",
+          0.3309
+        ],
+        [
+          "2024-04-15",
+          0.3215
+        ],
+        [
+          "2024-04-22",
+          0.3129
+        ],
+        [
+          "2024-04-29",
+          0.3435
+        ],
+        [
+          "2024-05-09",
+          0.3391
+        ],
+        [
+          "2024-05-15",
+          0.3271
+        ],
+        [
+          "2024-05-22",
+          0.3263
+        ],
+        [
+          "2024-05-29",
+          0.3168
+        ],
+        [
+          "2024-06-05",
+          0.3279
+        ],
+        [
+          "2024-06-13",
+          0.3215
+        ],
+        [
+          "2024-06-20",
+          0.3251
+        ],
+        [
+          "2024-06-27",
+          0.3193
+        ],
+        [
+          "2024-07-03",
+          0.3063
+        ],
+        [
+          "2024-07-10",
+          0.3131
+        ],
+        [
+          "2024-07-17",
+          0.3245
+        ],
+        [
+          "2024-07-24",
+          0.3253
+        ],
+        [
+          "2024-07-31",
+          0.33
+        ],
+        [
+          "2024-08-07",
+          0.322
+        ],
+        [
+          "2024-08-13",
+          0.317
+        ],
+        [
+          "2024-08-20",
+          0.3089
+        ],
+        [
+          "2024-08-27",
+          0.3045
+        ],
+        [
+          "2024-09-03",
+          0.3158
+        ],
+        [
+          "2024-09-10",
+          0.321
+        ],
+        [
+          "2024-09-19",
+          0.3245
+        ],
+        [
+          "2024-09-25",
+          0.3223
+        ],
+        [
+          "2024-10-09",
+          0.4291
+        ],
+        [
+          "2024-10-16",
+          0.3726
+        ],
+        [
+          "2024-10-23",
+          0.4055
+        ],
+        [
+          "2024-10-30",
+          0.4029
+        ],
+        [
+          "2024-11-06",
+          0.4153
+        ],
+        [
+          "2024-11-12",
+          0.441
+        ],
+        [
+          "2024-11-19",
+          0.4141
+        ],
+        [
+          "2024-11-26",
+          0.404
+        ],
+        [
+          "2024-12-03",
+          0.4101
+        ],
+        [
+          "2024-12-10",
+          0.4072
+        ],
+        [
+          "2024-12-17",
+          0.3975
+        ],
+        [
+          "2024-12-23",
+          0.3996
+        ],
+        [
+          "2024-12-30",
+          0.3931
+        ],
+        [
+          "2025-01-07",
+          0.3736
+        ],
+        [
+          "2025-01-14",
+          0.3909
+        ],
+        [
+          "2025-01-21",
+          0.3989
+        ],
+        [
+          "2025-02-05",
+          0.3899
+        ],
+        [
+          "2025-02-12",
+          0.4099
+        ],
+        [
+          "2025-02-18",
+          0.4104
+        ],
+        [
+          "2025-02-25",
+          0.4287
+        ],
+        [
+          "2025-03-04",
+          0.4128
+        ],
+        [
+          "2025-03-11",
+          0.4092
+        ],
+        [
+          "2025-03-18",
+          0.4086
+        ],
+        [
+          "2025-03-25",
+          0.3909
+        ],
+        [
+          "2025-03-31",
+          0.389
+        ],
+        [
+          "2025-04-08",
+          0.3504
+        ],
+        [
+          "2025-04-15",
+          0.3597
+        ],
+        [
+          "2025-04-22",
+          0.3574
+        ],
+        [
+          "2025-04-29",
+          0.3593
+        ],
+        [
+          "2025-05-09",
+          0.371
+        ],
+        [
+          "2025-05-15",
+          0.3724
+        ],
+        [
+          "2025-05-22",
+          0.3706
+        ],
+        [
+          "2025-05-29",
+          0.3699
+        ],
+        [
+          "2025-06-06",
+          0.3743
+        ],
+        [
+          "2025-06-13",
+          0.3773
+        ],
+        [
+          "2025-06-20",
+          0.3726
+        ],
+        [
+          "2025-06-26",
+          0.3883
+        ],
+        [
+          "2025-07-03",
+          0.394
+        ],
+        [
+          "2025-07-10",
+          0.3914
+        ],
+        [
+          "2025-07-17",
+          0.4135
+        ],
+        [
+          "2025-07-24",
+          0.4136
+        ],
+        [
+          "2025-07-31",
+          0.4245
+        ],
+        [
+          "2025-08-06",
+          0.421
+        ],
+        [
+          "2025-08-13",
+          0.4463
+        ],
+        [
+          "2025-08-20",
+          0.4674
+        ],
+        [
+          "2025-08-27",
+          0.4922
+        ],
+        [
+          "2025-09-03",
+          0.5276
+        ],
+        [
+          "2025-09-10",
+          0.5244
+        ],
+        [
+          "2025-09-17",
+          0.5699
+        ],
+        [
+          "2025-09-23",
+          0.5711
+        ],
+        [
+          "2025-09-30",
+          0.593
+        ],
+        [
+          "2025-10-15",
+          0.5384
+        ],
+        [
+          "2025-10-22",
+          0.5419
+        ],
+        [
+          "2025-10-29",
+          0.588
+        ],
+        [
+          "2025-11-05",
+          0.5532
+        ],
+        [
+          "2025-11-11",
+          0.542
+        ],
+        [
+          "2025-11-18",
+          0.5423
+        ],
+        [
+          "2025-11-25",
+          0.5367
+        ],
+        [
+          "2025-12-02",
+          0.5499
+        ],
+        [
+          "2025-12-09",
+          0.586
+        ],
+        [
+          "2025-12-16",
+          0.5673
+        ],
+        [
+          "2025-12-22",
+          0.5848
+        ],
+        [
+          "2025-12-29",
+          0.5857
+        ],
+        [
+          "2026-01-07",
+          0.5953
+        ],
+        [
+          "2026-01-14",
+          0.6032
+        ],
+        [
+          "2026-01-21",
+          0.5909
+        ],
+        [
+          "2026-01-28",
+          0.5844
+        ],
+        [
+          "2026-02-03",
+          0.5976
+        ],
+        [
+          "2026-02-10",
+          0.5795
+        ],
+        [
+          "2026-02-25",
+          0.5799
+        ],
+        [
+          "2026-03-04",
+          0.5404
+        ],
+        [
+          "2026-03-11",
+          0.5672
+        ],
+        [
+          "2026-03-18",
+          0.5737
+        ],
+        [
+          "2026-03-24",
+          0.5692
+        ],
+        [
+          "2026-03-31",
+          0.556
+        ],
+        [
+          "2026-04-08",
+          0.5849
+        ],
+        [
+          "2026-04-15",
+          0.6144
+        ],
+        [
+          "2026-04-22",
+          0.6524
+        ],
+        [
+          "2026-04-29",
+          0.6266
+        ],
+        [
+          "2026-05-11",
+          0.6793
+        ],
+        [
+          "2026-05-15",
+          0.6917
+        ],
+        [
+          "2026-05-22",
+          0.7103
+        ],
+        [
+          "2026-05-29",
+          0.7238
+        ],
+        [
+          "2026-06-05",
+          0.6963
+        ],
+        [
+          "2026-06-12",
+          0.678
+        ],
+        [
+          "2026-06-22",
+          0.8113
+        ],
+        [
+          "2026-06-26",
+          0.8247
+        ],
+        [
+          "2026-07-03",
+          0.772
+        ],
+        [
+          "2026-07-10",
+          0.7413
+        ],
+        [
+          "2026-07-17",
+          0.6491
+        ],
+        [
+          "2026-07-24",
+          0.6441
+        ],
+        [
+          "2026-07-31",
+          0.6004
+        ],
+        [
+          "2026-08-06",
+          0.6376
+        ],
+        [
+          "2026-08-13",
+          0.6563
+        ],
+        [
+          "2026-08-20",
+          0.6259
+        ],
+        [
+          "2026-08-27",
+          0.6119
+        ],
+        [
+          "2026-09-03",
+          0.5878
+        ],
+        [
+          "2026-09-10",
+          0.5881
+        ],
+        [
+          "2026-09-16",
+          0.6017
+        ],
+        [
+          "2026-09-23",
+          0.6163
+        ],
+        [
+          "2026-10-08",
+          0.5466
+        ],
+        [
+          "2026-10-15",
+          0.5028
+        ],
+        [
+          "2026-10-22",
+          0.4767
+        ],
+        [
+          "2026-10-29",
+          0.4539
+        ],
+        [
+          "2026-11-04",
+          0.4552
+        ],
+        [
+          "2026-11-11",
+          0.4655
+        ],
+        [
+          "2026-11-18",
+          0.4147
+        ],
+        [
+          "2026-11-25",
+          0.4026
+        ],
+        [
+          "2026-12-02",
+          0.4545
+        ],
+        [
+          "2026-12-15",
+          0.4155
         ]
       ]
     },
@@ -10181,17 +10188,17 @@
         24.61
       ],
       "live": {
-        "last": 24.61,
-        "chg": 1.36,
-        "chg_pct": 5.85,
-        "prev_close": 23.25,
-        "at": "4:15 PM EST",
+        "last": 24.87,
+        "chg": 0.26,
+        "chg_pct": 1.06,
+        "prev_close": 24.61,
+        "at": "11:15 AM EST",
         "label": "警惕",
         "zone": [
           20,
           30
         ],
-        "pct": 84.6,
+        "pct": 85.6,
         "source": "CNBC 报价（quote.cnbc.com，CORS 开放，前端每分钟直连）"
       },
       "source": "CBOE 官方 VIX_History.csv（日频收盘，1990 起）"
@@ -15725,10 +15732,10 @@
         {
           "d": "2026-12-15",
           "o": 10690.6,
-          "c": 10704.92,
-          "h": 10751.46,
+          "c": 10771.87,
+          "h": 10816.48,
           "l": 10637.37,
-          "ma": 13725.5
+          "ma": 13725.77
         }
       ],
       "swing_low": {
@@ -15769,11 +15776,11 @@
           "price": 16374.02
         }
       ],
-      "cur": 10704.92,
+      "cur": 10771.87,
       "cur_date": "2026-12-15",
       "ma_n": 250,
-      "ma_last": 13725.5,
-      "ma_pct": -22.01,
+      "ma_last": 13725.77,
+      "ma_pct": -21.52,
       "resistance": {
         "pct": 0.382,
         "price": 11003.36
@@ -21310,10 +21317,10 @@
         {
           "d": "2026-12-15",
           "o": 2307.7,
-          "c": 2309.35,
-          "h": 2322.48,
+          "c": 2329.16,
+          "h": 2339.42,
           "l": 2289.03,
-          "ma": 3321.51
+          "ma": 3321.59
         }
       ],
       "swing_low": {
@@ -21354,11 +21361,11 @@
           "price": 4380.41
         }
       ],
-      "cur": 2309.35,
+      "cur": 2329.16,
       "cur_date": "2026-12-15",
       "ma_n": 250,
-      "ma_last": 3321.51,
-      "ma_pct": -30.47,
+      "ma_last": 3321.59,
+      "ma_pct": -29.88,
       "resistance": {
         "pct": 0.382,
         "price": 2589.8
@@ -26895,10 +26902,10 @@
         {
           "d": "2026-12-15",
           "o": 1317.15,
-          "c": 1341.51,
+          "c": 1343.8,
           "h": 1355.27,
           "l": 1316.9,
-          "ma": 1530.93
+          "ma": 1530.94
         }
       ],
       "swing_low": {
@@ -26939,11 +26946,11 @@
           "price": 2255.25
         }
       ],
-      "cur": 1341.51,
+      "cur": 1343.8,
       "cur_date": "2026-12-15",
       "ma_n": 250,
-      "ma_last": 1530.93,
-      "ma_pct": -12.37,
+      "ma_last": 1530.94,
+      "ma_pct": -12.22,
       "resistance": {
         "pct": 0.5,
         "price": 1445.49
@@ -32480,10 +32487,10 @@
         {
           "d": "2026-12-15",
           "o": 2266.63,
-          "c": 2262.74,
-          "h": 2276.86,
+          "c": 2285.58,
+          "h": 2296.8,
           "l": 2242.8,
-          "ma": 3488.56
+          "ma": 3488.65
         }
       ],
       "swing_low": {
@@ -32524,11 +32531,11 @@
           "price": 4715.43
         }
       ],
-      "cur": 2262.74,
+      "cur": 2285.58,
       "cur_date": "2026-12-15",
       "ma_n": 250,
-      "ma_last": 3488.56,
-      "ma_pct": -35.14,
+      "ma_last": 3488.65,
+      "ma_pct": -34.49,
       "resistance": {
         "pct": 0.382,
         "price": 2673.74
@@ -32540,68 +32547,68 @@
     }
   ],
   "zhulong": {
-    "as_of": "20261215",
+    "as_of": "20261216",
     "empty": false,
     "market": {
-      "zt": 30,
-      "zb": 27,
-      "dt": 20,
-      "max_lbc": 5
+      "zt": 40,
+      "zb": 28,
+      "dt": 31,
+      "max_lbc": 3
     },
     "concepts": [
       {
-        "name": "机器人执行器",
-        "code": "BK1145",
-        "chg": 1.88
+        "name": "高带宽内存",
+        "code": "BK1152",
+        "chg": 2.49
       },
       {
-        "name": "昨日打二板以上表现",
-        "code": "BK1645",
-        "chg": 1.82
+        "name": "机器人执行器",
+        "code": "BK1145",
+        "chg": 1.98
+      },
+      {
+        "name": "光刻机",
+        "code": "BK0884",
+        "chg": 1.69
       },
       {
         "name": "历史新高",
         "code": "BK1675",
-        "chg": 1.8
+        "chg": 1.67
       },
       {
-        "name": "同步磁阻电机",
-        "code": "BK1131",
-        "chg": 1.43
+        "name": "中芯概念",
+        "code": "BK0935",
+        "chg": 1.66
       },
       {
-        "name": "PLC概念",
-        "code": "BK1119",
-        "chg": 1.19
+        "name": "百元股",
+        "code": "BK1059",
+        "chg": 1.62
       },
       {
         "name": "减速器",
         "code": "BK1100",
-        "chg": 1.18
+        "chg": 1.59
       },
       {
-        "name": "昨日首板",
-        "code": "BK1630",
-        "chg": 1.13
-      },
-      {
-        "name": "举牌",
-        "code": "BK0685",
-        "chg": 0.81
+        "name": "智能音箱",
+        "code": "BK1766",
+        "chg": 1.57
       }
     ],
     "themes": [
       {
-        "name": "电机Ⅱ",
-        "count": 3,
-        "max_lbc": 5,
-        "leader": "华新精科"
-      },
-      {
         "name": "半导体",
-        "count": 3,
+        "count": 5,
         "max_lbc": 1,
         "leader": "电科芯片"
+      },
+      {
+        "name": "房地产开",
+        "count": 3,
+        "max_lbc": 2,
+        "leader": "首开股份"
       },
       {
         "name": "汽车零部",
@@ -32610,10 +32617,28 @@
         "leader": "浙江荣泰"
       },
       {
+        "name": "电机Ⅱ",
+        "count": 3,
+        "max_lbc": 1,
+        "leader": "兆威机电"
+      },
+      {
         "name": "电力",
         "count": 2,
         "max_lbc": 3,
         "leader": "大连热电"
+      },
+      {
+        "name": "小家电",
+        "count": 2,
+        "max_lbc": 2,
+        "leader": "利仁科技"
+      },
+      {
+        "name": "乘用车",
+        "count": 2,
+        "max_lbc": 2,
+        "leader": "海马汽车"
       },
       {
         "name": "自动化设",
@@ -32640,24 +32665,6 @@
         "leader": "贵州燃气"
       },
       {
-        "name": "小家电",
-        "count": 1,
-        "max_lbc": 2,
-        "leader": "利仁科技"
-      },
-      {
-        "name": "房地产开",
-        "count": 1,
-        "max_lbc": 2,
-        "leader": "首开股份"
-      },
-      {
-        "name": "乘用车",
-        "count": 1,
-        "max_lbc": 2,
-        "leader": "海马汽车"
-      },
-      {
         "name": "装修建材",
         "count": 1,
         "max_lbc": 2,
@@ -32668,6 +32675,12 @@
         "count": 1,
         "max_lbc": 2,
         "leader": "中恒电气"
+      },
+      {
+        "name": "一般零售",
+        "count": 1,
+        "max_lbc": 1,
+        "leader": "南宁百货"
       },
       {
         "name": "商用车",
@@ -32688,6 +32701,12 @@
         "leader": "镇海股份"
       },
       {
+        "name": "煤炭开采",
+        "count": 1,
+        "max_lbc": 1,
+        "leader": "大有能源"
+      },
+      {
         "name": "纺织制造",
         "count": 1,
         "max_lbc": 1,
@@ -32704,38 +32723,33 @@
         "count": 1,
         "max_lbc": 1,
         "leader": "上海洗霸"
+      },
+      {
+        "name": "塑料",
+        "count": 1,
+        "max_lbc": 1,
+        "leader": "福莱新材"
+      },
+      {
+        "name": "环保设备",
+        "count": 1,
+        "max_lbc": 1,
+        "leader": "法尔胜"
       }
     ],
     "dragon": [
-      {
-        "code": "603370",
-        "name": "华新精科",
-        "price": 36.58,
-        "chg": 10.02,
-        "hs": 23.88,
-        "hybk": "电机Ⅱ",
-        "lbc": 5,
-        "ct": 5,
-        "zbc": 0,
-        "fund": "4102万",
-        "amount": "7.09亿",
-        "fbt": "10:48",
-        "zf": null,
-        "label": "5连板",
-        "cycle": ""
-      },
       {
         "code": "600719",
         "name": "大连热电",
         "price": 7.46,
         "chg": 10.03,
-        "hs": 2.54,
+        "hs": 2.77,
         "hybk": "电力",
         "lbc": 3,
         "ct": 3,
         "zbc": 0,
-        "fund": "1.46亿",
-        "amount": "7654万",
+        "fund": "1.08亿",
+        "amount": "8350万",
         "fbt": "09:25",
         "zf": null,
         "label": "3连板",
@@ -32746,13 +32760,13 @@
         "name": "中旗新材",
         "price": 29.71,
         "chg": 10.0,
-        "hs": 10.43,
+        "hs": 11.25,
         "hybk": "装修建材",
         "lbc": 2,
         "ct": 3,
-        "zbc": 2,
-        "fund": "3983万",
-        "amount": "5.29亿",
+        "zbc": 3,
+        "fund": "2491万",
+        "amount": "5.73亿",
         "fbt": "10:12",
         "zf": null,
         "label": "2连板",
@@ -32763,13 +32777,13 @@
         "name": "利仁科技",
         "price": 40.67,
         "chg": 10.01,
-        "hs": 1.19,
+        "hs": 1.3,
         "hybk": "小家电",
         "lbc": 2,
         "ct": 2,
         "zbc": 0,
-        "fund": "4859万",
-        "amount": "2293万",
+        "fund": "4564万",
+        "amount": "2513万",
         "fbt": "09:30",
         "zf": null,
         "label": "2连板",
@@ -32780,13 +32794,13 @@
         "name": "首开股份",
         "price": 2.88,
         "chg": 9.92,
-        "hs": 2.55,
+        "hs": 2.62,
         "hybk": "房地产开",
         "lbc": 2,
         "ct": 2,
         "zbc": 0,
-        "fund": "1.46亿",
-        "amount": "1.89亿",
+        "fund": "9732万",
+        "amount": "1.94亿",
         "fbt": "09:30",
         "zf": null,
         "label": "2连板",
@@ -32797,13 +32811,13 @@
         "name": "海马汽车",
         "price": 3.41,
         "chg": 10.0,
-        "hs": 10.26,
+        "hs": 10.46,
         "hybk": "乘用车",
         "lbc": 2,
         "ct": 2,
         "zbc": 1,
-        "fund": "1.18亿",
-        "amount": "5.62亿",
+        "fund": "5989万",
+        "amount": "5.73亿",
         "fbt": "09:30",
         "zf": null,
         "label": "2连板",
@@ -32814,13 +32828,13 @@
         "name": "中恒电气",
         "price": 26.0,
         "chg": 9.98,
-        "hs": 13.86,
+        "hs": 14.41,
         "hybk": "其他电源",
         "lbc": 2,
         "ct": 2,
         "zbc": 0,
-        "fund": "3.17亿",
-        "amount": "19.52亿",
+        "fund": "1.51亿",
+        "amount": "20.32亿",
         "fbt": "11:19",
         "zf": null,
         "label": "2连板",
@@ -32829,17 +32843,34 @@
     ],
     "first": [
       {
+        "code": "600712",
+        "name": "南宁百货",
+        "price": 5.52,
+        "chg": 9.96,
+        "hs": 19.34,
+        "hybk": "一般零售",
+        "lbc": 1,
+        "ct": 4,
+        "zbc": 1,
+        "fund": "1137万",
+        "amount": "5.63亿",
+        "fbt": "09:31",
+        "zf": null,
+        "label": "首板",
+        "cycle": "6天4板"
+      },
+      {
         "code": "600877",
         "name": "电科芯片",
         "price": 11.32,
         "chg": 10.01,
-        "hs": 2.41,
+        "hs": 2.52,
         "hybk": "半导体",
         "lbc": 1,
         "ct": 1,
         "zbc": 0,
-        "fund": "1.99亿",
-        "amount": "3.20亿",
+        "fund": "1.01亿",
+        "amount": "3.35亿",
         "fbt": "09:31",
         "zf": null,
         "label": "首板",
@@ -32850,13 +32881,13 @@
         "name": "汉马科技",
         "price": 3.16,
         "chg": 10.1,
-        "hs": 2.3,
+        "hs": 2.5,
         "hybk": "商用车",
         "lbc": 1,
         "ct": 1,
         "zbc": 1,
-        "fund": "9864万",
-        "amount": "1.04亿",
+        "fund": "6149万",
+        "amount": "1.14亿",
         "fbt": "09:31",
         "zf": null,
         "label": "首板",
@@ -32867,13 +32898,13 @@
         "name": "华之杰",
         "price": 34.1,
         "chg": 10.0,
-        "hs": 8.55,
+        "hs": 8.84,
         "hybk": "通用设备",
         "lbc": 1,
         "ct": 1,
         "zbc": 2,
-        "fund": "7875万",
-        "amount": "1.04亿",
+        "fund": "1713万",
+        "amount": "1.07亿",
         "fbt": "09:42",
         "zf": null,
         "label": "首板",
@@ -32884,13 +32915,13 @@
         "name": "浙江荣泰",
         "price": 61.86,
         "chg": 9.99,
-        "hs": 4.59,
+        "hs": 4.83,
         "hybk": "汽车零部",
         "lbc": 1,
         "ct": 1,
         "zbc": 0,
-        "fund": "2.24亿",
-        "amount": "13.06亿",
+        "fund": "1.11亿",
+        "amount": "13.75亿",
         "fbt": "09:42",
         "zf": null,
         "label": "首板",
@@ -32901,31 +32932,14 @@
         "name": "华昌达",
         "price": 4.13,
         "chg": 20.06,
-        "hs": 8.61,
+        "hs": 9.01,
         "hybk": "自动化设",
         "lbc": 1,
         "ct": 1,
         "zbc": 2,
-        "fund": "1.18亿",
-        "amount": "4.86亿",
+        "fund": "3883万",
+        "amount": "5.09亿",
         "fbt": "09:43",
-        "zf": null,
-        "label": "首板",
-        "cycle": ""
-      },
-      {
-        "code": "003021",
-        "name": "兆威机电",
-        "price": 99.88,
-        "chg": 10.0,
-        "hs": 4.15,
-        "hybk": "电机Ⅱ",
-        "lbc": 1,
-        "ct": 1,
-        "zbc": 0,
-        "fund": "3.93亿",
-        "amount": "8.32亿",
-        "fbt": "09:44",
         "zf": null,
         "label": "首板",
         "cycle": ""
@@ -32935,13 +32949,30 @@
         "name": "新筑股份",
         "price": 5.64,
         "chg": 9.94,
-        "hs": 3.68,
+        "hs": 4.45,
         "hybk": "电力",
         "lbc": 1,
         "ct": 1,
-        "zbc": 7,
-        "fund": "3424万",
-        "amount": "1.57亿",
+        "zbc": 8,
+        "fund": "2991万",
+        "amount": "1.90亿",
+        "fbt": "09:44",
+        "zf": null,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "003021",
+        "name": "兆威机电",
+        "price": 99.88,
+        "chg": 10.0,
+        "hs": 4.37,
+        "hybk": "电机Ⅱ",
+        "lbc": 1,
+        "ct": 1,
+        "zbc": 0,
+        "fund": "1.32亿",
+        "amount": "8.77亿",
         "fbt": "09:44",
         "zf": null,
         "label": "首板",
@@ -32952,13 +32983,13 @@
         "name": "巨轮智能",
         "price": 5.1,
         "chg": 9.91,
-        "hs": 9.38,
+        "hs": 9.89,
         "hybk": "专用设备",
         "lbc": 1,
         "ct": 1,
         "zbc": 1,
-        "fund": "6.33亿",
-        "amount": "10.38亿",
+        "fund": "1.41亿",
+        "amount": "10.95亿",
         "fbt": "09:45",
         "zf": null,
         "label": "首板",
@@ -32969,13 +33000,13 @@
         "name": "镇海股份",
         "price": 10.98,
         "chg": 10.02,
-        "hs": 4.74,
+        "hs": 4.83,
         "hybk": "专业工程",
         "lbc": 1,
         "ct": 1,
         "zbc": 0,
-        "fund": "9264万",
-        "amount": "1.22亿",
+        "fund": "7587万",
+        "amount": "1.24亿",
         "fbt": "09:50",
         "zf": null,
         "label": "首板",
@@ -32986,14 +33017,31 @@
         "name": "紫竹高科",
         "price": 21.51,
         "chg": 10.03,
-        "hs": 9.92,
+        "hs": 10.78,
         "hybk": "电池",
         "lbc": 1,
         "ct": 1,
         "zbc": 0,
-        "fund": "1.36亿",
-        "amount": "2.96亿",
+        "fund": "2672万",
+        "amount": "3.22亿",
         "fbt": "09:54",
+        "zf": null,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "600403",
+        "name": "大有能源",
+        "price": 5.94,
+        "chg": 10.0,
+        "hs": 5.41,
+        "hybk": "煤炭开采",
+        "lbc": 1,
+        "ct": 1,
+        "zbc": 1,
+        "fund": "5635万",
+        "amount": "7.48亿",
+        "fbt": "09:55",
         "zf": null,
         "label": "首板",
         "cycle": ""
@@ -33003,13 +33051,13 @@
         "name": "兴业科技",
         "price": 17.15,
         "chg": 10.01,
-        "hs": 4.36,
+        "hs": 4.45,
         "hybk": "纺织制造",
         "lbc": 1,
         "ct": 1,
         "zbc": 0,
-        "fund": "7680万",
-        "amount": "2.13亿",
+        "fund": "6521万",
+        "amount": "2.18亿",
         "fbt": "09:57",
         "zf": null,
         "label": "首板",
@@ -33020,13 +33068,13 @@
         "name": "贵州燃气",
         "price": 6.15,
         "chg": 10.02,
-        "hs": 3.36,
+        "hs": 3.67,
         "hybk": "燃气Ⅱ",
         "lbc": 1,
         "ct": 1,
         "zbc": 0,
-        "fund": "1.81亿",
-        "amount": "2.32亿",
+        "fund": "5918万",
+        "amount": "2.54亿",
         "fbt": "09:58",
         "zf": null,
         "label": "首板",
@@ -33037,13 +33085,13 @@
         "name": "尚水智能",
         "price": 58.68,
         "chg": 20.0,
-        "hs": 36.89,
+        "hs": 37.77,
         "hybk": "电池",
         "lbc": 1,
         "ct": 1,
         "zbc": 1,
-        "fund": "1.19亿",
-        "amount": "4.37亿",
+        "fund": "5861万",
+        "amount": "4.48亿",
         "fbt": "10:00",
         "zf": null,
         "label": "首板",
@@ -33054,13 +33102,13 @@
         "name": "春兰股份",
         "price": 4.55,
         "chg": 9.9,
-        "hs": 6.91,
+        "hs": 7.77,
         "hybk": "白色家电",
         "lbc": 1,
         "ct": 1,
         "zbc": 1,
-        "fund": "2021万",
-        "amount": "1.60亿",
+        "fund": "280万",
+        "amount": "1.81亿",
         "fbt": "10:00",
         "zf": null,
         "label": "首板",
@@ -33071,13 +33119,13 @@
         "name": "上海洗霸",
         "price": 46.16,
         "chg": 10.01,
-        "hs": 7.75,
+        "hs": 8.84,
         "hybk": "环境治理",
         "lbc": 1,
         "ct": 1,
-        "zbc": 0,
-        "fund": "1.44亿",
-        "amount": "6.06亿",
+        "zbc": 1,
+        "fund": "4495万",
+        "amount": "6.94亿",
         "fbt": "10:05",
         "zf": null,
         "label": "首板",
@@ -33088,13 +33136,13 @@
         "name": "德龙汇能",
         "price": 20.53,
         "chg": 10.02,
-        "hs": 5.8,
+        "hs": 5.94,
         "hybk": "燃气Ⅱ",
         "lbc": 1,
         "ct": 1,
         "zbc": 1,
-        "fund": "7480万",
-        "amount": "4.10亿",
+        "fund": "5068万",
+        "amount": "4.20亿",
         "fbt": "10:06",
         "zf": null,
         "label": "首板",
@@ -33105,13 +33153,13 @@
         "name": "快克智能",
         "price": 41.42,
         "chg": 10.01,
-        "hs": 8.03,
+        "hs": 8.51,
         "hybk": "自动化设",
         "lbc": 1,
         "ct": 3,
         "zbc": 1,
-        "fund": "2.08亿",
-        "amount": "10.40亿",
+        "fund": "2909万",
+        "amount": "11.05亿",
         "fbt": "10:08",
         "zf": null,
         "label": "首板",
@@ -33122,30 +33170,47 @@
         "name": "上海贝岭",
         "price": 25.54,
         "chg": 9.99,
-        "hs": 6.85,
+        "hs": 7.36,
         "hybk": "半导体",
         "lbc": 1,
         "ct": 1,
         "zbc": 0,
-        "fund": "5.12亿",
-        "amount": "11.85亿",
+        "fund": "1.49亿",
+        "amount": "12.78亿",
         "fbt": "10:09",
         "zf": null,
         "label": "首板",
         "cycle": ""
       },
       {
+        "code": "600658",
+        "name": "电子城",
+        "price": 4.17,
+        "chg": 10.03,
+        "hs": 10.26,
+        "hybk": "房地产开",
+        "lbc": 1,
+        "ct": 3,
+        "zbc": 3,
+        "fund": "687万",
+        "amount": "4.62亿",
+        "fbt": "10:17",
+        "zf": null,
+        "label": "首板",
+        "cycle": "4天3板"
+      },
+      {
         "code": "000559",
         "name": "万向钱潮",
         "price": 12.09,
         "chg": 10.01,
-        "hs": 4.59,
+        "hs": 4.75,
         "hybk": "汽车零部",
         "lbc": 1,
         "ct": 1,
         "zbc": 0,
-        "fund": "6.19亿",
-        "amount": "17.57亿",
+        "fund": "1.03亿",
+        "amount": "18.25亿",
         "fbt": "10:25",
         "zf": null,
         "label": "首板",
@@ -33156,13 +33221,13 @@
         "name": "大港股份",
         "price": 14.07,
         "chg": 10.01,
-        "hs": 9.52,
+        "hs": 10.26,
         "hybk": "半导体",
         "lbc": 1,
         "ct": 1,
         "zbc": 0,
-        "fund": "3.44亿",
-        "amount": "7.52亿",
+        "fund": "6468万",
+        "amount": "8.12亿",
         "fbt": "10:27",
         "zf": null,
         "label": "首板",
@@ -33173,14 +33238,31 @@
         "name": "中重科技",
         "price": 8.93,
         "chg": 9.98,
-        "hs": 3.41,
+        "hs": 3.54,
         "hybk": "专用设备",
         "lbc": 1,
         "ct": 1,
         "zbc": 2,
-        "fund": "8815万",
-        "amount": "1.84亿",
+        "fund": "3482万",
+        "amount": "1.91亿",
         "fbt": "10:34",
+        "zf": null,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "605488",
+        "name": "福莱新材",
+        "price": 55.35,
+        "chg": 10.0,
+        "hs": 14.92,
+        "hybk": "塑料",
+        "lbc": 1,
+        "ct": 1,
+        "zbc": 2,
+        "fund": "8497万",
+        "amount": "23.67亿",
+        "fbt": "10:39",
         "zf": null,
         "label": "首板",
         "cycle": ""
@@ -33190,13 +33272,13 @@
         "name": "铁流股份",
         "price": 23.0,
         "chg": 10.0,
-        "hs": 4.66,
+        "hs": 4.96,
         "hybk": "汽车零部",
         "lbc": 1,
         "ct": 1,
         "zbc": 1,
-        "fund": "7680万",
-        "amount": "2.32亿",
+        "fund": "5026万",
+        "amount": "2.48亿",
         "fbt": "10:47",
         "zf": null,
         "label": "首板",
@@ -33207,14 +33289,133 @@
         "name": "通达动力",
         "price": 14.67,
         "chg": 9.97,
-        "hs": 7.6,
+        "hs": 8.56,
         "hybk": "电机Ⅱ",
         "lbc": 1,
         "ct": 1,
         "zbc": 2,
-        "fund": "6877万",
-        "amount": "1.76亿",
+        "fund": "2046万",
+        "amount": "1.99亿",
         "fbt": "10:48",
+        "zf": null,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "002133",
+        "name": "广宇集团",
+        "price": 2.52,
+        "chg": 10.04,
+        "hs": 3.54,
+        "hybk": "房地产开",
+        "lbc": 1,
+        "ct": 1,
+        "zbc": 0,
+        "fund": "2939万",
+        "amount": "6658万",
+        "fbt": "13:00",
+        "zf": null,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "301502",
+        "name": "华阳智能",
+        "price": 62.92,
+        "chg": 20.01,
+        "hs": 27.86,
+        "hybk": "电机Ⅱ",
+        "lbc": 1,
+        "ct": 1,
+        "zbc": 0,
+        "fund": "3297万",
+        "amount": "3.76亿",
+        "fbt": "13:06",
+        "zf": null,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "601127",
+        "name": "赛力斯",
+        "price": 45.38,
+        "chg": 10.01,
+        "hs": 3.6,
+        "hybk": "乘用车",
+        "lbc": 1,
+        "ct": 1,
+        "zbc": 1,
+        "fund": "2.30亿",
+        "amount": "24.85亿",
+        "fbt": "13:09",
+        "zf": null,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "605555",
+        "name": "德昌股份",
+        "price": 11.96,
+        "chg": 10.03,
+        "hs": 2.11,
+        "hybk": "小家电",
+        "lbc": 1,
+        "ct": 1,
+        "zbc": 0,
+        "fund": "3404万",
+        "amount": "1.17亿",
+        "fbt": "13:12",
+        "zf": null,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "603316",
+        "name": "诚邦股份",
+        "price": 12.82,
+        "chg": 10.04,
+        "hs": 15.77,
+        "hybk": "半导体",
+        "lbc": 1,
+        "ct": 4,
+        "zbc": 0,
+        "fund": "6500万",
+        "amount": "4.81亿",
+        "fbt": "13:45",
+        "zf": null,
+        "label": "首板",
+        "cycle": "6天4板"
+      },
+      {
+        "code": "000890",
+        "name": "法尔胜",
+        "price": 6.47,
+        "chg": 10.03,
+        "hs": 20.31,
+        "hybk": "环保设备",
+        "lbc": 1,
+        "ct": 1,
+        "zbc": 0,
+        "fund": "3581万",
+        "amount": "5.21亿",
+        "fbt": "13:46",
+        "zf": null,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "600641",
+        "name": "先导基电",
+        "price": 33.21,
+        "chg": 10.0,
+        "hs": 10.69,
+        "hybk": "半导体",
+        "lbc": 1,
+        "ct": 1,
+        "zbc": 3,
+        "fund": "1.54亿",
+        "amount": "31.42亿",
+        "fbt": "13:53",
         "zf": null,
         "label": "首板",
         "cycle": ""
@@ -33224,168 +33425,168 @@
       {
         "code": "000715",
         "name": "中兴商业",
-        "price": 5.35,
-        "chg": 3.68,
-        "hs": 10.82,
+        "price": 5.43,
+        "chg": 5.23,
+        "hs": 15.65,
         "hybk": "一般零售",
         "lbc": 0,
         "ct": 0,
-        "zbc": 2,
+        "zbc": 5,
         "fund": "—",
-        "amount": "2.94亿",
+        "amount": "4.24亿",
         "fbt": "09:25",
-        "zf": 7.75,
+        "zf": 8.72,
         "label": "首板",
         "cycle": ""
       },
       {
         "code": "002467",
         "name": "二六三",
-        "price": 6.32,
-        "chg": 9.15,
-        "hs": 20.06,
+        "price": 6.15,
+        "chg": 6.22,
+        "hs": 34.01,
         "hybk": "通信服务",
         "lbc": 0,
         "ct": 4,
         "zbc": 3,
         "fund": "—",
-        "amount": "17.45亿",
+        "amount": "29.15亿",
         "fbt": "09:25",
-        "zf": 2.07,
+        "zf": 7.6,
         "label": "首板",
         "cycle": "6天4板"
       },
       {
         "code": "600396",
         "name": "华电辽能",
-        "price": 10.27,
-        "chg": 1.38,
-        "hs": 16.59,
+        "price": 10.06,
+        "chg": -0.69,
+        "hs": 20.08,
         "hybk": "电力",
         "lbc": 0,
         "ct": 2,
         "zbc": 1,
         "fund": "—",
-        "amount": "25.76亿",
+        "amount": "30.96亿",
         "fbt": "09:25",
-        "zf": 10.76,
+        "zf": 11.15,
         "label": "首板",
         "cycle": "3天2板"
       },
       {
         "code": "605580",
         "name": "恒盛能源",
-        "price": 15.27,
-        "chg": 0.46,
-        "hs": 5.51,
+        "price": 15.29,
+        "chg": 0.59,
+        "hs": 7.1,
         "hybk": "电力",
         "lbc": 0,
         "ct": 0,
         "zbc": 1,
         "fund": "—",
-        "amount": "2.47亿",
+        "amount": "3.15亿",
         "fbt": "09:25",
-        "zf": 9.93,
+        "zf": 10.13,
         "label": "首板",
         "cycle": ""
       },
       {
         "code": "600797",
         "name": "浙大网新",
-        "price": 9.42,
-        "chg": 5.37,
-        "hs": 35.69,
+        "price": 9.14,
+        "chg": 2.24,
+        "hs": 43.0,
         "hybk": "IT服务Ⅱ",
         "lbc": 0,
         "ct": 3,
         "zbc": 4,
         "fund": "—",
-        "amount": "35.61亿",
+        "amount": "42.48亿",
         "fbt": "09:25",
-        "zf": 7.38,
+        "zf": 11.63,
         "label": "首板",
         "cycle": "4天3板"
       },
       {
         "code": "000888",
         "name": "峨眉山Ａ",
-        "price": 15.73,
-        "chg": 4.59,
-        "hs": 28.6,
+        "price": 15.92,
+        "chg": 5.85,
+        "hs": 37.07,
         "hybk": "旅游及景",
         "lbc": 0,
         "ct": 3,
         "zbc": 7,
         "fund": "—",
-        "amount": "24.58亿",
+        "amount": "31.39亿",
         "fbt": "09:30",
-        "zf": 6.45,
+        "zf": 13.36,
         "label": "首板",
         "cycle": "5天3板"
       },
       {
         "code": "002908",
         "name": "德生科技",
-        "price": 6.58,
-        "chg": 1.39,
-        "hs": 9.3,
+        "price": 6.57,
+        "chg": 1.23,
+        "hs": 11.05,
         "hybk": "IT服务Ⅱ",
         "lbc": 0,
         "ct": 0,
         "zbc": 1,
         "fund": "—",
-        "amount": "2.06亿",
+        "amount": "2.43亿",
         "fbt": "09:30",
-        "zf": 8.63,
+        "zf": 8.94,
         "label": "首板",
         "cycle": ""
       },
       {
         "code": "603191",
         "name": "望变电气",
-        "price": 13.75,
-        "chg": 1.63,
-        "hs": 19.47,
+        "price": 13.45,
+        "chg": -0.59,
+        "hs": 23.23,
         "hybk": "电网设备",
         "lbc": 0,
         "ct": 3,
         "zbc": 2,
         "fund": "—",
-        "amount": "9.24亿",
+        "amount": "10.91亿",
         "fbt": "09:30",
-        "zf": 9.98,
+        "zf": 14.04,
         "label": "首板",
         "cycle": "4天3板"
       },
       {
         "code": "600828",
         "name": "茂业商业",
-        "price": 3.83,
-        "chg": 2.13,
-        "hs": 2.81,
+        "price": 3.86,
+        "chg": 2.93,
+        "hs": 3.95,
         "hybk": "一般零售",
         "lbc": 0,
         "ct": 0,
         "zbc": 1,
         "fund": "—",
-        "amount": "1.92亿",
+        "amount": "2.68亿",
         "fbt": "09:30",
-        "zf": 8.53,
+        "zf": 10.67,
         "label": "首板",
         "cycle": ""
       },
       {
         "code": "603137",
         "name": "恒尚节能",
-        "price": 14.89,
-        "chg": 4.05,
-        "hs": 11.14,
+        "price": 15.26,
+        "chg": 6.64,
+        "hs": 14.1,
         "hybk": "装修装饰",
         "lbc": 0,
         "ct": 0,
         "zbc": 2,
         "fund": "—",
-        "amount": "3.11亿",
+        "amount": "3.93亿",
         "fbt": "09:30",
         "zf": 6.57,
         "label": "首板",
@@ -33394,66 +33595,49 @@
       {
         "code": "603809",
         "name": "豪能股份",
-        "price": 9.68,
-        "chg": 6.49,
-        "hs": 8.31,
+        "price": 9.67,
+        "chg": 6.38,
+        "hs": 10.55,
         "hybk": "汽车零部",
         "lbc": 0,
         "ct": 0,
         "zbc": 1,
         "fund": "—",
-        "amount": "7.43亿",
+        "amount": "9.44亿",
         "fbt": "09:30",
         "zf": 8.25,
         "label": "首板",
         "cycle": ""
       },
       {
-        "code": "600712",
-        "name": "南宁百货",
-        "price": 5.29,
-        "chg": 5.38,
-        "hs": 15.85,
-        "hybk": "一般零售",
-        "lbc": 0,
-        "ct": 3,
-        "zbc": 1,
-        "fund": "—",
-        "amount": "4.60亿",
-        "fbt": "09:31",
-        "zf": 7.37,
-        "label": "首板",
-        "cycle": "6天3板"
-      },
-      {
         "code": "605011",
         "name": "杭州热电",
-        "price": 18.28,
-        "chg": 4.1,
-        "hs": 7.97,
+        "price": 18.03,
+        "chg": 2.68,
+        "hs": 9.88,
         "hybk": "电力",
         "lbc": 0,
         "ct": 2,
         "zbc": 1,
         "fund": "—",
-        "amount": "6.02亿",
+        "amount": "7.41亿",
         "fbt": "09:31",
-        "zf": 7.97,
+        "zf": 8.66,
         "label": "首板",
         "cycle": "3天2板"
       },
       {
         "code": "603803",
         "name": "瑞斯康达",
-        "price": 8.67,
-        "chg": 0.81,
-        "hs": 6.2,
+        "price": 8.79,
+        "chg": 2.21,
+        "hs": 8.58,
         "hybk": "通信设备",
         "lbc": 0,
         "ct": 0,
         "zbc": 1,
         "fund": "—",
-        "amount": "2.35亿",
+        "amount": "3.23亿",
         "fbt": "09:31",
         "zf": 11.4,
         "label": "首板",
@@ -33462,15 +33646,15 @@
       {
         "code": "000868",
         "name": "安凯客车",
-        "price": 3.12,
-        "chg": 0.97,
-        "hs": 3.33,
+        "price": 3.17,
+        "chg": 2.59,
+        "hs": 4.49,
         "hybk": "商用车",
         "lbc": 0,
         "ct": 0,
         "zbc": 1,
         "fund": "—",
-        "amount": "9957万",
+        "amount": "1.34亿",
         "fbt": "09:31",
         "zf": 11.0,
         "label": "首板",
@@ -33479,32 +33663,32 @@
       {
         "code": "600223",
         "name": "福瑞达",
-        "price": 6.46,
-        "chg": 5.38,
-        "hs": 8.08,
+        "price": 6.13,
+        "chg": 0.0,
+        "hs": 10.33,
         "hybk": "化妆品",
         "lbc": 0,
         "ct": 1,
         "zbc": 1,
         "fund": "—",
-        "amount": "5.37亿",
+        "amount": "6.80亿",
         "fbt": "09:33",
-        "zf": 7.83,
+        "zf": 10.28,
         "label": "首板",
         "cycle": "2天1板"
       },
       {
         "code": "000759",
         "name": "中百集团",
-        "price": 5.84,
-        "chg": 4.47,
-        "hs": 22.24,
+        "price": 5.95,
+        "chg": 6.44,
+        "hs": 27.63,
         "hybk": "一般零售",
         "lbc": 0,
         "ct": 0,
         "zbc": 1,
         "fund": "—",
-        "amount": "8.68亿",
+        "amount": "10.78亿",
         "fbt": "09:35",
         "zf": 8.23,
         "label": "首板",
@@ -33513,15 +33697,15 @@
       {
         "code": "600857",
         "name": "宁波中百",
-        "price": 13.38,
-        "chg": 4.53,
-        "hs": 7.35,
+        "price": 13.61,
+        "chg": 6.33,
+        "hs": 9.0,
         "hybk": "一般零售",
         "lbc": 0,
         "ct": 0,
         "zbc": 1,
         "fund": "—",
-        "amount": "2.26亿",
+        "amount": "2.76亿",
         "fbt": "09:36",
         "zf": 9.06,
         "label": "首板",
@@ -33530,15 +33714,15 @@
       {
         "code": "002162",
         "name": "悦心健康",
-        "price": 4.07,
-        "chg": 4.9,
-        "hs": 9.26,
+        "price": 4.0,
+        "chg": 3.09,
+        "hs": 11.44,
         "hybk": "家居用品",
         "lbc": 0,
         "ct": 0,
         "zbc": 1,
         "fund": "—",
-        "amount": "3.44亿",
+        "amount": "4.24亿",
         "fbt": "09:37",
         "zf": 13.66,
         "label": "首板",
@@ -33547,49 +33731,32 @@
       {
         "code": "600173",
         "name": "卧龙新能",
-        "price": 5.95,
-        "chg": 7.79,
-        "hs": 8.42,
+        "price": 5.51,
+        "chg": -0.18,
+        "hs": 9.84,
         "hybk": "房地产开",
         "lbc": 0,
         "ct": 3,
         "zbc": 2,
         "fund": "—",
-        "amount": "3.50亿",
+        "amount": "4.06亿",
         "fbt": "09:41",
-        "zf": 9.42,
+        "zf": 12.14,
         "label": "首板",
         "cycle": "6天3板"
       },
       {
-        "code": "600403",
-        "name": "大有能源",
-        "price": 5.81,
-        "chg": 7.59,
-        "hs": 4.43,
-        "hybk": "煤炭开采",
-        "lbc": 0,
-        "ct": 0,
-        "zbc": 1,
-        "fund": "—",
-        "amount": "6.10亿",
-        "fbt": "09:55",
-        "zf": 10.74,
-        "label": "首板",
-        "cycle": ""
-      },
-      {
         "code": "301667",
         "name": "纳百川",
-        "price": 41.74,
-        "chg": 11.9,
-        "hs": 20.13,
+        "price": 42.9,
+        "chg": 15.01,
+        "hs": 24.77,
         "hybk": "汽车零部",
         "lbc": 0,
         "ct": 0,
         "zbc": 1,
         "fund": "—",
-        "amount": "2.03亿",
+        "amount": "2.50亿",
         "fbt": "09:56",
         "zf": 21.1,
         "label": "首板",
@@ -33598,15 +33765,15 @@
       {
         "code": "002992",
         "name": "宝明科技",
-        "price": 30.21,
-        "chg": 4.53,
-        "hs": 4.13,
+        "price": 29.9,
+        "chg": 3.46,
+        "hs": 4.93,
         "hybk": "光学光电",
         "lbc": 0,
         "ct": 1,
         "zbc": 2,
         "fund": "—",
-        "amount": "1.99亿",
+        "amount": "2.37亿",
         "fbt": "10:06",
         "zf": 10.28,
         "label": "首板",
@@ -33615,152 +33782,163 @@
       {
         "code": "000407",
         "name": "胜利股份",
-        "price": 4.14,
-        "chg": 9.23,
-        "hs": 8.15,
+        "price": 4.09,
+        "chg": 7.92,
+        "hs": 9.88,
         "hybk": "燃气Ⅱ",
         "lbc": 0,
         "ct": 0,
         "zbc": 3,
         "fund": "—",
-        "amount": "2.91亿",
+        "amount": "3.53亿",
         "fbt": "10:07",
         "zf": 11.35,
         "label": "首板",
         "cycle": ""
       },
       {
-        "code": "600658",
-        "name": "电子城",
-        "price": 4.12,
-        "chg": 8.71,
-        "hs": 8.71,
-        "hybk": "房地产开",
+        "code": "603370",
+        "name": "华新精科",
+        "price": 36.58,
+        "chg": 10.02,
+        "hs": 33.36,
+        "hybk": "电机Ⅱ",
         "lbc": 0,
-        "ct": 2,
-        "zbc": 2,
+        "ct": 4,
+        "zbc": 17,
         "fund": "—",
-        "amount": "3.91亿",
-        "fbt": "10:17",
-        "zf": 14.78,
+        "amount": "10.01亿",
+        "fbt": "10:48",
+        "zf": 9.53,
         "label": "首板",
-        "cycle": "4天2板"
-      },
-      {
-        "code": "605488",
-        "name": "福莱新材",
-        "price": 53.84,
-        "chg": 7.0,
-        "hs": 13.25,
-        "hybk": "塑料",
-        "lbc": 0,
-        "ct": 0,
-        "zbc": 2,
-        "fund": "—",
-        "amount": "20.91亿",
-        "fbt": "10:39",
-        "zf": 11.37,
-        "label": "首板",
-        "cycle": ""
+        "cycle": "5天4板"
       },
       {
         "code": "605208",
         "name": "永茂泰",
-        "price": 12.32,
-        "chg": 7.6,
-        "hs": 3.84,
+        "price": 12.43,
+        "chg": 8.56,
+        "hs": 6.02,
         "hybk": "工业金属",
         "lbc": 0,
         "ct": 0,
         "zbc": 1,
         "fund": "—",
-        "amount": "1.53亿",
+        "amount": "2.42亿",
         "fbt": "11:06",
         "zf": 11.35,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "603319",
+        "name": "美湖股份",
+        "price": 20.24,
+        "chg": 7.26,
+        "hs": 8.43,
+        "hybk": "汽车零部",
+        "lbc": 0,
+        "ct": 0,
+        "zbc": 1,
+        "fund": "—",
+        "amount": "5.70亿",
+        "fbt": "13:16",
+        "zf": 9.59,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "603080",
+        "name": "新疆火炬",
+        "price": 27.58,
+        "chg": 8.58,
+        "hs": 16.68,
+        "hybk": "燃气Ⅱ",
+        "lbc": 0,
+        "ct": 0,
+        "zbc": 5,
+        "fund": "—",
+        "amount": "6.37亿",
+        "fbt": "13:18",
+        "zf": 10.51,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "002281",
+        "name": "光迅科技",
+        "price": 106.89,
+        "chg": 5.02,
+        "hs": 9.18,
+        "hybk": "通信设备",
+        "lbc": 0,
+        "ct": 0,
+        "zbc": 1,
+        "fund": "—",
+        "amount": "76.12亿",
+        "fbt": "13:53",
+        "zf": 15.0,
+        "label": "首板",
+        "cycle": ""
+      },
+      {
+        "code": "002371",
+        "name": "北方华创",
+        "price": 557.7,
+        "chg": 7.87,
+        "hs": 2.01,
+        "hybk": "半导体",
+        "lbc": 0,
+        "ct": 0,
+        "zbc": 1,
+        "fund": "—",
+        "amount": "79.56亿",
+        "fbt": "14:27",
+        "zf": 11.69,
         "label": "首板",
         "cycle": ""
       }
     ],
     "catchup": [
       {
-        "theme": "电机Ⅱ",
-        "code": "301502",
-        "name": "华阳智能",
-        "chg": 13.87,
-        "hs": 22.34
-      },
-      {
-        "theme": "电机Ⅱ",
-        "code": "300660",
-        "name": "江苏雷利",
-        "chg": 4.88,
-        "hs": 2.4
-      },
-      {
-        "theme": "电机Ⅱ",
-        "code": "920100",
-        "name": "三协电机",
-        "chg": 4.4,
-        "hs": 3.86
-      },
-      {
-        "theme": "电机Ⅱ",
-        "code": "603728",
-        "name": "鸣志电器",
-        "chg": 3.54,
-        "hs": 2.0
-      },
-      {
         "theme": "半导体",
         "code": "300046",
         "name": "台基股份",
-        "chg": 11.34,
-        "hs": 8.47
+        "chg": 10.84,
+        "hs": 11.33
       },
       {
         "theme": "半导体",
-        "code": "688325",
-        "name": "赛微微电",
-        "chg": 6.68,
-        "hs": 1.1
+        "code": "002371",
+        "name": "北方华创",
+        "chg": 7.87,
+        "hs": 2.01
+      },
+      {
+        "theme": "半导体",
+        "code": "688368",
+        "name": "晶丰明源",
+        "chg": 7.76,
+        "hs": 4.62
       },
       {
         "theme": "半导体",
         "code": "301583",
         "name": "托伦斯",
-        "chg": 5.61,
-        "hs": 20.55
-      },
-      {
-        "theme": "半导体",
-        "code": "688608",
-        "name": "恒玄科技",
-        "chg": 5.44,
-        "hs": 2.9
+        "chg": 7.24,
+        "hs": 30.92
       }
     ],
     "picks": [
       {
-        "theme": "电机Ⅱ",
-        "count": 3,
-        "leader": {
-          "name": "华新精科",
-          "code": "603370",
-          "label": "5连板",
-          "lbc": 5,
-          "chg": 10.02,
-          "hs": 23.88,
-          "fund": "4102万",
-          "tier": "龙头",
-          "conf": "中",
-          "buyable": false,
-          "reason": "空间龙头已高位，追高风险大，仅作风向标"
-        },
+        "theme": "半导体",
+        "count": 5,
+        "leader": null,
         "catchup": {
-          "name": "鸣志电器",
-          "code": "603728",
-          "chg": 3.54,
-          "hs": 2.0,
+          "name": "北方华创",
+          "code": "002371",
+          "chg": 7.87,
+          "hs": 2.01,
           "tier": "补涨",
           "conf": "中",
           "buyable": true,
@@ -33768,13 +33946,31 @@
         }
       },
       {
-        "theme": "半导体",
+        "theme": "房地产开",
+        "count": 3,
+        "leader": {
+          "name": "首开股份",
+          "code": "600376",
+          "label": "2连板",
+          "lbc": 2,
+          "chg": 9.92,
+          "hs": 2.62,
+          "fund": "9732万",
+          "tier": "中军",
+          "conf": "中",
+          "buyable": false,
+          "reason": "2板一字板，封单锁死买不进"
+        },
+        "catchup": null
+      },
+      {
+        "theme": "汽车零部",
         "count": 3,
         "leader": null,
         "catchup": null
       },
       {
-        "theme": "汽车零部",
+        "theme": "电机Ⅱ",
         "count": 3,
         "leader": null,
         "catchup": null
@@ -33788,19 +33984,13 @@
           "label": "3连板",
           "lbc": 3,
           "chg": 10.03,
-          "hs": 2.54,
-          "fund": "1.46亿",
+          "hs": 2.77,
+          "fund": "1.08亿",
           "tier": "龙头",
           "conf": "中",
           "buyable": false,
           "reason": "3板一字板，封单锁死买不进"
         },
-        "catchup": null
-      },
-      {
-        "theme": "自动化设",
-        "count": 2,
-        "leader": null,
         "catchup": null
       }
     ],
